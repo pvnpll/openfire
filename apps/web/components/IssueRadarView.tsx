@@ -93,10 +93,12 @@ function matchesSearch(issue: CandidateIssue, query: string): boolean {
   const q = query.toLowerCase();
   const haystack = [
     issue.repo,
+    `${issue.repo}#${issue.number}`,
     `#${issue.number}`,
     issue.title,
     issue.reproSummary,
     issue.stack,
+    issue.preCheck.verdict,
     ...issue.labels,
     ...issue.preCheck.reasons,
   ]
@@ -347,6 +349,8 @@ export function IssueRadarView({ snapshot }: { snapshot: RadarSnapshot }) {
           <div className="rounded-lg border border-subtle bg-elevated/40 p-8 text-center">
             <p className="text-sm text-fg-muted">
               No Ready candidates match the current stack or search filter.
+              {visibleFiltered.length > 0 &&
+                ` (${visibleFiltered.length} matching item(s) shown in Filtered Out Audit below.)`}
             </p>
             {(stackFilter !== "all" || trimmedQuery !== "") && (
               <button
@@ -481,7 +485,21 @@ export function IssueRadarView({ snapshot }: { snapshot: RadarSnapshot }) {
         <h2 id="filtered-audit-label" className="visually-hidden">
           Filtered Out Issue Audit
         </h2>
-        <details className="group rounded-lg border border-subtle bg-elevated/40">
+        <details
+          key={
+            trimmedQuery.length > 0 &&
+            visibleReady.length === 0 &&
+            visibleFiltered.length > 0
+              ? `audit-open-${trimmedQuery}`
+              : "audit-default"
+          }
+          {...(trimmedQuery.length > 0 &&
+          visibleReady.length === 0 &&
+          visibleFiltered.length > 0
+            ? { open: true }
+            : {})}
+          className="group rounded-lg border border-subtle bg-elevated/40"
+        >
           <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 px-5 py-3.5 text-sm font-medium text-fg">
             <span>
               Filtered Out Audit ({visibleFiltered.length} blocked, gated,

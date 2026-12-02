@@ -63,14 +63,38 @@ pub fn detect_issue_triage_blocker(
     const BLOCKER_LABELS: &[&str] = &[
         "needs triage",
         "needs-triage",
+        "to-triage",
+        "to triage",
         "triage",
         "awaiting triage",
+        "status-new",
+        "status: new",
         "needs maintainer decision",
         "needs decision",
         "needs discussion",
         "needs confirmation",
         "needs reproduction",
         "needs-repro",
+        "need info",
+        "needs info",
+        "need-info",
+        "needs-info",
+        "needs more info",
+        "more info needed",
+        "more-info-needed",
+        "waiting for response",
+        "awaiting response",
+        "keyword: fixedintrunk",
+        "fixedintrunk",
+        "fixed-in-trunk",
+        "fixed in main",
+        "already fixed",
+        "umbrella",
+        "epic",
+        "meta",
+        "tracking",
+        "tracking-issue",
+        "tracking issue",
         "on hold",
         "blocked",
         "pending approval",
@@ -80,6 +104,24 @@ pub fn detect_issue_triage_blocker(
         "question",
         "rfc",
     ];
+
+    let title_lower = issue.title.trim().to_ascii_lowercase();
+    if [
+        "umbrella:",
+        "[umbrella]",
+        "umbrella issue",
+        "tracking:",
+        "[tracking]",
+        "meta:",
+        "[meta]",
+    ]
+    .iter()
+    .any(|prefix| title_lower.starts_with(prefix))
+    {
+        return Some(
+            "Issue is an umbrella or tracking ticket rather than a standalone PR".to_string(),
+        );
+    }
 
     for label in &issue.labels {
         let norm = label.trim().to_ascii_lowercase();
@@ -200,6 +242,9 @@ fn matches_claim_phrase(lower: &str) -> bool {
             "can i take this",
             "may i take this",
             "happy to take this",
+            "happy to work on this",
+            "interested in working on this",
+            "would love to work on this",
             "i'm working on this",
             "i am working on this",
             "working on this",
@@ -217,10 +262,17 @@ fn matches_claim_phrase(lower: &str) -> bool {
             "want to work on this",
             "mind if i work on this",
             "please assign me",
+            "please assign this",
             "assign this to me",
+            "assign it to me",
             "assign me to this",
+            "assign me this",
             "can you assign this",
+            "can you assign it",
+            "can you assign me",
             "could you assign me",
+            "could someone assign",
+            "can someone assign",
             "claiming this",
             "claim this issue",
         ],
@@ -284,6 +336,17 @@ fn find_deferral_phrase(lower: &str) -> Option<&'static str> {
             "maintainers asked to hold off on PRs",
         ),
         ("hold off on a pr", "maintainers asked to hold off on PRs"),
+        ("waiting on reporter", "awaiting reporter confirmation"),
+        ("waiting for reporter", "awaiting reporter confirmation"),
+        ("waiting for author", "awaiting reporter confirmation"),
+        (
+            "needs more information",
+            "awaiting additional reproduction info",
+        ),
+        (
+            "is this still needed",
+            "maintainer asked whether this is still needed",
+        ),
     ];
     for (needle, reason) in phrases {
         if lower.contains(needle) {
@@ -367,5 +430,28 @@ mod tests {
             html_url: "https://github.com/acme/repo/issues/1#issuecomment-2".to_string(),
         };
         assert!(detect_issue_triage_blocker(&issue, &[maintainer_comment]).is_some());
+
+        for label in [
+            "to-triage",
+            "status-new",
+            "need info",
+            "keyword: FixedInTrunk",
+        ] {
+            issue.labels = vec![label.to_string()];
+            assert!(
+                detect_issue_triage_blocker(&issue, &[]).is_some(),
+                "expected triage blocker for label `{label}`"
+            );
+        }
+
+        issue.labels = vec!["bug".to_string()];
+        issue.title = "Umbrella: Relational database connection issues".to_string();
+        assert!(detect_issue_triage_blocker(&issue, &[]).is_some());
+
+        let assign_request = vec![comment(
+            "benjaAguilar",
+            "Hello! I'd be happy to work on this issue. If someone could assign it to me, that would be great.",
+        )];
+        assert_eq!(extract_claim_signals(&assign_request).len(), 1);
     }
 }

@@ -365,13 +365,19 @@ export function LivePreCheckView({
                   {result.issue.repo}#{result.issue.number}
                 </span>
               </div>
-              <button
-                type="button"
-                onClick={handleCopyBrief}
-                className="min-h-9 rounded-md border border-fg bg-fg px-3.5 py-1.5 text-xs font-medium text-on-fg"
-              >
-                {copied ? "Copied Agent Brief" : "Copy Agent Brief"}
-              </button>
+              {result.preCheck.verdict === "ready" ? (
+                <button
+                  type="button"
+                  onClick={handleCopyBrief}
+                  className="min-h-9 rounded-md border border-fg bg-fg px-3.5 py-1.5 text-xs font-medium text-on-fg"
+                >
+                  {copied ? "Copied Agent Brief" : "Copy Agent Brief"}
+                </button>
+              ) : (
+                <span className="font-mono-tight text-xs text-fg-subtle">
+                  Not ready for agent handoff
+                </span>
+              )}
             </div>
 
             <div>
