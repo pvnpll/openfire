@@ -1,0 +1,16 @@
+{
+  "name": "openfire",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenFire — Rust pre-checked open-source issue radar, PR watchtower, and Next.js workbench on Vercel.",
+  "packageManager": "pnpm@11.10.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "cargo build --workspace && pnpm --filter @openfire/web build",
+    "test": "cargo test --workspace && pnpm --filter @openfire/web test",
+    "lint": "cargo clippy --workspace --all-targets -- -D warnings && cargo fmt --check && pnpm --filter @openfire/web lint",
+    "clean": "cargo clean && pnpm --filter @openfire/web clean"
+  }
+}

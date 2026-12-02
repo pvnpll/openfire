@@ -1,0 +1,51 @@
+name: Refresh OpenFire Snapshot
+
+on:
+  schedule:
+    # Refresh snapshot every 6 hours UTC.
+    - cron: "0 */6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    name: Generate Radar & Watchtower Snapshot
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo dependencies
+        uses: Swatinem/rust-cache@v2
+
+      - name: Run OpenFire snapshot generator
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OPENFIRE_GITHUB_USER: ${{ vars.OPENFIRE_GITHUB_USER }}
+          OPENFIRE_WATCHLIST: ${{ vars.OPENFIRE_WATCHLIST }}
+        run: |
+          cargo run --release -p openfire-cli -- snapshot \
+            --out apps/web/data/snapshot.json \
+            --limit 12 \
+            --pr-limit 25
+
+      - name: Commit updated snapshot if changed
+        run: |
+          if git diff --quiet apps/web/data/snapshot.json; then
+            echo "No snapshot changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add apps/web/data/snapshot.json
+          git commit -m "chore: refresh openfire snapshot [skip ci]"
+          git push

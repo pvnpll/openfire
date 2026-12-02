@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/core",
+  "crates/cli",
+  "services/api",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+async-trait = "0.1"
+clap = { version = "4.5", features = ["derive"] }
+http-body-util = "0.1"
+openfire-core = { path = "crates/core" }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time", "net", "io-util"] }
+vercel_runtime = "2"
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+opt-level = 3

@@ -1,0 +1,162 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+
+  --bg-light: rgb(250 250 248);
+  --bg-dark: rgb(10 10 10);
+  --surface-elevated-light: rgb(243 243 239);
+  --surface-elevated-dark: rgb(18 18 17);
+  --fg-light: rgb(12 12 12);
+  --fg-dark: rgb(242 242 238);
+  --fg-muted-light: rgb(88 88 84);
+  --fg-muted-dark: rgb(162 162 156);
+  --fg-subtle-light: rgb(110 110 105);
+  --fg-subtle-dark: rgb(134 134 128);
+  --border-light: rgb(220 220 216);
+  --border-dark: rgb(34 34 32);
+
+  --bg: var(--bg-light);
+  --surface-elevated: var(--surface-elevated-light);
+  --fg: var(--fg-light);
+  --fg-muted: var(--fg-muted-light);
+  --fg-subtle: var(--fg-subtle-light);
+  --border: var(--border-light);
+
+  @media (prefers-color-scheme: dark) {
+    --bg: var(--bg-dark);
+    --surface-elevated: var(--surface-elevated-dark);
+    --fg: var(--fg-dark);
+    --fg-muted: var(--fg-muted-dark);
+    --fg-subtle: var(--fg-subtle-dark);
+    --border: var(--border-dark);
+  }
+
+  @supports (color: light-dark(white, black)) {
+    --bg: light-dark(var(--bg-light), var(--bg-dark));
+    --surface-elevated: light-dark(
+      var(--surface-elevated-light),
+      var(--surface-elevated-dark)
+    );
+    --fg: light-dark(var(--fg-light), var(--fg-dark));
+    --fg-muted: light-dark(var(--fg-muted-light), var(--fg-muted-dark));
+    --fg-subtle: light-dark(var(--fg-subtle-light), var(--fg-subtle-dark));
+    --border: light-dark(var(--border-light), var(--border-dark));
+  }
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+    font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    body,
+    * {
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  ::selection {
+    background-color: var(--fg);
+    color: var(--bg);
+  }
+
+  :where(a:any-link, button, input, select, textarea, summary):focus-visible {
+    outline: 2px solid var(--fg);
+    outline-offset: 2px;
+  }
+}
+
+@utility bg-surface {
+  background-color: var(--bg);
+}
+@utility bg-elevated {
+  background-color: var(--surface-elevated);
+}
+@utility text-fg {
+  color: var(--fg);
+}
+@utility text-fg-muted {
+  color: var(--fg-muted);
+}
+@utility text-fg-subtle {
+  color: var(--fg-subtle);
+}
+@utility bg-fg {
+  background-color: var(--fg);
+}
+@utility text-on-fg {
+  color: var(--bg);
+}
+@utility border-subtle {
+  border-color: var(--border);
+}
+@utility border-fg {
+  border-color: var(--fg);
+}
+@utility font-mono-tight {
+  font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+  letter-spacing: -0.02em;
+}
+
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Reflect theme switch icon without JS flash */
+.theme-toggle-light-icon {
+  display: inline-flex;
+}
+.theme-toggle-dark-icon {
+  display: none;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-toggle-light-icon {
+  display: none;
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-toggle-dark-icon {
+  display: inline-flex;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-toggle-light-icon {
+    display: none;
+  }
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-toggle-dark-icon {
+    display: inline-flex;
+  }
+}

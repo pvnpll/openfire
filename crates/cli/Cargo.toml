@@ -1,0 +1,16 @@
+[package]
+name = "openfire-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "openfire"
+path = "src/main.rs"
+
+[dependencies]
+clap.workspace = true
+openfire-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
