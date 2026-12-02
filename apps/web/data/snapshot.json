@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T17:41:31Z",
+  "generatedAt": "2026-12-02T18:33:24Z",
   "author": "pvnpll",
   "watchlist": [
     "apache/hop",
@@ -13,8 +13,8 @@
     "nejib1/Free-LLM"
   ],
   "summary": {
-    "readyCount": 16,
-    "filteredCount": 32,
+    "readyCount": 8,
+    "filteredCount": 40,
     "openPrsCount": 5,
     "needsActionPrsCount": 2,
     "mergedExportCount": 3
@@ -60,129 +60,19 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:26Z"
+        "inspectedAt": "2026-12-02T18:33:15Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 10.6
+        "medianMergeHours": 12.5
       },
       "score": {
-        "velocity": 30,
+        "velocity": 26,
         "actionability": 18,
         "repoHealth": 20,
         "stackFit": 20,
-        "total": 88
-      }
-    },
-    {
-      "id": "apache/jmeter#6418",
-      "repo": "apache/jmeter",
-      "number": 6418,
-      "title": "zstd is not supported by JMeter",
-      "url": "https://github.com/apache/jmeter/issues/6418",
-      "state": "OPEN",
-      "createdAt": "2025-02-05T14:31:27Z",
-      "updatedAt": "2026-11-19T19:56:21Z",
-      "labels": [
-        "defect",
-        "to-triage"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "The JSON response should be a valid JSON the expected response should look like this (as it does when we don't use zstd --, using Accept-Encoding: gzip, deflate, br): This is how t...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Zero active claims across 1 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:27Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 10.6
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 16,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 86
-      }
-    },
-    {
-      "id": "apache/jmeter#6387",
-      "repo": "apache/jmeter",
-      "number": 6387,
-      "title": "how to use JDBC request when parameters have \"",
-      "url": "https://github.com/apache/jmeter/issues/6387",
-      "state": "OPEN",
-      "createdAt": "2024-12-10T08:45:53Z",
-      "updatedAt": "2026-11-23T08:56:10Z",
-      "labels": [
-        "to-triage",
-        "documentation"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "https://jmeter.apache.org/usermanual/component_reference.html#JDBC_Request I try to make a JDBC request `update user set nickname = ? where id = ?` Parameters is `${nickName},${id}...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Zero active claims across 1 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:27Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 10.6
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 16,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 86
+        "total": 84
       }
     },
     {
@@ -226,19 +116,19 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:26Z"
+        "inspectedAt": "2026-12-02T18:33:14Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 10.6
+        "medianMergeHours": 12.5
       },
       "score": {
-        "velocity": 30,
+        "velocity": 26,
         "actionability": 14,
         "repoHealth": 20,
         "stackFit": 20,
-        "total": 84
+        "total": 80
       }
     },
     {
@@ -282,250 +172,16 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:27Z"
+        "inspectedAt": "2026-12-02T18:33:16Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 10.6
+        "medianMergeHours": 12.5
       },
       "score": {
-        "velocity": 30,
+        "velocity": 26,
         "actionability": 14,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 84
-      }
-    },
-    {
-      "id": "usebruno/bruno#10043",
-      "repo": "usebruno/bruno",
-      "number": 10043,
-      "title": "failed to load URL file:///opt/Bruno/resources/app.asar/web/index.html",
-      "url": "https://github.com/usebruno/bruno/issues/10043",
-      "state": "OPEN",
-      "createdAt": "2026-12-02T09:14:58Z",
-      "updatedAt": "2026-12-02T09:14:58Z",
-      "labels": [
-        "bug",
-        "status-new"
-      ],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [ ] Slowing me down but I'm able to continue working. - [ ] Annoy...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Zero active claims across 0 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48707,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:29Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 20,
-        "medianMergeHours": 123.4
-      },
-      "score": {
-        "velocity": 16,
-        "actionability": 26,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 82
-      }
-    },
-    {
-      "id": "apache/hop#8710",
-      "repo": "apache/hop",
-      "number": 8710,
-      "title": "Umbrella: Relational database connection & database plugin issues",
-      "url": "https://github.com/apache/hop/issues/8710",
-      "state": "OPEN",
-      "createdAt": "2026-09-30T15:49:49Z",
-      "updatedAt": "2026-11-17T10:02:00Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "This umbrella issue groups the open issues related to **Relational database connections, database types (dialects/drivers) and DB cache** so they can be reviewed, prioritized and f...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Advisory: Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-          "Zero active claims across 0 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1556,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:30Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 6.4
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 12,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 80
-      }
-    },
-    {
-      "id": "apache/hop#8709",
-      "repo": "apache/hop",
-      "number": 8709,
-      "title": "Umbrella: Projects and lifecycle environments issues",
-      "url": "https://github.com/apache/hop/issues/8709",
-      "state": "OPEN",
-      "createdAt": "2026-09-30T15:49:43Z",
-      "updatedAt": "2026-11-17T09:21:14Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "This umbrella issue groups the open issues related to **Projects & environments (projects plugin, lifecycle environments, PROJECT_HOME)** so they can be reviewed, prioritized and f...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Advisory: Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-          "Zero active claims across 0 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1556,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:30Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 6.4
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 12,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 80
-      }
-    },
-    {
-      "id": "apache/jmeter#5414",
-      "repo": "apache/jmeter",
-      "number": 5414,
-      "title": "Generate summary report may not output a summary line in the configured interval (summariser.interval)",
-      "url": "https://github.com/apache/jmeter/issues/5414",
-      "state": "OPEN",
-      "createdAt": "2020-10-08T14:31:54Z",
-      "updatedAt": "2026-11-29T10:29:14Z",
-      "labels": [
-        "os: All",
-        "P2",
-        "need info",
-        "keyword: FixedInTrunk"
-      ],
-      "commentsCount": 13,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "**nonealexq** ([Bug 64795](https://bz.apache.org/bugzilla//show_bug.cgi?id=64795&redirect=false)): Hello! I want to ask you how you can change this behavior of jmeter: When the tes...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Zero active claims across 13 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:27Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 10.6
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 10,
         "repoHealth": 20,
         "stackFit": 20,
         "total": 80
@@ -570,7 +226,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:28Z"
+        "inspectedAt": "2026-12-02T18:33:20Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -627,7 +283,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:25Z"
+        "inspectedAt": "2026-12-02T18:33:11Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -683,7 +339,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:25Z"
+        "inspectedAt": "2026-12-02T18:33:12Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -739,7 +395,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:25Z"
+        "inspectedAt": "2026-12-02T18:33:11Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -793,7 +449,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:29Z"
+        "inspectedAt": "2026-12-02T18:33:21Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -806,239 +462,10 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 74
-      }
-    },
-    {
-      "id": "usebruno/bruno#2657",
-      "repo": "usebruno/bruno",
-      "number": 2657,
-      "title": "Add --response-only or --raw CLI option to get the JSON responses without any Bruno metadata",
-      "url": "https://github.com/usebruno/bruno/issues/2657",
-      "state": "OPEN",
-      "createdAt": "2024-07-17T16:16:21Z",
-      "updatedAt": "2026-12-01T13:28:10Z",
-      "labels": [
-        "enhancement",
-        "mid-term-goal",
-        "module-cli"
-      ],
-      "commentsCount": 2,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [X] I've searched existing issues and found nothing related to my issue. I would like a way to use the CLI to just get the raw response json from the API I am querying without an...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Zero active claims across 2 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48707,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:29Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 20,
-        "medianMergeHours": 123.4
-      },
-      "score": {
-        "velocity": 16,
-        "actionability": 18,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 74
-      }
-    },
-    {
-      "id": "usebruno/bruno#10029",
-      "repo": "usebruno/bruno",
-      "number": 10029,
-      "title": "Add option to switch between tabs in recently used order",
-      "url": "https://github.com/usebruno/bruno/issues/10029",
-      "state": "OPEN",
-      "createdAt": "2026-12-01T11:20:45Z",
-      "updatedAt": "2026-12-01T11:20:45Z",
-      "labels": [
-        "enhancement",
-        "status-new"
-      ],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [ ] Is something I've ...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Zero active claims across 0 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48707,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:29Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 20,
-        "medianMergeHours": 123.4
-      },
-      "score": {
-        "velocity": 16,
-        "actionability": 14,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 70
       }
     }
   ],
   "filteredOut": [
-    {
-      "id": "apache/jmeter#6896",
-      "repo": "apache/jmeter",
-      "number": 6896,
-      "title": "Regression on master: CSV Data Set keeps the UTF-8 BOM when File encoding is set",
-      "url": "https://github.com/apache/jmeter/issues/6896",
-      "state": "OPEN",
-      "createdAt": "2026-12-01T10:43:43Z",
-      "updatedAt": "2026-12-01T10:43:43Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "A UTF-8 byte order mark (BOM) at the start of a CSV file is skipped, as in JMeter 5.6.3. Excel adds one when you save as \"CSV UTF-8\". With **File encoding** set to `UTF-8`, the BOM...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #6898 by @pvnpll (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 6898,
-            "title": "Fix FileServer skipping BOM when file encoding is set",
-            "state": "OPEN",
-            "author": "pvnpll",
-            "url": "https://github.com/apache/jmeter/pull/6898",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-02T17:41:26Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 10.6
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 92
-      }
-    },
-    {
-      "id": "apache/jmeter#6892",
-      "repo": "apache/jmeter",
-      "number": 6892,
-      "title": "Transaction Controller: sample lost or cut short when a thread stops mid-transaction",
-      "url": "https://github.com/apache/jmeter/issues/6892",
-      "state": "OPEN",
-      "createdAt": "2026-11-30T12:44:18Z",
-      "updatedAt": "2026-11-30T20:16:15Z",
-      "labels": [],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "A thread can stop partway through a Transaction Controller, for example during a sampler's timer at the end of a scheduled test. Take this plan: Transaction \"Checkout\" ├── Add to b...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #6884 by @ham1 (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 6884,
-            "title": "fix: don't report an empty transaction when the thread is stopping",
-            "state": "OPEN",
-            "author": "ham1",
-            "url": "https://github.com/apache/jmeter/pull/6884",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-02T17:41:26Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 10.6
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 92
-      }
-    },
     {
       "id": "apache/opennlp#1682",
       "repo": "apache/opennlp",
@@ -1094,7 +521,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:30Z"
+        "inspectedAt": "2026-12-02T18:33:24Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1110,24 +537,23 @@
       }
     },
     {
-      "id": "apache/jmeter#5823",
+      "id": "apache/jmeter#6896",
       "repo": "apache/jmeter",
-      "number": 5823,
-      "title": "Dependency Dashboard",
-      "url": "https://github.com/apache/jmeter/issues/5823",
+      "number": 6896,
+      "title": "Regression on master: CSV Data Set keeps the UTF-8 BOM when File encoding is set",
+      "url": "https://github.com/apache/jmeter/issues/6896",
       "state": "OPEN",
-      "createdAt": "2023-04-27T15:21:52Z",
-      "updatedAt": "2026-12-02T16:23:51Z",
+      "createdAt": "2026-12-01T10:43:43Z",
+      "updatedAt": "2026-12-01T10:43:43Z",
       "labels": [],
       "commentsCount": 0,
       "stack": "java",
       "inWatchlist": true,
-      "reproSummary": "This issue lists Renovate updates and detected dependencies. Read the [Dependency Dashboard](https://docs.renovatebot.com/key-concepts/dashboard/) docs to learn more.<br>[View this...",
+      "reproSummary": "A UTF-8 byte order mark (BOM) at the start of a CSV file is skipped, as in JMeter 5.6.3. Excel adds one when you save as \"CSV UTF-8\". With **File encoding** set to `UTF-8`, the BOM...",
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing merged PR #6769 by @milamberspace (timeline_cross_reference)",
-          "Competing merged PR #6702 by @vlsi (timeline_cross_reference)"
+          "Competing open PR #6898 by @pvnpll (timeline_cross_reference)"
         ],
         "policy": {
           "repo": "apache/jmeter",
@@ -1146,32 +572,83 @@
         "claimSignals": [],
         "competingPrs": [
           {
-            "number": 6769,
-            "title": "Update Groovy to 5.1.3 for the Groovy-based scripting environment",
-            "state": "MERGED",
-            "author": "milamberspace",
-            "url": "https://github.com/apache/jmeter/pull/6769",
-            "source": "timeline_cross_reference"
-          },
-          {
-            "number": 6702,
-            "title": "chore: group GitHub-maintained actions (actions/*, github/*) in Renovate",
-            "state": "MERGED",
-            "author": "vlsi",
-            "url": "https://github.com/apache/jmeter/pull/6702",
+            "number": 6898,
+            "title": "Fix FileServer skipping BOM when file encoding is set",
+            "state": "OPEN",
+            "author": "pvnpll",
+            "url": "https://github.com/apache/jmeter/pull/6898",
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:26Z"
+        "inspectedAt": "2026-12-02T18:33:13Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 10.6
+        "medianMergeHours": 12.5
       },
       "score": {
-        "velocity": 30,
-        "actionability": 18,
+        "velocity": 26,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 88
+      }
+    },
+    {
+      "id": "apache/jmeter#6892",
+      "repo": "apache/jmeter",
+      "number": 6892,
+      "title": "Transaction Controller: sample lost or cut short when a thread stops mid-transaction",
+      "url": "https://github.com/apache/jmeter/issues/6892",
+      "state": "OPEN",
+      "createdAt": "2026-11-30T12:44:18Z",
+      "updatedAt": "2026-11-30T20:16:15Z",
+      "labels": [],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "A thread can stop partway through a Transaction Controller, for example during a sampler's timer at the end of a scheduled test. Take this plan: Transaction \"Checkout\" ├── Add to b...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #6884 by @ham1 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9621,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 6884,
+            "title": "fix: don't report an empty transaction when the thread is stopping",
+            "state": "OPEN",
+            "author": "ham1",
+            "url": "https://github.com/apache/jmeter/pull/6884",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-02T18:33:14Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.5
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 22,
         "repoHealth": 20,
         "stackFit": 20,
         "total": 88
@@ -1232,7 +709,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:31Z"
+        "inspectedAt": "2026-12-02T18:33:24Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1303,7 +780,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:31Z"
+        "inspectedAt": "2026-12-02T18:33:24Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1374,7 +851,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:30Z"
+        "inspectedAt": "2026-12-02T18:33:23Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1387,6 +864,74 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 86
+      }
+    },
+    {
+      "id": "apache/jmeter#5823",
+      "repo": "apache/jmeter",
+      "number": 5823,
+      "title": "Dependency Dashboard",
+      "url": "https://github.com/apache/jmeter/issues/5823",
+      "state": "OPEN",
+      "createdAt": "2023-04-27T15:21:52Z",
+      "updatedAt": "2026-12-02T16:23:51Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "This issue lists Renovate updates and detected dependencies. Read the [Dependency Dashboard](https://docs.renovatebot.com/key-concepts/dashboard/) docs to learn more.<br>[View this...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing merged PR #6769 by @milamberspace (timeline_cross_reference)",
+          "Competing merged PR #6702 by @vlsi (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9621,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 6769,
+            "title": "Update Groovy to 5.1.3 for the Groovy-based scripting environment",
+            "state": "MERGED",
+            "author": "milamberspace",
+            "url": "https://github.com/apache/jmeter/pull/6769",
+            "source": "timeline_cross_reference"
+          },
+          {
+            "number": 6702,
+            "title": "chore: group GitHub-maintained actions (actions/*, github/*) in Renovate",
+            "state": "MERGED",
+            "author": "vlsi",
+            "url": "https://github.com/apache/jmeter/pull/6702",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-02T18:33:13Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.5
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 18,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 84
       }
     },
     {
@@ -1437,7 +982,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:25Z"
+        "inspectedAt": "2026-12-02T18:33:11Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1508,7 +1053,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:24Z"
+        "inspectedAt": "2026-12-02T18:33:10Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1579,7 +1124,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:31Z"
+        "inspectedAt": "2026-12-02T18:33:24Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1590,149 +1135,6 @@
         "velocity": 30,
         "actionability": 14,
         "repoHealth": 18,
-        "stackFit": 20,
-        "total": 82
-      }
-    },
-    {
-      "id": "apache/jmeter#6411",
-      "repo": "apache/jmeter",
-      "number": 6411,
-      "title": "Does Jmeter plan to use virtual thread groups from JDK21 instead of thread groups？",
-      "url": "https://github.com/apache/jmeter/issues/6411",
-      "state": "OPEN",
-      "createdAt": "2025-01-14T09:24:34Z",
-      "updatedAt": "2026-12-01T10:04:45Z",
-      "labels": [
-        "enhancement",
-        "to-triage"
-      ],
-      "commentsCount": 6,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "Virtual threads can now be officially used in JDK21. Does JMeter have plans to support this feature _No response_ _No response_ 5.6.3 JDK21 _No response_",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #6855 by @Yavdhesh (timeline_cross_reference)",
-          "Competing open PR #6685 by @olka (timeline_cross_reference)",
-          "Competing open PR #6506 by @milad-fa (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 6855,
-            "title": "feat(core): run user threads on virtual threads (opt-in, Java 21+)",
-            "state": "OPEN",
-            "author": "Yavdhesh",
-            "url": "https://github.com/apache/jmeter/pull/6855",
-            "source": "timeline_cross_reference"
-          },
-          {
-            "number": 6685,
-            "title": "[6411] Java 21: virtual threads for sampler execution + API migration",
-            "state": "OPEN",
-            "author": "olka",
-            "url": "https://github.com/apache/jmeter/pull/6685",
-            "source": "timeline_cross_reference"
-          },
-          {
-            "number": 6506,
-            "title": "Add Virtual Thread Group implementation",
-            "state": "OPEN",
-            "author": "milad-fa",
-            "url": "https://github.com/apache/jmeter/pull/6506",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-02T17:41:26Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 10.6
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 12,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 82
-      }
-    },
-    {
-      "id": "apache/jmeter#4540",
-      "repo": "apache/jmeter",
-      "number": 4540,
-      "title": "JSR223 Test Elements : Have code completion",
-      "url": "https://github.com/apache/jmeter/issues/4540",
-      "state": "OPEN",
-      "createdAt": "2017-10-24T09:01:58Z",
-      "updatedAt": "2026-11-21T08:20:03Z",
-      "labels": [
-        "enhancement",
-        "os: All",
-        "P2"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "@pmouawad ([Bug 61657](https://bz.apache.org/bugzilla//show_bug.cgi?id=61657&redirect=false)): This feature would be great. Anybody knows a working and viable OSS Apache Compatible...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #6860 by @orimarko (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 6860,
-            "title": "Add code completion for JSR223 scripts",
-            "state": "OPEN",
-            "author": "orimarko",
-            "url": "https://github.com/apache/jmeter/pull/6860",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-02T17:41:27Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 10.6
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 12,
-        "repoHealth": 20,
         "stackFit": 20,
         "total": 82
       }
@@ -1784,7 +1186,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:29Z"
+        "inspectedAt": "2026-12-02T18:33:22Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -1797,67 +1199,6 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 82
-      }
-    },
-    {
-      "id": "apache/jmeter#6461",
-      "repo": "apache/jmeter",
-      "number": 6461,
-      "title": "Access Log Sampler should be able to use HttpClient4 and keep-alive connections",
-      "url": "https://github.com/apache/jmeter/issues/6461",
-      "state": "OPEN",
-      "createdAt": "2025-06-11T15:46:24Z",
-      "updatedAt": "2026-11-20T18:03:41Z",
-      "labels": [
-        "enhancement"
-      ],
-      "commentsCount": 5,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "Currently when running tests using the Access Log Sampler we pay the price of non-persistent connections. I would like to be able to run these tests with keepalives. _No response_ ...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #6859 by @orimarko (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 6859,
-            "title": "#6461 Add HTTP implementations to Access Log Sampler",
-            "state": "OPEN",
-            "author": "orimarko",
-            "url": "https://github.com/apache/jmeter/pull/6859",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-02T17:41:27Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 10.6
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 10,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 80
       }
     },
     {
@@ -1926,7 +1267,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:31Z"
+        "inspectedAt": "2026-12-02T18:33:24Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1939,6 +1280,156 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 80
+      }
+    },
+    {
+      "id": "apache/jmeter#6411",
+      "repo": "apache/jmeter",
+      "number": 6411,
+      "title": "Does Jmeter plan to use virtual thread groups from JDK21 instead of thread groups？",
+      "url": "https://github.com/apache/jmeter/issues/6411",
+      "state": "OPEN",
+      "createdAt": "2025-01-14T09:24:34Z",
+      "updatedAt": "2026-12-01T10:04:45Z",
+      "labels": [
+        "enhancement",
+        "to-triage"
+      ],
+      "commentsCount": 6,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "Virtual threads can now be officially used in JDK21. Does JMeter have plans to support this feature _No response_ _No response_ 5.6.3 JDK21 _No response_",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #6855 by @Yavdhesh (timeline_cross_reference)",
+          "Competing open PR #6685 by @olka (timeline_cross_reference)",
+          "Competing open PR #6506 by @milad-fa (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9621,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `to-triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 6855,
+            "title": "feat(core): run user threads on virtual threads (opt-in, Java 21+)",
+            "state": "OPEN",
+            "author": "Yavdhesh",
+            "url": "https://github.com/apache/jmeter/pull/6855",
+            "source": "timeline_cross_reference"
+          },
+          {
+            "number": 6685,
+            "title": "[6411] Java 21: virtual threads for sampler execution + API migration",
+            "state": "OPEN",
+            "author": "olka",
+            "url": "https://github.com/apache/jmeter/pull/6685",
+            "source": "timeline_cross_reference"
+          },
+          {
+            "number": 6506,
+            "title": "Add Virtual Thread Group implementation",
+            "state": "OPEN",
+            "author": "milad-fa",
+            "url": "https://github.com/apache/jmeter/pull/6506",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-02T18:33:13Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.5
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 12,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 78
+      }
+    },
+    {
+      "id": "apache/jmeter#4540",
+      "repo": "apache/jmeter",
+      "number": 4540,
+      "title": "JSR223 Test Elements : Have code completion",
+      "url": "https://github.com/apache/jmeter/issues/4540",
+      "state": "OPEN",
+      "createdAt": "2017-10-24T09:01:58Z",
+      "updatedAt": "2026-11-21T08:20:03Z",
+      "labels": [
+        "enhancement",
+        "os: All",
+        "P2"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "@pmouawad ([Bug 61657](https://bz.apache.org/bugzilla//show_bug.cgi?id=61657&redirect=false)): This feature would be great. Anybody knows a working and viable OSS Apache Compatible...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #6860 by @orimarko (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9621,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 6860,
+            "title": "Add code completion for JSR223 scripts",
+            "state": "OPEN",
+            "author": "orimarko",
+            "url": "https://github.com/apache/jmeter/pull/6860",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-02T18:33:18Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.5
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 12,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 78
       }
     },
     {
@@ -1972,12 +1463,26 @@
           "archived": false,
           "disabled": false,
           "pullRequestCreationPolicy": "all",
-          "gates": [],
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `status-new`",
+              "source": "issue_triage"
+            }
+          ],
           "notes": [
             "External pull requests enabled (`pull_request_creation_policy: all`)"
           ]
         },
-        "claimSignals": [],
+        "claimSignals": [
+          {
+            "author": "benjaAguilar",
+            "createdAt": "2026-11-27T11:29:30Z",
+            "excerpt": "Hello! I'd be happy to work on this. Which approach would you prefer? CLI flag with request and split as options, defaulting to split to maintain backward compa...",
+            "url": "https://github.com/usebruno/bruno/issues/9970#issuecomment-7217135304"
+          }
+        ],
         "competingPrs": [
           {
             "number": 10008,
@@ -1988,7 +1493,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:29Z"
+        "inspectedAt": "2026-12-02T18:33:22Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -2050,7 +1555,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:28Z"
+        "inspectedAt": "2026-12-02T18:33:19Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -2113,7 +1618,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:28Z"
+        "inspectedAt": "2026-12-02T18:33:19Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -2126,6 +1631,67 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 78
+      }
+    },
+    {
+      "id": "apache/jmeter#6461",
+      "repo": "apache/jmeter",
+      "number": 6461,
+      "title": "Access Log Sampler should be able to use HttpClient4 and keep-alive connections",
+      "url": "https://github.com/apache/jmeter/issues/6461",
+      "state": "OPEN",
+      "createdAt": "2025-06-11T15:46:24Z",
+      "updatedAt": "2026-11-20T18:03:41Z",
+      "labels": [
+        "enhancement"
+      ],
+      "commentsCount": 5,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "Currently when running tests using the Access Log Sampler we pay the price of non-persistent connections. I would like to be able to run these tests with keepalives. _No response_ ...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #6859 by @orimarko (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9621,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 6859,
+            "title": "#6461 Add HTTP implementations to Access Log Sampler",
+            "state": "OPEN",
+            "author": "orimarko",
+            "url": "https://github.com/apache/jmeter/pull/6859",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-02T18:33:18Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.5
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 10,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 76
       }
     },
     {
@@ -2176,7 +1742,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:25Z"
+        "inspectedAt": "2026-12-02T18:33:11Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -2239,7 +1805,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:25Z"
+        "inspectedAt": "2026-12-02T18:33:11Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -2285,7 +1851,14 @@
           "archived": false,
           "disabled": false,
           "pullRequestCreationPolicy": "all",
-          "gates": [],
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `status-new`",
+              "source": "issue_triage"
+            }
+          ],
           "notes": [
             "External pull requests enabled (`pull_request_creation_policy: all`)"
           ]
@@ -2301,7 +1874,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:29Z"
+        "inspectedAt": "2026-12-02T18:33:22Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -2365,7 +1938,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:25Z"
+        "inspectedAt": "2026-12-02T18:33:10Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -2426,7 +1999,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T17:41:30Z"
+        "inspectedAt": "2026-12-02T18:33:23Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -2501,7 +2074,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:31Z"
+        "inspectedAt": "2026-12-02T18:33:23Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2514,6 +2087,67 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 86
+      }
+    },
+    {
+      "id": "usebruno/bruno#2657",
+      "repo": "usebruno/bruno",
+      "number": 2657,
+      "title": "Add --response-only or --raw CLI option to get the JSON responses without any Bruno metadata",
+      "url": "https://github.com/usebruno/bruno/issues/2657",
+      "state": "OPEN",
+      "createdAt": "2024-07-17T16:16:21Z",
+      "updatedAt": "2026-12-01T13:28:10Z",
+      "labels": [
+        "enhancement",
+        "mid-term-goal",
+        "module-cli"
+      ],
+      "commentsCount": 2,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [X] I've searched existing issues and found nothing related to my issue. I would like a way to use the CLI to just get the raw response json from the API I am querying without an...",
+      "preCheck": {
+        "verdict": "claimed",
+        "reasons": [
+          "Active claim comment by @benjaAguilar: \"Hello! I'd be happy to work on this issue. If someone could assign it to me, that would be great. I've recently worked on Bruno CLI and submitted a PR adding a ...\""
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48707,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [
+          {
+            "author": "benjaAguilar",
+            "createdAt": "2026-12-01T13:28:10Z",
+            "excerpt": "Hello! I'd be happy to work on this issue. If someone could assign it to me, that would be great. I've recently worked on Bruno CLI and submitted a PR adding a ...",
+            "url": "https://github.com/usebruno/bruno/issues/2657#issuecomment-7312673409"
+          }
+        ],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-02T18:33:20Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 16,
+        "recentSampleSize": 20,
+        "medianMergeHours": 123.4
+      },
+      "score": {
+        "velocity": 16,
+        "actionability": 18,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 74
       }
     },
     {
@@ -2561,7 +2195,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:29Z"
+        "inspectedAt": "2026-12-02T18:33:21Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -2630,7 +2264,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:30Z"
+        "inspectedAt": "2026-12-02T18:33:24Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2699,7 +2333,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:24Z"
+        "inspectedAt": "2026-12-02T18:33:10Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2768,7 +2402,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:30Z"
+        "inspectedAt": "2026-12-02T18:33:22Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2837,7 +2471,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:31Z"
+        "inspectedAt": "2026-12-02T18:33:24Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2906,7 +2540,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:24Z"
+        "inspectedAt": "2026-12-02T18:33:24Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2975,7 +2609,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:31Z"
+        "inspectedAt": "2026-12-02T18:33:23Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3044,7 +2678,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T17:41:30Z"
+        "inspectedAt": "2026-12-02T18:33:23Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3057,6 +2691,443 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 82
+      }
+    },
+    {
+      "id": "apache/jmeter#6418",
+      "repo": "apache/jmeter",
+      "number": 6418,
+      "title": "zstd is not supported by JMeter",
+      "url": "https://github.com/apache/jmeter/issues/6418",
+      "state": "OPEN",
+      "createdAt": "2025-02-05T14:31:27Z",
+      "updatedAt": "2026-11-19T19:56:21Z",
+      "labels": [
+        "defect",
+        "to-triage"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "The JSON response should be a valid JSON the expected response should look like this (as it does when we don't use zstd --, using Accept-Encoding: gzip, deflate, br): This is how t...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `to-triage` (issue_triage)",
+          "Issue carries gating/triage label `to-triage`"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9621,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `to-triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-02T18:33:18Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.5
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 16,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 82
+      }
+    },
+    {
+      "id": "apache/jmeter#6387",
+      "repo": "apache/jmeter",
+      "number": 6387,
+      "title": "how to use JDBC request when parameters have \"",
+      "url": "https://github.com/apache/jmeter/issues/6387",
+      "state": "OPEN",
+      "createdAt": "2024-12-10T08:45:53Z",
+      "updatedAt": "2026-11-23T08:56:10Z",
+      "labels": [
+        "to-triage",
+        "documentation"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "https://jmeter.apache.org/usermanual/component_reference.html#JDBC_Request I try to make a JDBC request `update user set nickname = ? where id = ?` Parameters is `${nickName},${id}...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `to-triage` (issue_triage)",
+          "Issue carries gating/triage label `to-triage`"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9621,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `to-triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-02T18:33:17Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.5
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 16,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 82
+      }
+    },
+    {
+      "id": "usebruno/bruno#10043",
+      "repo": "usebruno/bruno",
+      "number": 10043,
+      "title": "failed to load URL file:///opt/Bruno/resources/app.asar/web/index.html",
+      "url": "https://github.com/usebruno/bruno/issues/10043",
+      "state": "OPEN",
+      "createdAt": "2026-12-02T09:14:58Z",
+      "updatedAt": "2026-12-02T09:14:58Z",
+      "labels": [
+        "bug",
+        "status-new"
+      ],
+      "commentsCount": 0,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [ ] Slowing me down but I'm able to continue working. - [ ] Annoy...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `status-new` (issue_triage)",
+          "Issue carries gating/triage label `status-new`"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48707,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `status-new`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-02T18:33:20Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 16,
+        "recentSampleSize": 20,
+        "medianMergeHours": 123.4
+      },
+      "score": {
+        "velocity": 16,
+        "actionability": 26,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 82
+      }
+    },
+    {
+      "id": "apache/hop#8710",
+      "repo": "apache/hop",
+      "number": 8710,
+      "title": "Umbrella: Relational database connection & database plugin issues",
+      "url": "https://github.com/apache/hop/issues/8710",
+      "state": "OPEN",
+      "createdAt": "2026-09-30T15:49:49Z",
+      "updatedAt": "2026-11-17T10:02:00Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "This umbrella issue groups the open issues related to **Relational database connections, database types (dialects/drivers) and DB cache** so they can be reviewed, prioritized and f...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue is an umbrella or tracking ticket rather than a standalone PR (issue_triage)",
+          "Issue is an umbrella or tracking ticket rather than a standalone PR"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1556,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            },
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue is an umbrella or tracking ticket rather than a standalone PR",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-02T18:33:10Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 6.4
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 12,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 80
+      }
+    },
+    {
+      "id": "apache/hop#8709",
+      "repo": "apache/hop",
+      "number": 8709,
+      "title": "Umbrella: Projects and lifecycle environments issues",
+      "url": "https://github.com/apache/hop/issues/8709",
+      "state": "OPEN",
+      "createdAt": "2026-09-30T15:49:43Z",
+      "updatedAt": "2026-11-17T09:21:14Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "This umbrella issue groups the open issues related to **Projects & environments (projects plugin, lifecycle environments, PROJECT_HOME)** so they can be reviewed, prioritized and f...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue is an umbrella or tracking ticket rather than a standalone PR (issue_triage)",
+          "Issue is an umbrella or tracking ticket rather than a standalone PR"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1556,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            },
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue is an umbrella or tracking ticket rather than a standalone PR",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-02T18:33:23Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 6.4
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 12,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 80
+      }
+    },
+    {
+      "id": "apache/jmeter#5414",
+      "repo": "apache/jmeter",
+      "number": 5414,
+      "title": "Generate summary report may not output a summary line in the configured interval (summariser.interval)",
+      "url": "https://github.com/apache/jmeter/issues/5414",
+      "state": "OPEN",
+      "createdAt": "2020-10-08T14:31:54Z",
+      "updatedAt": "2026-11-29T10:29:14Z",
+      "labels": [
+        "os: All",
+        "P2",
+        "need info",
+        "keyword: FixedInTrunk"
+      ],
+      "commentsCount": 13,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "**nonealexq** ([Bug 64795](https://bz.apache.org/bugzilla//show_bug.cgi?id=64795&redirect=false)): Hello! I want to ask you how you can change this behavior of jmeter: When the tes...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `need info` (issue_triage)",
+          "Issue carries gating/triage label `need info`"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9621,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `need info`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-02T18:33:16Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.5
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 10,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 76
+      }
+    },
+    {
+      "id": "usebruno/bruno#10029",
+      "repo": "usebruno/bruno",
+      "number": 10029,
+      "title": "Add option to switch between tabs in recently used order",
+      "url": "https://github.com/usebruno/bruno/issues/10029",
+      "state": "OPEN",
+      "createdAt": "2026-12-01T11:20:45Z",
+      "updatedAt": "2026-12-01T11:20:45Z",
+      "labels": [
+        "enhancement",
+        "status-new"
+      ],
+      "commentsCount": 0,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [ ] Is something I've ...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `status-new` (issue_triage)",
+          "Issue carries gating/triage label `status-new`"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48707,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `status-new`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-02T18:33:21Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 16,
+        "recentSampleSize": 20,
+        "medianMergeHours": 123.4
+      },
+      "score": {
+        "velocity": 16,
+        "actionability": 14,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 70
       }
     }
   ],
@@ -3122,8 +3193,8 @@
       "isDraft": false,
       "updatedAt": "2026-12-01T12:13:07Z",
       "headRefOid": "daabcf42e270b4ac8f1dc31700edc36b732a6b6f",
-      "mergeable": "MERGEABLE",
-      "mergeStateStatus": "UNSTABLE",
+      "mergeable": "UNKNOWN",
+      "mergeStateStatus": "UNKNOWN",
       "reviewDecision": null,
       "category": "waiting",
       "actionReasons": [
