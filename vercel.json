@@ -6,14 +6,21 @@
     },
     "api": {
       "root": "services/api",
-      "entrypoint": "api/check.rs"
+      "entrypoint": "api/check.rs",
+      "routes": [
+        {
+          "src": "/(.*)",
+          "dest": "/index"
+        }
+      ]
     }
   },
   "rewrites": [
     {
       "source": "/api/(.*)",
       "destination": {
-        "service": "api"
+        "service": "api",
+        "path": "/index"
       }
     },
     {
