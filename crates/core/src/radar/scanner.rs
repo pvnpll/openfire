@@ -16,8 +16,8 @@ use crate::types::{
 };
 use crate::watchtower::fetch_pull_request_watchtower;
 
-const SEARCH_CONCURRENCY: usize = 4;
-const PRECHECK_CONCURRENCY: usize = 4;
+const SEARCH_CONCURRENCY: usize = 2;
+const PRECHECK_CONCURRENCY: usize = 3;
 const MAX_ISSUES_PER_SEARCH: usize = 30;
 const RADAR_SNAPSHOT_SCHEMA_VERSION: u8 = 1;
 
@@ -72,10 +72,12 @@ pub fn build_stack_search_query(profile: &StackProfile) -> String {
         .join(",");
 
     if labels_clause.is_empty() {
-        format!("is:issue is:open no:assignee language:{primary_lang} created:>={since_date}")
+        format!(
+            "is:issue is:open no:assignee stars:>=200 language:{primary_lang} created:>={since_date} sort:updated-desc"
+        )
     } else {
         format!(
-            "is:issue is:open no:assignee language:{primary_lang} label:{labels_clause} created:>={since_date}"
+            "is:issue is:open no:assignee stars:>=200 language:{primary_lang} label:{labels_clause} created:>={since_date} sort:updated-desc"
         )
     }
 }
@@ -278,12 +280,12 @@ pub fn build_radar_snapshot(
 }
 
 /// Runs discovery, Watchtower open PR triage, and merged contribution export concurrently
-/// to produce a complete [`RadarSnapshot`].
-pub async fn generate_radar_snapshot(
+/// to produce a complete [`RadarSnapshot`] plus non-fatal discovery warnings.
+pub async fn generate_radar_snapshot_with_warnings(
     client: Arc<dyn GitHubClient>,
     config: &RadarConfig,
     pr_limit: u8,
-) -> Result<RadarSnapshot, GitHubClientError> {
+) -> Result<(RadarSnapshot, Vec<DiscoveryWarning>), GitHubClientError> {
     let discovery_fut = discover_candidates(Arc::clone(&client), config);
 
     let (discovery, watchtower, merged_exports) = match config.github_user.as_deref() {
@@ -298,12 +300,20 @@ pub async fn generate_radar_snapshot(
         }
     };
 
-    Ok(build_radar_snapshot(
-        config,
-        discovery,
-        watchtower,
-        merged_exports,
-    ))
+    let warnings = discovery.warnings.clone();
+    let snapshot = build_radar_snapshot(config, discovery, watchtower, merged_exports);
+    Ok((snapshot, warnings))
+}
+
+/// Runs discovery, Watchtower open PR triage, and merged contribution export concurrently
+/// to produce a complete [`RadarSnapshot`].
+pub async fn generate_radar_snapshot(
+    client: Arc<dyn GitHubClient>,
+    config: &RadarConfig,
+    pr_limit: u8,
+) -> Result<RadarSnapshot, GitHubClientError> {
+    let (snapshot, _) = generate_radar_snapshot_with_warnings(client, config, pr_limit).await?;
+    Ok(snapshot)
 }
 
 fn build_search_jobs(config: &RadarConfig) -> Vec<SearchJob> {

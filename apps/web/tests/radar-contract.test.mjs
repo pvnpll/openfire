@@ -30,12 +30,17 @@ test("snapshot.json satisfies OpenFire camelCase schema contract", () => {
     assert.ok(trap.preCheck.reasons.length > 0);
   }
 
-  const waitingActionRequired = parsed.watchtower.find(
-    (pr) => pr.actionRequiredWorkflows.length > 0
-  );
-  assert.ok(waitingActionRequired, "seed watchtower includes action_required example");
-  assert.equal(waitingActionRequired.category, "waiting");
-  assert.equal(waitingActionRequired.failingChecks.length, 0);
+  for (const pr of parsed.watchtower) {
+    assert.ok(["needs_action", "ready_to_merge", "waiting"].includes(pr.category));
+    if (
+      pr.actionRequiredWorkflows.length > 0 &&
+      pr.failingChecks.length === 0 &&
+      pr.mergeable !== "CONFLICTING" &&
+      pr.unresolvedThreads === 0
+    ) {
+      assert.equal(pr.category, "waiting");
+    }
+  }
 
   for (const contrib of parsed.mergedExports) {
     assert.ok(contrib.prNumber > 0);

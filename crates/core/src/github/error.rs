@@ -38,7 +38,11 @@ impl GitHubClientError {
     #[must_use]
     pub fn is_retryable(&self) -> bool {
         match self {
-            Self::RateLimited { status, .. } => *status == 429,
+            Self::RateLimited {
+                status,
+                retry_after_secs,
+                ..
+            } => *status == 429 || (*status == 403 && retry_after_secs.is_some()),
             Self::ServerError { status, .. } => *status >= 500,
             Self::Http(err) => err.is_timeout() || err.is_connect(),
             Self::Unauthorized

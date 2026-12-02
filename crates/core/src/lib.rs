@@ -30,7 +30,7 @@ pub use precheck::{
 pub use radar::{
     DiscoveryReport, DiscoveryWarning, build_radar_snapshot, build_stack_search_query,
     calculate_velocity_metrics, compute_repo_velocity, discover_candidates, extract_repro_summary,
-    generate_radar_snapshot, score_candidate,
+    generate_radar_snapshot, generate_radar_snapshot_with_warnings, score_candidate,
 };
 pub use types::*;
 pub use watchtower::{classify_open_pr, fetch_pull_request_watchtower};

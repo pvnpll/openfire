@@ -6,8 +6,8 @@ use openfire_core::{
     CandidateIssue, ConfigError, EnvOptions, GitHubClient, GitHubClientError, GitHubIssueDetail,
     PreCheckResult, StackKey, WatchtowerCategory, check_issue_eligibility, discover_candidates,
     export_merged_contributions, fetch_pull_request_watchtower, format_contributions_json,
-    format_contributions_ts, generate_radar_snapshot, parse_issue_url, resolve_github_user,
-    resolve_radar_config,
+    format_contributions_ts, generate_radar_snapshot_with_warnings, parse_issue_url,
+    resolve_github_user, resolve_radar_config,
 };
 use serde::Serialize;
 
@@ -210,7 +210,11 @@ async fn run_snapshot(
         args.limit,
     )?;
 
-    let snapshot = generate_radar_snapshot(client, &resolved.config, args.pr_limit).await?;
+    let (snapshot, warnings) =
+        generate_radar_snapshot_with_warnings(client, &resolved.config, args.pr_limit).await?;
+    for warning in &warnings {
+        eprintln!("warning [{}]: {}", warning.scope, warning.message);
+    }
     let pretty_json = format!("{}\n", serde_json::to_string_pretty(&snapshot)?);
     write_text_file(&args.out, &pretty_json)?;
 

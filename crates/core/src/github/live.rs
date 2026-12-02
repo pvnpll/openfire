@@ -247,23 +247,32 @@ impl GitHubClient for ReqwestGitHubClient {
             ));
         }
 
-        let page_size = per_page.clamp(1, 100);
-        let params = [
-            ("q", trimmed.to_string()),
-            ("per_page", page_size.to_string()),
-            ("sort", "updated".to_string()),
-            ("order", "desc".to_string()),
-        ];
-
-        let resp: RestSearchIssuesResponse = self
-            .get_json("/search/issues", &params, "search/issues")
+        let search_query = if trimmed.contains("sort:") {
+            trimmed.to_string()
+        } else {
+            format!("{trimmed} sort:updated-desc")
+        };
+        let first = i64::from(per_page.clamp(1, 50));
+        let data: IssueSearchGraphQlData = self
+            .post_graphql(
+                SEARCH_ISSUES_QUERY,
+                json!({
+                    "query": search_query,
+                    "first": first,
+                }),
+                "search_issues",
+            )
             .await?;
 
-        Ok(resp
-            .items
+        Ok(data
+            .search
+            .nodes
             .into_iter()
-            .filter(|item| item.pull_request.is_none())
-            .filter_map(map_rest_issue)
+            .flatten()
+            .filter_map(|node| match node {
+                IssueSearchNode::Issue(issue) => Some(map_graphql_issue(*issue)),
+                IssueSearchNode::Other => None,
+            })
             .collect())
     }
 
@@ -495,32 +504,36 @@ impl GitHubClient for ReqwestGitHubClient {
             PrQueryState::All => "",
         };
         let full_query = if query.trim().is_empty() {
-            format!("repo:{owner}/{repo} is:pr{state_clause}")
+            format!("repo:{owner}/{repo} is:pr{state_clause} sort:updated-desc")
         } else {
-            format!("repo:{owner}/{repo} is:pr{state_clause} {}", query.trim())
+            format!(
+                "repo:{owner}/{repo} is:pr{state_clause} {} sort:updated-desc",
+                query.trim()
+            )
         };
 
-        let page_size = per_page.clamp(1, 100);
-        let params = [
-            ("q", full_query),
-            ("per_page", page_size.to_string()),
-            ("sort", "updated".to_string()),
-            ("order", "desc".to_string()),
-        ];
-
-        let resp: RestSearchPrsResponse = self
-            .get_json(
-                "/search/issues",
-                &params,
+        let first = i64::from(per_page.clamp(1, 50));
+        let data: RepoPrSearchGraphQlData = self
+            .post_graphql(
+                SEARCH_REPO_PRS_QUERY,
+                json!({
+                    "query": full_query,
+                    "first": first,
+                }),
                 &format!("search_repo_prs:{owner}/{repo}"),
             )
             .await?;
 
         let repo_full = format!("{owner}/{repo}");
-        Ok(resp
-            .items
+        Ok(data
+            .search
+            .nodes
             .into_iter()
-            .map(|item| map_rest_search_pr(&repo_full, item))
+            .flatten()
+            .filter_map(|node| match node {
+                RepoPrSearchNode::PullRequest(pr) => Some(map_graphql_search_pr(&repo_full, *pr)),
+                RepoPrSearchNode::Other => None,
+            })
             .collect())
     }
 
@@ -734,43 +747,33 @@ fn extract_api_message(body_text: &str) -> Option<String> {
         })
 }
 
-fn parse_repo_from_urls(repository_url: Option<&str>, html_url: &str) -> Option<String> {
-    if let Some(repo_url) = repository_url
-        && let Some(idx) = repo_url.find("/repos/")
-    {
-        let tail = &repo_url[idx + "/repos/".len()..];
-        let parts: Vec<&str> = tail.split('/').filter(|s| !s.is_empty()).collect();
-        if parts.len() >= 2 {
-            return Some(format!("{}/{}", parts[0], parts[1]));
-        }
-    }
-
-    let stripped = html_url
-        .trim_start_matches("https://github.com/")
-        .trim_start_matches("http://github.com/");
-    let parts: Vec<&str> = stripped.split('/').collect();
-    if parts.len() >= 2 && !parts[0].is_empty() && !parts[1].is_empty() {
-        return Some(format!("{}/{}", parts[0], parts[1]));
-    }
-    None
-}
-
-fn map_rest_issue(raw: RestIssueItem) -> Option<GitHubIssueDetail> {
-    let repo = parse_repo_from_urls(raw.repository_url.as_deref(), &raw.html_url)?;
-    Some(GitHubIssueDetail {
-        repo,
+fn map_graphql_issue(raw: GraphQlSearchIssueNode) -> GitHubIssueDetail {
+    GitHubIssueDetail {
+        repo: raw.repository.name_with_owner,
         number: raw.number,
         title: raw.title,
-        html_url: raw.html_url,
+        html_url: raw.url,
         state: map_issue_state(&raw.state),
-        author: raw.user.map_or_else(String::new, |u| u.login),
-        assignees: raw.assignees.into_iter().map(|a| a.login).collect(),
-        labels: raw.labels.into_iter().map(|l| l.name).collect(),
-        body: raw.body.unwrap_or_default(),
+        author: raw.author.map_or_else(String::new, |a| a.login),
+        assignees: raw
+            .assignees
+            .nodes
+            .into_iter()
+            .flatten()
+            .map(|a| a.login)
+            .collect(),
+        labels: raw
+            .labels
+            .nodes
+            .into_iter()
+            .flatten()
+            .map(|l| l.name)
+            .collect(),
+        body: raw.body,
         created_at: raw.created_at,
         updated_at: raw.updated_at,
-        comments_count: raw.comments,
-    })
+        comments_count: raw.comments.total_count,
+    }
 }
 
 fn map_rest_comment(raw: RestCommentItem) -> GitHubComment {
@@ -817,33 +820,30 @@ fn map_rest_pull(repo_full: &str, raw: RestPullItem) -> GitHubPrSummary {
     }
 }
 
-fn map_rest_search_pr(repo_full: &str, raw: RestSearchPrItem) -> GitHubPrSummary {
-    let (author, is_bot) = match raw.user {
-        Some(u) => (u.login, u.user_type.as_deref() == Some("Bot")),
+fn map_graphql_search_pr(repo_full: &str, raw: GraphQlSearchPrNode) -> GitHubPrSummary {
+    let (author, is_bot) = match raw.author {
+        Some(a) => (a.login, a.actor_type.as_deref() == Some("Bot")),
         None => (String::new(), false),
     };
-    let merged_at = raw.pull_request.and_then(|pr| pr.merged_at);
-    let state = if merged_at.is_some() {
+    let state = if raw.merged_at.is_some() {
         PrState::Merged
-    } else if raw.state.eq_ignore_ascii_case("open") {
-        PrState::Open
     } else {
-        PrState::Closed
+        map_graphql_pr_state(&raw.state)
     };
 
     GitHubPrSummary {
         repo: repo_full.to_string(),
         number: raw.number,
         title: raw.title,
-        html_url: raw.html_url,
+        html_url: raw.url,
         state,
         author,
         is_bot,
-        is_draft: raw.draft,
+        is_draft: raw.is_draft,
         created_at: raw.created_at,
         updated_at: raw.updated_at,
-        merged_at,
-        body: raw.body.unwrap_or_default(),
+        merged_at: raw.merged_at,
+        body: raw.body,
     }
 }
 
@@ -1248,14 +1248,149 @@ query AuthorMergedPrs($query: String!, $first: Int!) {
 }
 "#;
 
+const SEARCH_ISSUES_QUERY: &str = r#"
+query SearchIssues($query: String!, $first: Int!) {
+  search(query: $query, type: ISSUE, first: $first) {
+    nodes {
+      __typename
+      ... on Issue {
+        repository { nameWithOwner }
+        number
+        title
+        url
+        state
+        author { login }
+        assignees(first: 10) { nodes { login } }
+        labels(first: 20) { nodes { name } }
+        body
+        createdAt
+        updatedAt
+        comments { totalCount }
+      }
+    }
+  }
+}
+"#;
+
+const SEARCH_REPO_PRS_QUERY: &str = r#"
+query SearchRepoPrs($query: String!, $first: Int!) {
+  search(query: $query, type: ISSUE, first: $first) {
+    nodes {
+      __typename
+      ... on PullRequest {
+        number
+        title
+        url
+        state
+        isDraft
+        createdAt
+        updatedAt
+        mergedAt
+        body
+        author {
+          __typename
+          login
+        }
+      }
+    }
+  }
+}
+"#;
+
 #[derive(Deserialize)]
-struct RestSearchIssuesResponse {
-    items: Vec<RestIssueItem>,
+struct IssueSearchGraphQlData {
+    search: IssueSearchConnection,
 }
 
 #[derive(Deserialize)]
-struct RestSearchPrsResponse {
-    items: Vec<RestSearchPrItem>,
+struct IssueSearchConnection {
+    nodes: Vec<Option<IssueSearchNode>>,
+}
+
+#[derive(Deserialize)]
+#[serde(tag = "__typename")]
+enum IssueSearchNode {
+    Issue(Box<GraphQlSearchIssueNode>),
+    #[serde(other)]
+    Other,
+}
+
+#[derive(Deserialize)]
+#[serde(rename_all = "camelCase")]
+struct GraphQlSearchIssueNode {
+    repository: GraphQlRepoName,
+    number: u64,
+    title: String,
+    url: String,
+    state: String,
+    author: Option<GraphQlActor>,
+    assignees: GraphQlAssigneeConnection,
+    labels: GraphQlLabelConnection,
+    body: String,
+    created_at: String,
+    updated_at: String,
+    comments: GraphQlTotalCount,
+}
+
+#[derive(Deserialize)]
+struct GraphQlAssigneeConnection {
+    nodes: Vec<Option<GraphQlActor>>,
+}
+
+#[derive(Deserialize)]
+struct GraphQlLabelConnection {
+    nodes: Vec<Option<GraphQlLabelNode>>,
+}
+
+#[derive(Deserialize)]
+struct GraphQlLabelNode {
+    name: String,
+}
+
+#[derive(Deserialize)]
+#[serde(rename_all = "camelCase")]
+struct GraphQlTotalCount {
+    total_count: u32,
+}
+
+#[derive(Deserialize)]
+struct RepoPrSearchGraphQlData {
+    search: RepoPrSearchConnection,
+}
+
+#[derive(Deserialize)]
+struct RepoPrSearchConnection {
+    nodes: Vec<Option<RepoPrSearchNode>>,
+}
+
+#[derive(Deserialize)]
+#[serde(tag = "__typename")]
+enum RepoPrSearchNode {
+    PullRequest(Box<GraphQlSearchPrNode>),
+    #[serde(other)]
+    Other,
+}
+
+#[derive(Deserialize)]
+#[serde(rename_all = "camelCase")]
+struct GraphQlSearchPrNode {
+    number: u64,
+    title: String,
+    url: String,
+    state: String,
+    is_draft: bool,
+    created_at: String,
+    updated_at: String,
+    merged_at: Option<String>,
+    body: String,
+    author: Option<GraphQlTypedActor>,
+}
+
+#[derive(Deserialize)]
+struct GraphQlTypedActor {
+    #[serde(rename = "__typename")]
+    actor_type: Option<String>,
+    login: String,
 }
 
 #[derive(Deserialize)]
@@ -1274,28 +1409,7 @@ struct RestIssueItem {
     updated_at: String,
     #[serde(default)]
     comments: u32,
-    repository_url: Option<String>,
     pull_request: Option<Value>,
-}
-
-#[derive(Deserialize)]
-struct RestSearchPrItem {
-    number: u64,
-    title: String,
-    html_url: String,
-    state: String,
-    user: Option<RestUser>,
-    #[serde(default)]
-    draft: bool,
-    created_at: String,
-    updated_at: String,
-    body: Option<String>,
-    pull_request: Option<RestSearchPrMeta>,
-}
-
-#[derive(Deserialize)]
-struct RestSearchPrMeta {
-    merged_at: Option<String>,
 }
 
 #[derive(Deserialize)]
@@ -2096,6 +2210,95 @@ mod tests {
             open_prs[0].actions_runs[0].conclusion.as_deref(),
             Some("ACTION_REQUIRED")
         );
+
+        handle.await.expect("server");
+    }
+
+    #[tokio::test]
+    async fn parses_graphql_issue_and_repo_pr_search_results() {
+        let issues_body = serde_json::json!({
+            "data": {
+                "search": {
+                    "nodes": [
+                        {
+                            "__typename": "Issue",
+                            "repository": { "nameWithOwner": "apache/hop" },
+                            "number": 9837,
+                            "title": "[Bug]: hop-config.json lost",
+                            "url": "https://github.com/apache/hop/issues/9837",
+                            "state": "OPEN",
+                            "author": { "login": "reporter" },
+                            "assignees": { "nodes": [] },
+                            "labels": { "nodes": [{ "name": "bug" }] },
+                            "body": "Steps to reproduce...",
+                            "createdAt": "2026-11-30T10:00:00Z",
+                            "updatedAt": "2026-12-01T10:00:00Z",
+                            "comments": { "totalCount": 2 }
+                        }
+                    ]
+                }
+            }
+        })
+        .to_string();
+
+        let prs_body = serde_json::json!({
+            "data": {
+                "search": {
+                    "nodes": [
+                        {
+                            "__typename": "PullRequest",
+                            "number": 9900,
+                            "title": "fix: atomic config rename (#9837)",
+                            "url": "https://github.com/apache/hop/pull/9900",
+                            "state": "OPEN",
+                            "isDraft": false,
+                            "createdAt": "2026-12-01T11:00:00Z",
+                            "updatedAt": "2026-12-01T12:00:00Z",
+                            "mergedAt": null,
+                            "body": "Fixes #9837",
+                            "author": { "__typename": "User", "login": "dev-1" }
+                        }
+                    ]
+                }
+            }
+        })
+        .to_string();
+
+        let (base_url, _requests, handle) = spawn_stub_server(vec![
+            TestResponse {
+                status: 200,
+                headers: vec![],
+                body: issues_body,
+            },
+            TestResponse {
+                status: 200,
+                headers: vec![],
+                body: prs_body,
+            },
+        ])
+        .await;
+
+        let client =
+            ReqwestGitHubClient::with_options("stub-token", base_url, RetryPolicy::default())
+                .expect("client");
+
+        let issues = client
+            .search_issues("repo:apache/hop is:issue is:open", 10)
+            .await
+            .expect("issues");
+        assert_eq!(issues.len(), 1);
+        assert_eq!(issues[0].repo, "apache/hop");
+        assert_eq!(issues[0].number, 9837);
+        assert_eq!(issues[0].comments_count, 2);
+
+        let prs = client
+            .search_repo_prs("apache", "hop", "9837", PrQueryState::All, 10)
+            .await
+            .expect("prs");
+        assert_eq!(prs.len(), 1);
+        assert_eq!(prs[0].number, 9900);
+        assert!(!prs[0].is_bot);
+        assert_eq!(prs[0].state, PrState::Open);
 
         handle.await.expect("server");
     }
