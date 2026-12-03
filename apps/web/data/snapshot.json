@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T18:33:24Z",
+  "generatedAt": "2026-12-03T10:08:46Z",
   "author": "pvnpll",
   "watchlist": [
     "apache/hop",
@@ -47,7 +47,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
+          "stars": 9623,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -60,7 +60,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:15Z"
+        "inspectedAt": "2026-12-03T10:08:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -103,7 +103,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
+          "stars": 9623,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -116,7 +116,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:14Z"
+        "inspectedAt": "2026-12-03T10:08:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -159,7 +159,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
+          "stars": 9623,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -172,7 +172,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:16Z"
+        "inspectedAt": "2026-12-03T10:08:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -182,6 +182,60 @@
       "score": {
         "velocity": 26,
         "actionability": 14,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 80
+      }
+    },
+    {
+      "id": "usebruno/bruno#8182",
+      "repo": "usebruno/bruno",
+      "number": 8182,
+      "title": "imported collections not in the workspace folder?",
+      "url": "https://github.com/usebruno/bruno/issues/8182",
+      "state": "OPEN",
+      "createdAt": "2026-06-04T10:35:49Z",
+      "updatedAt": "2026-11-27T03:41:52Z",
+      "labels": [
+        "bug"
+      ],
+      "commentsCount": 5,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] making Bruno unusable for me - [ ] slowing me down but I'm able to continue working - [x] annoyin...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Zero active claims across 5 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48710,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-03T10:08:45Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 15,
+        "recentSampleSize": 20,
+        "medianMergeHours": 123.5
+      },
+      "score": {
+        "velocity": 16,
+        "actionability": 24,
         "repoHealth": 20,
         "stackFit": 20,
         "total": 80
@@ -213,7 +267,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48707,
+          "stars": 48710,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -226,12 +280,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:20Z"
+        "inspectedAt": "2026-12-03T10:08:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
+        "recentExternalMergedCount": 15,
         "recentSampleSize": 20,
-        "medianMergeHours": 123.4
+        "medianMergeHours": 123.5
       },
       "score": {
         "velocity": 16,
@@ -242,37 +296,34 @@
       }
     },
     {
-      "id": "apache/opennlp#1628",
-      "repo": "apache/opennlp",
-      "number": 1628,
-      "title": "[OPENNLP-1223] Add NameFinder model based on Tiger",
-      "url": "https://github.com/apache/opennlp/issues/1628",
+      "id": "usebruno/bruno#7899",
+      "repo": "usebruno/bruno",
+      "number": 7899,
+      "title": "Option to ignore adding the charset to the Content-Type for file/binary body options",
+      "url": "https://github.com/usebruno/bruno/issues/7899",
       "state": "OPEN",
-      "createdAt": "2026-11-19T07:57:43Z",
-      "updatedAt": "2026-11-19T08:45:18Z",
+      "createdAt": "2026-04-30T23:17:35Z",
+      "updatedAt": "2026-11-30T14:05:20Z",
       "labels": [
-        "new feature",
-        "component: models",
-        "imported-jira-issue",
-        "component: name finder"
+        "enhancement"
       ],
-      "commentsCount": 7,
-      "stack": "java",
+      "commentsCount": 2,
+      "stack": "typescript",
       "inWatchlist": true,
-      "reproSummary": "<p>Add NameFinder model based on the Tiger treebank 2.2 (Universität Stuttgart - www.ims.uni-stuttgart.de/forschung/ressourcen/korpora/tiger.html)</p> <p> h3. Tasks:</p> <p>1.) add...",
+      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] blocks me from using Bruno - [x] would improve my quality of life in Bruno - [ ] is something I've ...",
       "preCheck": {
         "verdict": "ready",
         "reasons": [
           "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Zero active claims across 7 issue comment(s)",
+          "Zero active claims across 2 issue comment(s)",
           "Zero competing PRs referencing this issue"
         ],
         "policy": {
-          "repo": "apache/opennlp",
-          "url": "https://github.com/apache/opennlp",
-          "stars": 1606,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48710,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
           "archived": false,
           "disabled": false,
           "pullRequestCreationPolicy": "all",
@@ -283,39 +334,40 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:11Z"
+        "inspectedAt": "2026-12-03T10:08:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 14,
-        "medianMergeHours": 38.1
+        "recentExternalMergedCount": 15,
+        "recentSampleSize": 20,
+        "medianMergeHours": 123.5
       },
       "score": {
-        "velocity": 26,
-        "actionability": 14,
-        "repoHealth": 18,
+        "velocity": 16,
+        "actionability": 18,
+        "repoHealth": 20,
         "stackFit": 20,
-        "total": 78
+        "total": 74
       }
     },
     {
-      "id": "apache/opennlp#1629",
+      "id": "apache/opennlp#1638",
       "repo": "apache/opennlp",
-      "number": 1629,
-      "title": "[OPENNLP-1316] Expand common contractions in the english language",
-      "url": "https://github.com/apache/opennlp/issues/1629",
+      "number": 1638,
+      "title": "[OPENNLP-1739] Switch package name to org.apache.opennlp ",
+      "url": "https://github.com/apache/opennlp/issues/1638",
       "state": "OPEN",
-      "createdAt": "2026-11-19T07:57:58Z",
-      "updatedAt": "2026-11-19T08:45:15Z",
+      "createdAt": "2026-11-19T07:58:27Z",
+      "updatedAt": "2026-12-03T09:52:07Z",
       "labels": [
-        "new feature",
-        "component: tokenizer",
+        "improvement",
+        "breaking change",
+        "component: api",
         "imported-jira-issue"
       ],
       "commentsCount": 1,
       "stack": "java",
       "inWatchlist": true,
-      "reproSummary": "<p>Hi, I want to know if OPENNLP needs to expand contractions.</p> <p>i.g. <ins><em><b>n't</b></em></ins> -&gt; <em><b>not</b></em>, <ins><em><b>'ve</b></em></ins> -&gt; <em><b>hav...",
+      "reproSummary": "No Description --- <details><summary><i>Originally reported by <a title=\"Richard Zowalla\" href=\"https://issues.apache.org/jira/secure/ViewProfile.jspa?name=rzo1\">rzo1</a>, imported...",
       "preCheck": {
         "verdict": "ready",
         "reasons": [
@@ -339,19 +391,19 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:12Z"
+        "inspectedAt": "2026-12-03T10:08:46Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 14,
-        "medianMergeHours": 38.1
+        "recentExternalMergedCount": 16,
+        "recentSampleSize": 16,
+        "medianMergeHours": 157.5
       },
       "score": {
-        "velocity": 26,
-        "actionability": 12,
+        "velocity": 16,
+        "actionability": 14,
         "repoHealth": 18,
         "stackFit": 20,
-        "total": 76
+        "total": 68
       }
     },
     {
@@ -395,147 +447,23 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:11Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 14,
-        "medianMergeHours": 38.1
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 12,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 76
-      }
-    },
-    {
-      "id": "usebruno/bruno#7899",
-      "repo": "usebruno/bruno",
-      "number": 7899,
-      "title": "Option to ignore adding the charset to the Content-Type for file/binary body options",
-      "url": "https://github.com/usebruno/bruno/issues/7899",
-      "state": "OPEN",
-      "createdAt": "2026-04-30T23:17:35Z",
-      "updatedAt": "2026-11-30T14:05:20Z",
-      "labels": [
-        "enhancement"
-      ],
-      "commentsCount": 2,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] blocks me from using Bruno - [x] would improve my quality of life in Bruno - [ ] is something I've ...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Zero active claims across 2 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48707,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:21Z"
+        "inspectedAt": "2026-12-03T10:08:40Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
-        "recentSampleSize": 20,
-        "medianMergeHours": 123.4
+        "recentSampleSize": 16,
+        "medianMergeHours": 157.5
       },
       "score": {
         "velocity": 16,
-        "actionability": 18,
-        "repoHealth": 20,
+        "actionability": 12,
+        "repoHealth": 18,
         "stackFit": 20,
-        "total": 74
+        "total": 66
       }
     }
   ],
   "filteredOut": [
-    {
-      "id": "apache/opennlp#1682",
-      "repo": "apache/opennlp",
-      "number": 1682,
-      "title": "SimpleTokenizer returns invalid line-break offsets when keepNewLines is enabled",
-      "url": "https://github.com/apache/opennlp/issues/1682",
-      "state": "OPEN",
-      "createdAt": "2026-11-19T12:14:20Z",
-      "updatedAt": "2026-11-29T21:56:09Z",
-      "labels": [
-        "bug",
-        "component: tokenizer"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "With `keepNewLines=true`, `SimpleTokenizer` uses the previous token’s start position when creating a span for a line break. This causes two problems: - A leading line break, includ...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #1683 by @krickert (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/opennlp",
-          "url": "https://github.com/apache/opennlp",
-          "stars": 1606,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 1683,
-            "title": "GH-1682: Fix retained line-break offsets in SimpleTokenizer",
-            "state": "OPEN",
-            "author": "krickert",
-            "url": "https://github.com/apache/opennlp/pull/1683",
-            "source": "timeline_cross_reference"
-          },
-          {
-            "number": 43,
-            "title": "GH-1682: Preserve SimpleTokenizer line-break offsets",
-            "state": "CLOSED",
-            "author": "krickert",
-            "url": "https://github.com/ai-pipestream/opennlp/pull/43",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-02T18:33:24Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 14,
-        "medianMergeHours": 38.1
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 26,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 90
-      }
-    },
     {
       "id": "apache/jmeter#6896",
       "repo": "apache/jmeter",
@@ -558,7 +486,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
+          "stars": 9623,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -580,7 +508,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T18:33:13Z"
+        "inspectedAt": "2026-12-03T10:08:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -617,7 +545,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
+          "stars": 9623,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -639,7 +567,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T18:33:14Z"
+        "inspectedAt": "2026-12-03T10:08:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -655,212 +583,67 @@
       }
     },
     {
-      "id": "apache/opennlp#1579",
-      "repo": "apache/opennlp",
-      "number": 1579,
-      "title": "AbstractModelReader does not validate outcome-pattern counts — attacker-controlled model file causes AIOOBE DoS (or silently loads a null-Context model)",
-      "url": "https://github.com/apache/opennlp/issues/1579",
+      "id": "apache/hop#9851",
+      "repo": "apache/hop",
+      "number": 9851,
+      "title": "Add KingbaseES V9 database plugin (PostgreSQL and Oracle compatibility modes)",
+      "url": "https://github.com/apache/hop/issues/9851",
       "state": "OPEN",
-      "createdAt": "2026-11-17T02:43:28Z",
-      "updatedAt": "2026-11-21T13:45:13Z",
-      "labels": [
-        "bug",
-        "component: ml",
-        "backport: 2.x"
-      ],
-      "commentsCount": 2,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "`getOutcomes()` and `getPredicates()` already enforce `ResourceLimits` caps, but the count stored in `pattern[0]` (number of contexts for that outcome pattern) is **never cross-che...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #1698 by @gelatoni-xh (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/opennlp",
-          "url": "https://github.com/apache/opennlp",
-          "stars": 1606,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [
-          {
-            "author": "gelatoni-xh",
-            "createdAt": "2026-11-21T13:45:13Z",
-            "excerpt": "I’ve reviewed the shared model reader and would like to work on this issue. I’ll account for its impact on existing model loading.",
-            "url": "https://github.com/apache/opennlp/issues/1579#issuecomment-7063553387"
-          }
-        ],
-        "competingPrs": [
-          {
-            "number": 1698,
-            "title": "GH-1579: Reject invalid outcome-pattern counts when loading models",
-            "state": "OPEN",
-            "author": "gelatoni-xh",
-            "url": "https://github.com/apache/opennlp/pull/1698",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-02T18:33:24Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 14,
-        "medianMergeHours": 38.1
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 24,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 88
-      }
-    },
-    {
-      "id": "apache/opennlp#1700",
-      "repo": "apache/opennlp",
-      "number": 1700,
-      "title": "Validate outcome indices in outcome patterns when loading models",
-      "url": "https://github.com/apache/opennlp/issues/1700",
-      "state": "OPEN",
-      "createdAt": "2026-11-24T18:41:36Z",
-      "updatedAt": "2026-11-24T18:41:36Z",
-      "labels": [
-        "bug",
-        "component: ml"
-      ],
+      "createdAt": "2026-12-03T04:51:21Z",
+      "updatedAt": "2026-12-03T04:52:50Z",
+      "labels": [],
       "commentsCount": 0,
       "stack": "java",
       "inWatchlist": true,
-      "reproSummary": "AbstractModelReader.getParameters checks the context count of each outcome pattern (#1579), but not the outcome indices that follow it. A pattern such as `1 99` in a model with one...",
+      "reproSummary": "KingbaseES V8R6 / V9 databases are accessed with the `com.kingbase8.Driver` JDBC driver and the `jdbc:kingbase8://` URL. Apache Hop currently ships a `kingbasees` database plugin t...",
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing open PR #1698 by @gelatoni-xh (timeline_cross_reference)",
-          "Competing merged PR #761 by @dependabot (pr_number_reference)"
+          "Competing open PR #9850 by @slashEnter (timeline_cross_reference)"
         ],
         "policy": {
-          "repo": "apache/opennlp",
-          "url": "https://github.com/apache/opennlp",
-          "stars": 1606,
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1557,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
           "disabled": false,
           "pullRequestCreationPolicy": "all",
-          "gates": [],
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            }
+          ],
           "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
             "External pull requests enabled (`pull_request_creation_policy: all`)"
           ]
         },
         "claimSignals": [],
         "competingPrs": [
           {
-            "number": 1698,
-            "title": "GH-1579: Reject invalid outcome-pattern counts when loading models",
+            "number": 9850,
+            "title": "Add KingbaseES V9 database plugin (PostgreSQL and Oracle compatibility modes)",
             "state": "OPEN",
-            "author": "gelatoni-xh",
-            "url": "https://github.com/apache/opennlp/pull/1698",
-            "source": "timeline_cross_reference"
-          },
-          {
-            "number": 761,
-            "title": "OPENNLP-1722: Update jacoco-maven-plugin to 0.8.13",
-            "state": "MERGED",
-            "author": "dependabot",
-            "url": "https://github.com/apache/opennlp/pull/761",
-            "source": "pr_number_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-02T18:33:24Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 14,
-        "medianMergeHours": 38.1
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 22,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 86
-      }
-    },
-    {
-      "id": "apache/opennlp#1483",
-      "repo": "apache/opennlp",
-      "number": 1483,
-      "title": "Explain the missing native library when opennlp-dl-gpu runs on an unsupported platform, and document platform support",
-      "url": "https://github.com/apache/opennlp/issues/1483",
-      "state": "OPEN",
-      "createdAt": "2026-10-11T23:32:29Z",
-      "updatedAt": "2026-11-29T21:36:03Z",
-      "labels": [
-        "documentation",
-        "improvement",
-        "good first issue",
-        "component: dl"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "`opennlp-dl-gpu` replaces the CPU `onnxruntime` artifact with `onnxruntime_gpu`. The ONNX library in `1.30.0` ships native libraries for `linux-x64` and `win-x64` only. On macOS an...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #1586 by @krickert (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/opennlp",
-          "url": "https://github.com/apache/opennlp",
-          "stars": 1606,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [
-          {
-            "author": "Shivanipandey31",
-            "createdAt": "2026-11-27T11:22:26Z",
-            "excerpt": "Hi, I'd like to work on this. I'm on macOS (Apple Silicon), so I can reproduce the UnsatisfiedLinkError locally. I'll add the clearer error message in AbstractD...",
-            "url": "https://github.com/apache/opennlp/issues/1483#issuecomment-7216998154"
-          }
-        ],
-        "competingPrs": [
-          {
-            "number": 1586,
-            "title": "GH-1483: Improve ONNX native platform diagnostics",
-            "state": "OPEN",
-            "author": "krickert",
-            "url": "https://github.com/apache/opennlp/pull/1586",
+            "author": "slashEnter",
+            "url": "https://github.com/apache/hop/pull/9850",
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T18:33:23Z"
+        "inspectedAt": "2026-12-03T10:08:38Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 14,
-        "medianMergeHours": 38.1
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 6.4
       },
       "score": {
-        "velocity": 26,
-        "actionability": 22,
+        "velocity": 30,
+        "actionability": 18,
         "repoHealth": 18,
         "stackFit": 20,
         "total": 86
@@ -874,7 +657,7 @@
       "url": "https://github.com/apache/jmeter/issues/5823",
       "state": "OPEN",
       "createdAt": "2023-04-27T15:21:52Z",
-      "updatedAt": "2026-12-02T16:23:51Z",
+      "updatedAt": "2026-12-03T07:49:51Z",
       "labels": [],
       "commentsCount": 0,
       "stack": "java",
@@ -889,7 +672,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
+          "stars": 9623,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -919,7 +702,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T18:33:13Z"
+        "inspectedAt": "2026-12-03T10:08:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -932,6 +715,616 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 84
+      }
+    },
+    {
+      "id": "apache/hop#7677",
+      "repo": "apache/hop",
+      "number": 7677,
+      "title": "[Bug]: Linux HopRun ignores HOP_EMPTY_STRING_DIFFERS_FROM_NULL=Y while Windows HopRun honors it",
+      "url": "https://github.com/apache/hop/issues/7677",
+      "state": "OPEN",
+      "createdAt": "2026-07-29T12:44:53Z",
+      "updatedAt": "2026-11-24T10:14:51Z",
+      "labels": [
+        "P2",
+        "Hop Run",
+        "Infrastructure"
+      ],
+      "commentsCount": 7,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "2.18.1 21 Linux Environment Apache Hop 2.18.1 Official Docker image (apache/hop:2.18.1) Linux (Docker) Windows 11 Java 21 SQL Server (Microsoft JDBC 13.4.0) Summary When running th...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #9708 by @mattcasters (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1557,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 9708,
+            "title": "Issue #7677 : Honor empty-string setting from the environment",
+            "state": "OPEN",
+            "author": "mattcasters",
+            "url": "https://github.com/apache/hop/pull/9708",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-03T10:08:38Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 6.4
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 14,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 82
+      }
+    },
+    {
+      "id": "usebruno/bruno#10006",
+      "repo": "usebruno/bruno",
+      "number": 10006,
+      "title": "`bru docs generate` does not honor `extensions.bruno.ignore` (desktop app does) and warns on non-Bruno `.yml` files such as `.gitlab-ci.yml`",
+      "url": "https://github.com/usebruno/bruno/issues/10006",
+      "state": "OPEN",
+      "createdAt": "2026-11-29T12:56:39Z",
+      "updatedAt": "2026-11-30T07:17:33Z",
+      "labels": [
+        "bug",
+        "status-discovery"
+      ],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [ ] Slowing me down but I'm able to continue working. - [x] Annoy...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10007 by @lazerg (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48710,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10007,
+            "title": "fix(cli): honor ignore config when reading a collection",
+            "state": "OPEN",
+            "author": "lazerg",
+            "url": "https://github.com/usebruno/bruno/pull/10007",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-03T10:08:45Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 15,
+        "recentSampleSize": 20,
+        "medianMergeHours": 123.5
+      },
+      "score": {
+        "velocity": 16,
+        "actionability": 26,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 82
+      }
+    },
+    {
+      "id": "apache/jmeter#6411",
+      "repo": "apache/jmeter",
+      "number": 6411,
+      "title": "Does Jmeter plan to use virtual thread groups from JDK21 instead of thread groups？",
+      "url": "https://github.com/apache/jmeter/issues/6411",
+      "state": "OPEN",
+      "createdAt": "2025-01-14T09:24:34Z",
+      "updatedAt": "2026-12-01T10:04:45Z",
+      "labels": [
+        "enhancement",
+        "to-triage"
+      ],
+      "commentsCount": 6,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "Virtual threads can now be officially used in JDK21. Does JMeter have plans to support this feature _No response_ _No response_ 5.6.3 JDK21 _No response_",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #6855 by @Yavdhesh (timeline_cross_reference)",
+          "Competing open PR #6685 by @olka (timeline_cross_reference)",
+          "Competing open PR #6506 by @milad-fa (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9623,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `to-triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 6855,
+            "title": "feat(core): run user threads on virtual threads (opt-in, Java 21+)",
+            "state": "OPEN",
+            "author": "Yavdhesh",
+            "url": "https://github.com/apache/jmeter/pull/6855",
+            "source": "timeline_cross_reference"
+          },
+          {
+            "number": 6685,
+            "title": "[6411] Java 21: virtual threads for sampler execution + API migration",
+            "state": "OPEN",
+            "author": "olka",
+            "url": "https://github.com/apache/jmeter/pull/6685",
+            "source": "timeline_cross_reference"
+          },
+          {
+            "number": 6506,
+            "title": "Add Virtual Thread Group implementation",
+            "state": "OPEN",
+            "author": "milad-fa",
+            "url": "https://github.com/apache/jmeter/pull/6506",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-03T10:08:41Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.5
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 12,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 78
+      }
+    },
+    {
+      "id": "apache/jmeter#4540",
+      "repo": "apache/jmeter",
+      "number": 4540,
+      "title": "JSR223 Test Elements : Have code completion",
+      "url": "https://github.com/apache/jmeter/issues/4540",
+      "state": "OPEN",
+      "createdAt": "2017-10-24T09:01:58Z",
+      "updatedAt": "2026-11-21T08:20:03Z",
+      "labels": [
+        "enhancement",
+        "os: All",
+        "P2"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "@pmouawad ([Bug 61657](https://bz.apache.org/bugzilla//show_bug.cgi?id=61657&redirect=false)): This feature would be great. Anybody knows a working and viable OSS Apache Compatible...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #6860 by @orimarko (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9623,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 6860,
+            "title": "Add code completion for JSR223 scripts",
+            "state": "OPEN",
+            "author": "orimarko",
+            "url": "https://github.com/apache/jmeter/pull/6860",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-03T10:08:42Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.5
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 12,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 78
+      }
+    },
+    {
+      "id": "apache/opennlp#1579",
+      "repo": "apache/opennlp",
+      "number": 1579,
+      "title": "AbstractModelReader does not validate outcome-pattern counts — attacker-controlled model file causes AIOOBE DoS (or silently loads a null-Context model)",
+      "url": "https://github.com/apache/opennlp/issues/1579",
+      "state": "OPEN",
+      "createdAt": "2026-11-17T02:43:28Z",
+      "updatedAt": "2026-11-21T13:45:13Z",
+      "labels": [
+        "bug",
+        "component: ml",
+        "backport: 2.x"
+      ],
+      "commentsCount": 2,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "`getOutcomes()` and `getPredicates()` already enforce `ResourceLimits` caps, but the count stored in `pattern[0]` (number of contexts for that outcome pattern) is **never cross-che...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing merged PR #1698 by @gelatoni-xh (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/opennlp",
+          "url": "https://github.com/apache/opennlp",
+          "stars": 1606,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [
+          {
+            "author": "gelatoni-xh",
+            "createdAt": "2026-11-21T13:45:13Z",
+            "excerpt": "I’ve reviewed the shared model reader and would like to work on this issue. I’ll account for its impact on existing model loading.",
+            "url": "https://github.com/apache/opennlp/issues/1579#issuecomment-7063553387"
+          }
+        ],
+        "competingPrs": [
+          {
+            "number": 1698,
+            "title": "GH-1579: Reject invalid outcome-pattern counts when loading models",
+            "state": "MERGED",
+            "author": "gelatoni-xh",
+            "url": "https://github.com/apache/opennlp/pull/1698",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-03T10:08:40Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 16,
+        "recentSampleSize": 16,
+        "medianMergeHours": 157.5
+      },
+      "score": {
+        "velocity": 16,
+        "actionability": 24,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 78
+      }
+    },
+    {
+      "id": "usebruno/bruno#7362",
+      "repo": "usebruno/bruno",
+      "number": 7362,
+      "title": "Impossible to use built-in library 'cheerio' with CLI ( ../webidl: File is not defined)",
+      "url": "https://github.com/usebruno/bruno/issues/7362",
+      "state": "OPEN",
+      "createdAt": "2026-03-04T17:29:44Z",
+      "updatedAt": "2026-12-02T15:44:06Z",
+      "labels": [
+        "bug",
+        "status-discovery"
+      ],
+      "commentsCount": 11,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [x] making Bruno unusable for me - [ ] slowing me down but I'm able to continue working - [ ] annoyin...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #9525 by @Pazificateur69 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48710,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 9525,
+            "title": "fix(bruno-js): expose File and DOMException to the node-vm sandbox",
+            "state": "OPEN",
+            "author": "Pazificateur69",
+            "url": "https://github.com/usebruno/bruno/pull/9525",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-03T10:08:44Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 15,
+        "recentSampleSize": 20,
+        "medianMergeHours": 123.5
+      },
+      "score": {
+        "velocity": 16,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 78
+      }
+    },
+    {
+      "id": "usebruno/bruno#6057",
+      "repo": "usebruno/bruno",
+      "number": 6057,
+      "title": "UI Lag when using 1Password env file",
+      "url": "https://github.com/usebruno/bruno/issues/6057",
+      "state": "OPEN",
+      "createdAt": "2025-11-10T17:04:49Z",
+      "updatedAt": "2026-12-02T12:23:13Z",
+      "labels": [
+        "bug",
+        "has-pr",
+        "status-tracking"
+      ],
+      "commentsCount": 18,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "[JIRA](https://usebruno.atlassian.net/browse/BRU-3477) - [x] I have searched existing issues and found nothing related to my issue. - [ ] making Bruno unusable for me - [x] slowing...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #9435 by @hasnaintypes (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48710,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 9435,
+            "title": "fix: skip FIFO .env files on change to prevent UI lag",
+            "state": "OPEN",
+            "author": "hasnaintypes",
+            "url": "https://github.com/usebruno/bruno/pull/9435",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-03T10:08:44Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 15,
+        "recentSampleSize": 20,
+        "medianMergeHours": 123.5
+      },
+      "score": {
+        "velocity": 16,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 78
+      }
+    },
+    {
+      "id": "apache/jmeter#6461",
+      "repo": "apache/jmeter",
+      "number": 6461,
+      "title": "Access Log Sampler should be able to use HttpClient4 and keep-alive connections",
+      "url": "https://github.com/apache/jmeter/issues/6461",
+      "state": "OPEN",
+      "createdAt": "2025-06-11T15:46:24Z",
+      "updatedAt": "2026-11-20T18:03:41Z",
+      "labels": [
+        "enhancement"
+      ],
+      "commentsCount": 5,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "Currently when running tests using the Access Log Sampler we pay the price of non-persistent connections. I would like to be able to run these tests with keepalives. _No response_ ...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #6859 by @orimarko (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9623,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 6859,
+            "title": "#6461 Add HTTP implementations to Access Log Sampler",
+            "state": "OPEN",
+            "author": "orimarko",
+            "url": "https://github.com/apache/jmeter/pull/6859",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-03T10:08:42Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.5
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 10,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 76
+      }
+    },
+    {
+      "id": "apache/opennlp#1700",
+      "repo": "apache/opennlp",
+      "number": 1700,
+      "title": "Validate outcome indices in outcome patterns when loading models",
+      "url": "https://github.com/apache/opennlp/issues/1700",
+      "state": "OPEN",
+      "createdAt": "2026-11-24T18:41:36Z",
+      "updatedAt": "2026-11-24T18:41:36Z",
+      "labels": [
+        "bug",
+        "component: ml"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "AbstractModelReader.getParameters checks the context count of each outcome pattern (#1579), but not the outcome indices that follow it. A pattern such as `1 99` in a model with one...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing merged PR #1698 by @gelatoni-xh (timeline_cross_reference)",
+          "Competing merged PR #761 by @dependabot (pr_number_reference)"
+        ],
+        "policy": {
+          "repo": "apache/opennlp",
+          "url": "https://github.com/apache/opennlp",
+          "stars": 1606,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 1698,
+            "title": "GH-1579: Reject invalid outcome-pattern counts when loading models",
+            "state": "MERGED",
+            "author": "gelatoni-xh",
+            "url": "https://github.com/apache/opennlp/pull/1698",
+            "source": "timeline_cross_reference"
+          },
+          {
+            "number": 761,
+            "title": "OPENNLP-1722: Update jacoco-maven-plugin to 0.8.13",
+            "state": "MERGED",
+            "author": "dependabot",
+            "url": "https://github.com/apache/opennlp/pull/761",
+            "source": "pr_number_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-03T10:08:40Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 16,
+        "recentSampleSize": 16,
+        "medianMergeHours": 157.5
+      },
+      "score": {
+        "velocity": 16,
+        "actionability": 20,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 74
       }
     },
     {
@@ -982,191 +1375,118 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T18:33:11Z"
+        "inspectedAt": "2026-12-03T10:08:40Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 14,
-        "medianMergeHours": 38.1
+        "recentExternalMergedCount": 16,
+        "recentSampleSize": 16,
+        "medianMergeHours": 157.5
       },
       "score": {
-        "velocity": 26,
+        "velocity": 16,
         "actionability": 20,
         "repoHealth": 18,
         "stackFit": 20,
-        "total": 84
+        "total": 74
       }
     },
     {
-      "id": "apache/hop#9840",
-      "repo": "apache/hop",
-      "number": 9840,
-      "title": "[Feature Request]: Option in pipeline/workflow run configurations to log the description at start",
-      "url": "https://github.com/apache/hop/issues/9840",
-      "state": "OPEN",
-      "createdAt": "2026-12-02T12:34:49Z",
-      "updatedAt": "2026-12-02T15:03:05Z",
-      "labels": [
-        "P3",
-        "Pipelines",
-        "Workflows"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "When running many pipelines and workflows, it's useful to see in the log (stdout) when each one starts and what it is meant to do. Today people add a Write to log action/transform ...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #9844 by @mattcasters (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1556,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 9844,
-            "title": "Log the pipeline and workflow description at the start of a run, fixes #9840",
-            "state": "OPEN",
-            "author": "mattcasters",
-            "url": "https://github.com/apache/hop/pull/9844",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-02T18:33:10Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 6.4
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 14,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 82
-      }
-    },
-    {
-      "id": "apache/hop#7677",
-      "repo": "apache/hop",
-      "number": 7677,
-      "title": "[Bug]: Linux HopRun ignores HOP_EMPTY_STRING_DIFFERS_FROM_NULL=Y while Windows HopRun honors it",
-      "url": "https://github.com/apache/hop/issues/7677",
-      "state": "OPEN",
-      "createdAt": "2026-07-29T12:44:53Z",
-      "updatedAt": "2026-11-24T10:14:51Z",
-      "labels": [
-        "P2",
-        "Hop Run",
-        "Infrastructure"
-      ],
-      "commentsCount": 7,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "2.18.1 21 Linux Environment Apache Hop 2.18.1 Official Docker image (apache/hop:2.18.1) Linux (Docker) Windows 11 Java 21 SQL Server (Microsoft JDBC 13.4.0) Summary When running th...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #9708 by @mattcasters (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1556,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 9708,
-            "title": "Issue #7677 : Honor empty-string setting from the environment",
-            "state": "OPEN",
-            "author": "mattcasters",
-            "url": "https://github.com/apache/hop/pull/9708",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-02T18:33:24Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 6.4
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 14,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 82
-      }
-    },
-    {
-      "id": "usebruno/bruno#10006",
+      "id": "usebruno/bruno#9835",
       "repo": "usebruno/bruno",
-      "number": 10006,
-      "title": "`bru docs generate` does not honor `extensions.bruno.ignore` (desktop app does) and warns on non-Bruno `.yml` files such as `.gitlab-ci.yml`",
-      "url": "https://github.com/usebruno/bruno/issues/10006",
+      "number": 9835,
+      "title": "Support multiple OAuth2 profiles at collection level or explicit \"Inherit from Collection\" option",
+      "url": "https://github.com/usebruno/bruno/issues/9835",
       "state": "OPEN",
-      "createdAt": "2026-11-29T12:56:39Z",
-      "updatedAt": "2026-11-30T07:17:33Z",
+      "createdAt": "2026-11-12T15:21:58Z",
+      "updatedAt": "2026-11-28T06:41:08Z",
       "labels": [
-        "bug",
-        "status-discovery"
+        "enhancement",
+        "status-new"
       ],
-      "commentsCount": 1,
+      "commentsCount": 2,
       "stack": "typescript",
       "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [ ] Slowing me down but I'm able to continue working. - [x] Annoy...",
+      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [x] Is something I've ...",
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing open PR #10007 by @lazerg (timeline_cross_reference)"
+          "Competing open PR #4384 by @dependabot (pr_number_reference)"
         ],
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48707,
+          "stars": 48710,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `status-new`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 4384,
+            "title": "chore(deps): bump the electron-dependencies group across 1 directory with 5 updates",
+            "state": "OPEN",
+            "author": "dependabot",
+            "url": "https://github.com/usebruno/bruno/pull/4384",
+            "source": "pr_number_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-03T10:08:45Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 15,
+        "recentSampleSize": 20,
+        "medianMergeHours": 123.5
+      },
+      "score": {
+        "velocity": 16,
+        "actionability": 18,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 74
+      }
+    },
+    {
+      "id": "apache/opennlp#1719",
+      "repo": "apache/opennlp",
+      "number": 1719,
+      "title": "Set up opennlp-benchmarks and move the JMH benchmarks there",
+      "url": "https://github.com/apache/opennlp/issues/1719",
+      "state": "OPEN",
+      "createdAt": "2026-12-03T09:27:17Z",
+      "updatedAt": "2026-12-03T09:28:30Z",
+      "labels": [
+        "task",
+        "component: build"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "The repository https://github.com/apache/opennlp-benchmarks now exists and is empty. This issue tracks setting it up and moving the JMH benchmarks out of the main repository (see #...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #1472 by @krickert (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/opennlp",
+          "url": "https://github.com/apache/opennlp",
+          "stars": 1606,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
           "archived": false,
           "disabled": false,
           "pullRequestCreationPolicy": "all",
@@ -1178,27 +1498,90 @@
         "claimSignals": [],
         "competingPrs": [
           {
-            "number": 10007,
-            "title": "fix(cli): honor ignore config when reading a collection",
+            "number": 1472,
+            "title": "GH-1471: Add embedding benchmarks and improve SentenceVectorsDL memory and concurrency control",
             "state": "OPEN",
-            "author": "lazerg",
-            "url": "https://github.com/usebruno/bruno/pull/10007",
+            "author": "krickert",
+            "url": "https://github.com/apache/opennlp/pull/1472",
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T18:33:22Z"
+        "inspectedAt": "2026-12-03T10:08:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
-        "recentSampleSize": 20,
-        "medianMergeHours": 123.4
+        "recentSampleSize": 16,
+        "medianMergeHours": 157.5
       },
       "score": {
         "velocity": 16,
-        "actionability": 26,
-        "repoHealth": 20,
+        "actionability": 18,
+        "repoHealth": 18,
         "stackFit": 20,
-        "total": 82
+        "total": 72
+      }
+    },
+    {
+      "id": "apache/opennlp#1674",
+      "repo": "apache/opennlp",
+      "number": 1674,
+      "title": "[OPENNLP-1976] AbstractDL.close() does not wait for in-flight inference, so a concurrent close can free the native session during a run",
+      "url": "https://github.com/apache/opennlp/issues/1674",
+      "state": "OPEN",
+      "createdAt": "2026-11-19T08:00:20Z",
+      "updatedAt": "2026-12-03T09:45:57Z",
+      "labels": [
+        "bug",
+        "component: dl",
+        "imported-jira-issue"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "<p><tt>AbstractDL.close&#40;&#41;</tt> only guards against a second close &#40;<tt>AtomicBoolean</tt> compare&#45;and&#45;set&#41; and then calls <tt>OrtSession.close&#40;&#41;</tt...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #1715 by @guru-bharadwaj20 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/opennlp",
+          "url": "https://github.com/apache/opennlp",
+          "stars": 1606,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 1715,
+            "title": "GH-1674: Wait for running inference before closing the ONNX session",
+            "state": "OPEN",
+            "author": "guru-bharadwaj20",
+            "url": "https://github.com/apache/opennlp/pull/1715",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-03T10:08:39Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 16,
+        "recentSampleSize": 16,
+        "medianMergeHours": 157.5
+      },
+      "score": {
+        "velocity": 16,
+        "actionability": 18,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 72
       }
     },
     {
@@ -1267,273 +1650,46 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T18:33:24Z"
+        "inspectedAt": "2026-12-03T10:08:40Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 14,
-        "medianMergeHours": 38.1
+        "recentExternalMergedCount": 16,
+        "recentSampleSize": 16,
+        "medianMergeHours": 157.5
       },
       "score": {
-        "velocity": 26,
+        "velocity": 16,
         "actionability": 16,
         "repoHealth": 18,
         "stackFit": 20,
-        "total": 80
+        "total": 70
       }
     },
     {
-      "id": "apache/jmeter#6411",
-      "repo": "apache/jmeter",
-      "number": 6411,
-      "title": "Does Jmeter plan to use virtual thread groups from JDK21 instead of thread groups？",
-      "url": "https://github.com/apache/jmeter/issues/6411",
-      "state": "OPEN",
-      "createdAt": "2025-01-14T09:24:34Z",
-      "updatedAt": "2026-12-01T10:04:45Z",
-      "labels": [
-        "enhancement",
-        "to-triage"
-      ],
-      "commentsCount": 6,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "Virtual threads can now be officially used in JDK21. Does JMeter have plans to support this feature _No response_ _No response_ 5.6.3 JDK21 _No response_",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #6855 by @Yavdhesh (timeline_cross_reference)",
-          "Competing open PR #6685 by @olka (timeline_cross_reference)",
-          "Competing open PR #6506 by @milad-fa (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `to-triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 6855,
-            "title": "feat(core): run user threads on virtual threads (opt-in, Java 21+)",
-            "state": "OPEN",
-            "author": "Yavdhesh",
-            "url": "https://github.com/apache/jmeter/pull/6855",
-            "source": "timeline_cross_reference"
-          },
-          {
-            "number": 6685,
-            "title": "[6411] Java 21: virtual threads for sampler execution + API migration",
-            "state": "OPEN",
-            "author": "olka",
-            "url": "https://github.com/apache/jmeter/pull/6685",
-            "source": "timeline_cross_reference"
-          },
-          {
-            "number": 6506,
-            "title": "Add Virtual Thread Group implementation",
-            "state": "OPEN",
-            "author": "milad-fa",
-            "url": "https://github.com/apache/jmeter/pull/6506",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-02T18:33:13Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 12.5
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 12,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 78
-      }
-    },
-    {
-      "id": "apache/jmeter#4540",
-      "repo": "apache/jmeter",
-      "number": 4540,
-      "title": "JSR223 Test Elements : Have code completion",
-      "url": "https://github.com/apache/jmeter/issues/4540",
-      "state": "OPEN",
-      "createdAt": "2017-10-24T09:01:58Z",
-      "updatedAt": "2026-11-21T08:20:03Z",
-      "labels": [
-        "enhancement",
-        "os: All",
-        "P2"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "@pmouawad ([Bug 61657](https://bz.apache.org/bugzilla//show_bug.cgi?id=61657&redirect=false)): This feature would be great. Anybody knows a working and viable OSS Apache Compatible...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #6860 by @orimarko (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 6860,
-            "title": "Add code completion for JSR223 scripts",
-            "state": "OPEN",
-            "author": "orimarko",
-            "url": "https://github.com/apache/jmeter/pull/6860",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-02T18:33:18Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 12.5
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 12,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 78
-      }
-    },
-    {
-      "id": "usebruno/bruno#9970",
+      "id": "usebruno/bruno#5205",
       "repo": "usebruno/bruno",
-      "number": 9970,
-      "title": "JUnit reporter: testcase time is the request duration split evenly across tests, hiding slow responses in CI reports",
-      "url": "https://github.com/usebruno/bruno/issues/9970",
+      "number": 5205,
+      "title": "Support for client_assertion and client_assertion_type in OAuth 2.0 Client Credentials Flow",
+      "url": "https://github.com/usebruno/bruno/issues/5205",
       "state": "OPEN",
-      "createdAt": "2026-11-25T09:54:07Z",
-      "updatedAt": "2026-11-27T15:14:15Z",
+      "createdAt": "2025-07-28T08:00:25Z",
+      "updatedAt": "2026-11-27T08:41:01Z",
       "labels": [
-        "enhancement",
-        "status-new"
+        "enhancement"
       ],
       "commentsCount": 3,
       "stack": "typescript",
       "inWatchlist": true,
-      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [ ] Is something I've ...",
+      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] blocks me from using Bruno - [x] would improve my quality of life in Bruno - [ ] is something I've ...",
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing open PR #10008 by @benjaAguilar (timeline_cross_reference)"
+          "Competing open PR #8051 by @jattsson (timeline_cross_reference)"
         ],
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48707,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `status-new`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [
-          {
-            "author": "benjaAguilar",
-            "createdAt": "2026-11-27T11:29:30Z",
-            "excerpt": "Hello! I'd be happy to work on this. Which approach would you prefer? CLI flag with request and split as options, defaulting to split to maintain backward compa...",
-            "url": "https://github.com/usebruno/bruno/issues/9970#issuecomment-7217135304"
-          }
-        ],
-        "competingPrs": [
-          {
-            "number": 10008,
-            "title": "feat(cli): add configurable JUnit testcase duration",
-            "state": "OPEN",
-            "author": "benjaAguilar",
-            "url": "https://github.com/usebruno/bruno/pull/10008",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-02T18:33:22Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 20,
-        "medianMergeHours": 123.4
-      },
-      "score": {
-        "velocity": 16,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 78
-      }
-    },
-    {
-      "id": "usebruno/bruno#7362",
-      "repo": "usebruno/bruno",
-      "number": 7362,
-      "title": "Impossible to use built-in library 'cheerio' with CLI ( ../webidl: File is not defined)",
-      "url": "https://github.com/usebruno/bruno/issues/7362",
-      "state": "OPEN",
-      "createdAt": "2026-03-04T17:29:44Z",
-      "updatedAt": "2026-12-02T15:44:06Z",
-      "labels": [
-        "bug",
-        "status-discovery"
-      ],
-      "commentsCount": 11,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [x] making Bruno unusable for me - [ ] slowing me down but I'm able to continue working - [ ] annoyin...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #9525 by @Pazificateur69 (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48707,
+          "stars": 48710,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1547,117 +1703,56 @@
         "claimSignals": [],
         "competingPrs": [
           {
-            "number": 9525,
-            "title": "fix(bruno-js): expose File and DOMException to the node-vm sandbox",
+            "number": 8051,
+            "title": "feat(oauth2): full set of token-endpoint client authentication methods (RFC 7591 / 7523 / 8705)",
             "state": "OPEN",
-            "author": "Pazificateur69",
-            "url": "https://github.com/usebruno/bruno/pull/9525",
+            "author": "jattsson",
+            "url": "https://github.com/usebruno/bruno/pull/8051",
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T18:33:19Z"
+        "inspectedAt": "2026-12-03T10:08:45Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
+        "recentExternalMergedCount": 15,
         "recentSampleSize": 20,
-        "medianMergeHours": 123.4
+        "medianMergeHours": 123.5
       },
       "score": {
         "velocity": 16,
-        "actionability": 22,
+        "actionability": 14,
         "repoHealth": 20,
         "stackFit": 20,
-        "total": 78
+        "total": 70
       }
     },
     {
-      "id": "usebruno/bruno#6057",
-      "repo": "usebruno/bruno",
-      "number": 6057,
-      "title": "UI Lag when using 1Password env file",
-      "url": "https://github.com/usebruno/bruno/issues/6057",
+      "id": "apache/opennlp#1654",
+      "repo": "apache/opennlp",
+      "number": 1654,
+      "title": "[OPENNLP-1912] Extract JMH benchmarks into \"opennlp-benchmarks\"",
+      "url": "https://github.com/apache/opennlp/issues/1654",
       "state": "OPEN",
-      "createdAt": "2025-11-10T17:04:49Z",
-      "updatedAt": "2026-12-02T12:23:13Z",
+      "createdAt": "2026-11-19T07:59:23Z",
+      "updatedAt": "2026-12-03T09:27:29Z",
       "labels": [
-        "bug",
-        "has-pr",
-        "status-tracking"
+        "task",
+        "component: build",
+        "imported-jira-issue"
       ],
-      "commentsCount": 18,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "[JIRA](https://usebruno.atlassian.net/browse/BRU-3477) - [x] I have searched existing issues and found nothing related to my issue. - [ ] making Bruno unusable for me - [x] slowing...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #9435 by @hasnaintypes (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48707,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 9435,
-            "title": "fix: skip FIFO .env files on change to prevent UI lag",
-            "state": "OPEN",
-            "author": "hasnaintypes",
-            "url": "https://github.com/usebruno/bruno/pull/9435",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-02T18:33:19Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 20,
-        "medianMergeHours": 123.4
-      },
-      "score": {
-        "velocity": 16,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 78
-      }
-    },
-    {
-      "id": "apache/jmeter#6461",
-      "repo": "apache/jmeter",
-      "number": 6461,
-      "title": "Access Log Sampler should be able to use HttpClient4 and keep-alive connections",
-      "url": "https://github.com/apache/jmeter/issues/6461",
-      "state": "OPEN",
-      "createdAt": "2025-06-11T15:46:24Z",
-      "updatedAt": "2026-11-20T18:03:41Z",
-      "labels": [
-        "enhancement"
-      ],
-      "commentsCount": 5,
+      "commentsCount": 3,
       "stack": "java",
       "inWatchlist": true,
-      "reproSummary": "Currently when running tests using the Access Log Sampler we pay the price of non-persistent connections. I would like to be able to run these tests with keepalives. _No response_ ...",
+      "reproSummary": "<p>As discussed in <a href=\"https://github.com/apache/opennlp/pull/1208,\" class=\"external-link\" target=\"_blank\" rel=\"nofollow noopener\">https://github.com/apache/opennlp/pull/1208<...",
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing open PR #6859 by @orimarko (timeline_cross_reference)"
+          "Competing open PR #1472 by @krickert (timeline_cross_reference)"
         ],
         "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
+          "repo": "apache/opennlp",
+          "url": "https://github.com/apache/opennlp",
+          "stars": 1606,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1671,27 +1766,27 @@
         "claimSignals": [],
         "competingPrs": [
           {
-            "number": 6859,
-            "title": "#6461 Add HTTP implementations to Access Log Sampler",
+            "number": 1472,
+            "title": "GH-1471: Add embedding benchmarks and improve SentenceVectorsDL memory and concurrency control",
             "state": "OPEN",
-            "author": "orimarko",
-            "url": "https://github.com/apache/jmeter/pull/6859",
+            "author": "krickert",
+            "url": "https://github.com/apache/opennlp/pull/1472",
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T18:33:18Z"
+        "inspectedAt": "2026-12-03T10:08:39Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 12.5
+        "recentExternalMergedCount": 16,
+        "recentSampleSize": 16,
+        "medianMergeHours": 157.5
       },
       "score": {
-        "velocity": 26,
-        "actionability": 10,
-        "repoHealth": 20,
+        "velocity": 16,
+        "actionability": 14,
+        "repoHealth": 18,
         "stackFit": 20,
-        "total": 76
+        "total": 68
       }
     },
     {
@@ -1742,19 +1837,19 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T18:33:11Z"
+        "inspectedAt": "2026-12-03T10:08:40Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 14,
-        "medianMergeHours": 38.1
+        "recentExternalMergedCount": 16,
+        "recentSampleSize": 16,
+        "medianMergeHours": 157.5
       },
       "score": {
-        "velocity": 26,
+        "velocity": 16,
         "actionability": 12,
         "repoHealth": 18,
         "stackFit": 20,
-        "total": 76
+        "total": 66
       }
     },
     {
@@ -1805,88 +1900,19 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T18:33:11Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 14,
-        "medianMergeHours": 38.1
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 12,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 76
-      }
-    },
-    {
-      "id": "usebruno/bruno#9835",
-      "repo": "usebruno/bruno",
-      "number": 9835,
-      "title": "Support multiple OAuth2 profiles at collection level or explicit \"Inherit from Collection\" option",
-      "url": "https://github.com/usebruno/bruno/issues/9835",
-      "state": "OPEN",
-      "createdAt": "2026-11-12T15:21:58Z",
-      "updatedAt": "2026-11-28T06:41:08Z",
-      "labels": [
-        "enhancement",
-        "status-new"
-      ],
-      "commentsCount": 2,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [x] Is something I've ...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #4384 by @dependabot (pr_number_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48707,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `status-new`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 4384,
-            "title": "chore(deps): bump the electron-dependencies group across 1 directory with 5 updates",
-            "state": "OPEN",
-            "author": "dependabot",
-            "url": "https://github.com/usebruno/bruno/pull/4384",
-            "source": "pr_number_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-02T18:33:22Z"
+        "inspectedAt": "2026-12-03T10:08:40Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
-        "recentSampleSize": 20,
-        "medianMergeHours": 123.4
+        "recentSampleSize": 16,
+        "medianMergeHours": 157.5
       },
       "score": {
         "velocity": 16,
-        "actionability": 18,
-        "repoHealth": 20,
+        "actionability": 12,
+        "repoHealth": 18,
         "stackFit": 20,
-        "total": 74
+        "total": 66
       }
     },
     {
@@ -1938,80 +1964,19 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-02T18:33:10Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 14,
-        "medianMergeHours": 38.1
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 8,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 72
-      }
-    },
-    {
-      "id": "usebruno/bruno#5205",
-      "repo": "usebruno/bruno",
-      "number": 5205,
-      "title": "Support for client_assertion and client_assertion_type in OAuth 2.0 Client Credentials Flow",
-      "url": "https://github.com/usebruno/bruno/issues/5205",
-      "state": "OPEN",
-      "createdAt": "2025-07-28T08:00:25Z",
-      "updatedAt": "2026-11-27T08:41:01Z",
-      "labels": [
-        "enhancement"
-      ],
-      "commentsCount": 3,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] blocks me from using Bruno - [x] would improve my quality of life in Bruno - [ ] is something I've ...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #8051 by @jattsson (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48707,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 8051,
-            "title": "feat(oauth2): full set of token-endpoint client authentication methods (RFC 7591 / 7523 / 8705)",
-            "state": "OPEN",
-            "author": "jattsson",
-            "url": "https://github.com/usebruno/bruno/pull/8051",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-02T18:33:23Z"
+        "inspectedAt": "2026-12-03T10:08:40Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
-        "recentSampleSize": 20,
-        "medianMergeHours": 123.4
+        "recentSampleSize": 16,
+        "medianMergeHours": 157.5
       },
       "score": {
         "velocity": 16,
-        "actionability": 14,
-        "repoHealth": 20,
+        "actionability": 8,
+        "repoHealth": 18,
         "stackFit": 20,
-        "total": 70
+        "total": 62
       }
     },
     {
@@ -2040,7 +2005,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1556,
+          "stars": 1557,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2074,7 +2039,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:23Z"
+        "inspectedAt": "2026-12-03T10:08:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2115,7 +2080,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48707,
+          "stars": 48710,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2135,12 +2100,12 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:20Z"
+        "inspectedAt": "2026-12-03T10:08:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
+        "recentExternalMergedCount": 15,
         "recentSampleSize": 20,
-        "medianMergeHours": 123.4
+        "medianMergeHours": 123.5
       },
       "score": {
         "velocity": 16,
@@ -2175,7 +2140,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48707,
+          "stars": 48710,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2195,12 +2160,12 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:21Z"
+        "inspectedAt": "2026-12-03T10:08:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
+        "recentExternalMergedCount": 15,
         "recentSampleSize": 20,
-        "medianMergeHours": 123.4
+        "medianMergeHours": 123.5
       },
       "score": {
         "velocity": 16,
@@ -2237,7 +2202,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1556,
+          "stars": 1557,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2264,7 +2229,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:24Z"
+        "inspectedAt": "2026-12-03T10:08:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2306,7 +2271,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1556,
+          "stars": 1557,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2333,7 +2298,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:10Z"
+        "inspectedAt": "2026-12-03T10:08:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2375,7 +2340,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1556,
+          "stars": 1557,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2402,7 +2367,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:22Z"
+        "inspectedAt": "2026-12-03T10:08:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2444,7 +2409,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1556,
+          "stars": 1557,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2471,7 +2436,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:24Z"
+        "inspectedAt": "2026-12-03T10:08:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2513,7 +2478,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1556,
+          "stars": 1557,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2540,7 +2505,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:24Z"
+        "inspectedAt": "2026-12-03T10:08:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2582,7 +2547,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1556,
+          "stars": 1557,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2609,7 +2574,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:23Z"
+        "inspectedAt": "2026-12-03T10:08:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2651,7 +2616,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1556,
+          "stars": 1557,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2678,7 +2643,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:23Z"
+        "inspectedAt": "2026-12-03T10:08:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2719,7 +2684,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
+          "stars": 9623,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2739,7 +2704,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:18Z"
+        "inspectedAt": "2026-12-03T10:08:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2755,75 +2720,14 @@
       }
     },
     {
-      "id": "apache/jmeter#6387",
-      "repo": "apache/jmeter",
-      "number": 6387,
-      "title": "how to use JDBC request when parameters have \"",
-      "url": "https://github.com/apache/jmeter/issues/6387",
-      "state": "OPEN",
-      "createdAt": "2024-12-10T08:45:53Z",
-      "updatedAt": "2026-11-23T08:56:10Z",
-      "labels": [
-        "to-triage",
-        "documentation"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "https://jmeter.apache.org/usermanual/component_reference.html#JDBC_Request I try to make a JDBC request `update user set nickname = ? where id = ?` Parameters is `${nickName},${id}...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `to-triage` (issue_triage)",
-          "Issue carries gating/triage label `to-triage`"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `to-triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:17Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 12.5
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 16,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 82
-      }
-    },
-    {
-      "id": "usebruno/bruno#10043",
+      "id": "usebruno/bruno#10051",
       "repo": "usebruno/bruno",
-      "number": 10043,
-      "title": "failed to load URL file:///opt/Bruno/resources/app.asar/web/index.html",
-      "url": "https://github.com/usebruno/bruno/issues/10043",
+      "number": 10051,
+      "title": "NPM Deprecated Dependencies",
+      "url": "https://github.com/usebruno/bruno/issues/10051",
       "state": "OPEN",
-      "createdAt": "2026-12-02T09:14:58Z",
-      "updatedAt": "2026-12-02T09:14:58Z",
+      "createdAt": "2026-12-02T20:10:04Z",
+      "updatedAt": "2026-12-02T20:10:04Z",
       "labels": [
         "bug",
         "status-new"
@@ -2831,7 +2735,7 @@
       "commentsCount": 0,
       "stack": "typescript",
       "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [ ] Slowing me down but I'm able to continue working. - [ ] Annoy...",
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [ ] Slowing me down but I'm able to continue working. - [x] Annoy...",
       "preCheck": {
         "verdict": "gated",
         "reasons": [
@@ -2841,7 +2745,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48707,
+          "stars": 48710,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2861,12 +2765,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:20Z"
+        "inspectedAt": "2026-12-03T10:08:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
+        "recentExternalMergedCount": 15,
         "recentSampleSize": 20,
-        "medianMergeHours": 123.4
+        "medianMergeHours": 123.5
       },
       "score": {
         "velocity": 16,
@@ -2899,7 +2803,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1556,
+          "stars": 1557,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2926,7 +2830,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:10Z"
+        "inspectedAt": "2026-12-03T10:08:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2964,7 +2868,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1556,
+          "stars": 1557,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2991,7 +2895,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:23Z"
+        "inspectedAt": "2026-12-03T10:08:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3002,6 +2906,67 @@
         "velocity": 30,
         "actionability": 12,
         "repoHealth": 18,
+        "stackFit": 20,
+        "total": 80
+      }
+    },
+    {
+      "id": "apache/jmeter#6302",
+      "repo": "apache/jmeter",
+      "number": 6302,
+      "title": "Start on a Controller or Sampler",
+      "url": "https://github.com/apache/jmeter/issues/6302",
+      "state": "OPEN",
+      "createdAt": "2024-06-27T13:08:17Z",
+      "updatedAt": "2026-12-02T19:38:40Z",
+      "labels": [
+        "enhancement",
+        "to-triage"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "We can start a Threat Group with right-click -> Start. It would be an incredibly high time-saver to be able to do the same on a Controller or a Sampler (HTTP Request in my case). C...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `to-triage` (issue_triage)",
+          "Issue carries gating/triage label `to-triage`"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9623,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `to-triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-03T10:08:41Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.5
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 14,
+        "repoHealth": 20,
         "stackFit": 20,
         "total": 80
       }
@@ -3034,7 +2999,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9621,
+          "stars": 9623,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -3054,7 +3019,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:16Z"
+        "inspectedAt": "2026-12-03T10:08:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3095,7 +3060,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48707,
+          "stars": 48710,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -3115,12 +3080,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-02T18:33:21Z"
+        "inspectedAt": "2026-12-03T10:08:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
+        "recentExternalMergedCount": 15,
         "recentSampleSize": 20,
-        "medianMergeHours": 123.4
+        "medianMergeHours": 123.5
       },
       "score": {
         "velocity": 16,
@@ -3138,16 +3103,17 @@
       "title": "GH-1603: Make POS tag separator char configurable in the CLI",
       "url": "https://github.com/apache/opennlp/pull/1710",
       "isDraft": false,
-      "updatedAt": "2026-12-01T16:15:37Z",
-      "headRefOid": "d078678e327870f89754b9cada69214e4afb7ad5",
+      "updatedAt": "2026-12-03T10:07:26Z",
+      "headRefOid": "99ca9f7d20736fd498324c8e44bb4fb08fec4e71",
       "mergeable": "MERGEABLE",
       "mergeStateStatus": "BLOCKED",
       "reviewDecision": "CHANGES_REQUESTED",
       "category": "needs_action",
       "actionReasons": [
+        "9 unresolved review threads",
         "Changes requested in maintainer review"
       ],
-      "unresolvedThreads": 0,
+      "unresolvedThreads": 9,
       "failingChecks": [],
       "actionRequiredWorkflows": [],
       "passingChecksCount": 0
@@ -3193,8 +3159,8 @@
       "isDraft": false,
       "updatedAt": "2026-12-01T12:13:07Z",
       "headRefOid": "daabcf42e270b4ac8f1dc31700edc36b732a6b6f",
-      "mergeable": "UNKNOWN",
-      "mergeStateStatus": "UNKNOWN",
+      "mergeable": "MERGEABLE",
+      "mergeStateStatus": "UNSTABLE",
       "reviewDecision": null,
       "category": "waiting",
       "actionReasons": [
