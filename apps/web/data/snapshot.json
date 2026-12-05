@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:29:01Z",
+  "generatedAt": "2026-12-05T23:58:03Z",
   "author": "pvnpll",
   "watchlist": [
     "apache/hop",
@@ -48,7 +48,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1560,
+          "stars": 1561,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -69,7 +69,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:29:01Z"
+        "inspectedAt": "2026-12-05T23:58:03Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -111,7 +111,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9622,
+          "stars": 9623,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -124,12 +124,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:28:57Z"
+        "inspectedAt": "2026-12-05T23:58:00Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 20,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 23.8
+        "medianMergeHours": 14.7
       },
       "score": {
         "velocity": 26,
@@ -167,7 +167,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9622,
+          "stars": 9623,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -180,12 +180,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:28:57Z"
+        "inspectedAt": "2026-12-05T23:58:00Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 20,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 23.8
+        "medianMergeHours": 14.7
       },
       "score": {
         "velocity": 26,
@@ -223,7 +223,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9622,
+          "stars": 9623,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -236,12 +236,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:28:57Z"
+        "inspectedAt": "2026-12-05T23:58:00Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 20,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 23.8
+        "medianMergeHours": 14.7
       },
       "score": {
         "velocity": 26,
@@ -277,7 +277,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48743,
+          "stars": 48747,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -290,7 +290,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:29:00Z"
+        "inspectedAt": "2026-12-05T23:58:02Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -347,7 +347,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:29:01Z"
+        "inspectedAt": "2026-12-05T23:58:03Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -386,7 +386,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48743,
+          "stars": 48747,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -399,7 +399,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:28:59Z"
+        "inspectedAt": "2026-12-05T23:58:01Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -455,7 +455,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:28:56Z"
+        "inspectedAt": "2026-12-05T23:57:58Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -501,7 +501,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48743,
+          "stars": 48747,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -547,7 +547,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:59Z"
+        "inspectedAt": "2026-12-05T23:58:01Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -564,6 +564,83 @@
     }
   ],
   "filteredOut": [
+    {
+      "id": "apache/hop#9837",
+      "repo": "apache/hop",
+      "number": 9837,
+      "title": "[Bug]: hop-config.json can be lost on Windows: save leaves only hop-config.json.new when the rename fails",
+      "url": "https://github.com/apache/hop/issues/9837",
+      "state": "OPEN",
+      "createdAt": "2026-12-02T08:54:15Z",
+      "updatedAt": "2026-12-02T08:54:58Z",
+      "labels": [
+        "awaiting triage",
+        "P2",
+        "Other"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "2.19.0 21 Windows 2.19.0 21 Windows 11 Occasionally, when starting Hop GUI on Windows, saving the configuration fails and `hop-config.json` is **deleted**, leaving only `hop-config...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #9882 by @vbhanuchander-lang (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1561,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            },
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `awaiting triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 9882,
+            "title": "Props: only save hop-config.json when a GUI property changes, fixes #9837",
+            "state": "OPEN",
+            "author": "vbhanuchander-lang",
+            "url": "https://github.com/apache/hop/pull/9882",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-05T23:58:02Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 3.8
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 22,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 90
+      }
+    },
     {
       "id": "apache/jmeter#6896",
       "repo": "apache/jmeter",
@@ -586,7 +663,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9622,
+          "stars": 9623,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -608,12 +685,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:57Z"
+        "inspectedAt": "2026-12-05T23:57:59Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 20,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 23.8
+        "medianMergeHours": 14.7
       },
       "score": {
         "velocity": 26,
@@ -645,7 +722,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9622,
+          "stars": 9623,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -667,12 +744,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:57Z"
+        "inspectedAt": "2026-12-05T23:57:59Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 20,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 23.8
+        "medianMergeHours": 14.7
       },
       "score": {
         "velocity": 26,
@@ -737,7 +814,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:56Z"
+        "inspectedAt": "2026-12-05T23:57:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -774,7 +851,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1560,
+          "stars": 1561,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -804,7 +881,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:29:00Z"
+        "inspectedAt": "2026-12-05T23:58:02Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -827,7 +904,7 @@
       "url": "https://github.com/apache/jmeter/issues/5823",
       "state": "OPEN",
       "createdAt": "2023-04-27T15:21:52Z",
-      "updatedAt": "2026-12-05T12:33:04Z",
+      "updatedAt": "2026-12-05T23:40:50Z",
       "labels": [],
       "commentsCount": 0,
       "stack": "java",
@@ -842,7 +919,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9622,
+          "stars": 9623,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -872,12 +949,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:57Z"
+        "inspectedAt": "2026-12-05T23:57:59Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 20,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 23.8
+        "medianMergeHours": 14.7
       },
       "score": {
         "velocity": 26,
@@ -943,7 +1020,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:56Z"
+        "inspectedAt": "2026-12-05T23:57:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1006,7 +1083,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:56Z"
+        "inspectedAt": "2026-12-05T23:57:59Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1047,7 +1124,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1560,
+          "stars": 1561,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1077,7 +1154,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:29:00Z"
+        "inspectedAt": "2026-12-05T23:58:02Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1139,7 +1216,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:55Z"
+        "inspectedAt": "2026-12-05T23:57:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1202,7 +1279,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:55Z"
+        "inspectedAt": "2026-12-05T23:57:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1242,7 +1319,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48743,
+          "stars": 48747,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1271,7 +1348,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:59Z"
+        "inspectedAt": "2026-12-05T23:58:01Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -1311,7 +1388,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48743,
+          "stars": 48747,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1340,7 +1417,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:59Z"
+        "inspectedAt": "2026-12-05T23:58:01Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -1353,6 +1430,75 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 82
+      }
+    },
+    {
+      "id": "apache/jmeter#6499",
+      "repo": "apache/jmeter",
+      "number": 6499,
+      "title": "What’s the best way to get the latest JMeter version immediately after release?",
+      "url": "https://github.com/apache/jmeter/issues/6499",
+      "state": "OPEN",
+      "createdAt": "2025-09-03T01:57:42Z",
+      "updatedAt": "2026-12-05T23:50:58Z",
+      "labels": [
+        "to-triage",
+        "documentation"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "https://jmeter.apache.org/changes.html What’s the best way to get the latest JMeter version immediately after release?",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #6502 by @ShirleyRex (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9623,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `to-triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 6502,
+            "title": "Docs: clarify how to always get the latest JMeter version",
+            "state": "OPEN",
+            "author": "ShirleyRex",
+            "url": "https://github.com/apache/jmeter/pull/6502",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-05T23:57:59Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 19,
+        "recentSampleSize": 20,
+        "medianMergeHours": 14.7
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 14,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 80
       }
     },
     {
@@ -1421,7 +1567,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:56Z"
+        "inspectedAt": "2026-12-05T23:57:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1463,7 +1609,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9622,
+          "stars": 9623,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1508,75 +1654,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:57Z"
+        "inspectedAt": "2026-12-05T23:57:59Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 20,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 23.8
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 12,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 78
-      }
-    },
-    {
-      "id": "apache/jmeter#4540",
-      "repo": "apache/jmeter",
-      "number": 4540,
-      "title": "JSR223 Test Elements : Have code completion",
-      "url": "https://github.com/apache/jmeter/issues/4540",
-      "state": "OPEN",
-      "createdAt": "2017-10-24T09:01:58Z",
-      "updatedAt": "2026-11-21T08:20:03Z",
-      "labels": [
-        "enhancement",
-        "os: All",
-        "P2"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "@pmouawad ([Bug 61657](https://bz.apache.org/bugzilla//show_bug.cgi?id=61657&redirect=false)): This feature would be great. Anybody knows a working and viable OSS Apache Compatible...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #6860 by @orimarko (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9622,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 6860,
-            "title": "Add code completion for JSR223 scripts",
-            "state": "OPEN",
-            "author": "orimarko",
-            "url": "https://github.com/apache/jmeter/pull/6860",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-05T15:28:58Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 23.8
+        "medianMergeHours": 14.7
       },
       "score": {
         "velocity": 26,
@@ -1634,7 +1717,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:55Z"
+        "inspectedAt": "2026-12-05T23:57:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1674,7 +1757,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48743,
+          "stars": 48747,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1696,7 +1779,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:59Z"
+        "inspectedAt": "2026-12-05T23:58:01Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -1737,7 +1820,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48743,
+          "stars": 48747,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1759,7 +1842,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:29:00Z"
+        "inspectedAt": "2026-12-05T23:58:01Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -1772,67 +1855,6 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 78
-      }
-    },
-    {
-      "id": "apache/jmeter#6461",
-      "repo": "apache/jmeter",
-      "number": 6461,
-      "title": "Access Log Sampler should be able to use HttpClient4 and keep-alive connections",
-      "url": "https://github.com/apache/jmeter/issues/6461",
-      "state": "OPEN",
-      "createdAt": "2025-06-11T15:46:24Z",
-      "updatedAt": "2026-11-20T18:03:41Z",
-      "labels": [
-        "enhancement"
-      ],
-      "commentsCount": 5,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "Currently when running tests using the Access Log Sampler we pay the price of non-persistent connections. I would like to be able to run these tests with keepalives. _No response_ ...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #6859 by @orimarko (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9622,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 6859,
-            "title": "#6461 Add HTTP implementations to Access Log Sampler",
-            "state": "OPEN",
-            "author": "orimarko",
-            "url": "https://github.com/apache/jmeter/pull/6859",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-05T15:28:58Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 23.8
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 10,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 76
       }
     },
     {
@@ -1883,7 +1905,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:56Z"
+        "inspectedAt": "2026-12-05T23:57:58Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1946,7 +1968,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:56Z"
+        "inspectedAt": "2026-12-05T23:57:58Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1985,7 +2007,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48743,
+          "stars": 48747,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2007,7 +2029,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:29:00Z"
+        "inspectedAt": "2026-12-05T23:58:02Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -2071,7 +2093,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T15:28:56Z"
+        "inspectedAt": "2026-12-05T23:57:58Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2112,7 +2134,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1560,
+          "stars": 1561,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2146,7 +2168,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:29:01Z"
+        "inspectedAt": "2026-12-05T23:57:56Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2188,7 +2210,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48743,
+          "stars": 48747,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2208,7 +2230,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:28:59Z"
+        "inspectedAt": "2026-12-05T23:58:01Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -2248,7 +2270,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48743,
+          "stars": 48747,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2268,7 +2290,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:29:00Z"
+        "inspectedAt": "2026-12-05T23:58:02Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -2281,75 +2303,6 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 70
-      }
-    },
-    {
-      "id": "apache/hop#9837",
-      "repo": "apache/hop",
-      "number": 9837,
-      "title": "[Bug]: hop-config.json can be lost on Windows: save leaves only hop-config.json.new when the rename fails",
-      "url": "https://github.com/apache/hop/issues/9837",
-      "state": "OPEN",
-      "createdAt": "2026-12-02T08:54:15Z",
-      "updatedAt": "2026-12-02T08:54:58Z",
-      "labels": [
-        "awaiting triage",
-        "P2",
-        "Other"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "2.19.0 21 Windows 2.19.0 21 Windows 11 Occasionally, when starting Hop GUI on Windows, saving the configuration fails and `hop-config.json` is **deleted**, leaving only `hop-config...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `awaiting triage` (issue_triage)",
-          "Issue carries gating/triage label `awaiting triage`"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1560,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            },
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `awaiting triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:29:00Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 3.8
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 22,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 90
       }
     },
     {
@@ -2379,7 +2332,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1560,
+          "stars": 1561,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2406,7 +2359,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:29:01Z"
+        "inspectedAt": "2026-12-05T23:58:02Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2448,7 +2401,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1560,
+          "stars": 1561,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2475,7 +2428,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:28:55Z"
+        "inspectedAt": "2026-12-05T23:57:56Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2517,7 +2470,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1560,
+          "stars": 1561,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2544,7 +2497,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:28:55Z"
+        "inspectedAt": "2026-12-05T23:58:02Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2585,7 +2538,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9622,
+          "stars": 9623,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2605,12 +2558,74 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:28:57Z"
+        "inspectedAt": "2026-12-05T23:57:59Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 20,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 23.8
+        "medianMergeHours": 14.7
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 18,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 84
+      }
+    },
+    {
+      "id": "apache/jmeter#5472",
+      "repo": "apache/jmeter",
+      "number": 5472,
+      "title": "client.rmi.localport is not documented properly",
+      "url": "https://github.com/apache/jmeter/issues/5472",
+      "state": "OPEN",
+      "createdAt": "2020-12-25T23:24:29Z",
+      "updatedAt": "2026-12-05T23:50:33Z",
+      "labels": [
+        "os: All",
+        "P2",
+        "need info"
+      ],
+      "commentsCount": 4,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "**Alexander Babayants** ([Bug 65028](https://bz.apache.org/bugzilla//show_bug.cgi?id=65028&redirect=false)): Documentation in jmeter.properties for client.rmi.localport states > # ...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `need info` (issue_triage)",
+          "Issue carries gating/triage label `need info`"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9623,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `need info`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-05T23:57:59Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 19,
+        "recentSampleSize": 20,
+        "medianMergeHours": 14.7
       },
       "score": {
         "velocity": 26,
@@ -2647,7 +2662,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1560,
+          "stars": 1561,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2674,7 +2689,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:28:55Z"
+        "inspectedAt": "2026-12-05T23:57:56Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2716,7 +2731,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1560,
+          "stars": 1561,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2743,7 +2758,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:29:00Z"
+        "inspectedAt": "2026-12-05T23:58:02Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2781,7 +2796,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1560,
+          "stars": 1561,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2808,7 +2823,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:29:00Z"
+        "inspectedAt": "2026-12-05T23:58:03Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2846,7 +2861,7 @@
         "policy": {
           "repo": "apache/hop",
           "url": "https://github.com/apache/hop",
-          "stars": 1560,
+          "stars": 1561,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2873,7 +2888,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:29:00Z"
+        "inspectedAt": "2026-12-05T23:58:02Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2884,6 +2899,67 @@
         "velocity": 30,
         "actionability": 12,
         "repoHealth": 18,
+        "stackFit": 20,
+        "total": 80
+      }
+    },
+    {
+      "id": "apache/jmeter#6316",
+      "repo": "apache/jmeter",
+      "number": 6316,
+      "title": "JMeter + Docker",
+      "url": "https://github.com/apache/jmeter/issues/6316",
+      "state": "OPEN",
+      "createdAt": "2024-07-15T12:24:00Z",
+      "updatedAt": "2026-12-05T23:49:33Z",
+      "labels": [
+        "to-triage",
+        "documentation"
+      ],
+      "commentsCount": 3,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "https://jmeter.apache.org/download_jmeter.cgi What is the official, supported docker image? Can you add this to the documentation?",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `to-triage` (issue_triage)",
+          "Issue carries gating/triage label `to-triage`"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9623,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `to-triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-05T23:57:59Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 19,
+        "recentSampleSize": 20,
+        "medianMergeHours": 14.7
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 14,
+        "repoHealth": 20,
         "stackFit": 20,
         "total": 80
       }
@@ -2914,7 +2990,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9622,
+          "stars": 9623,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2934,12 +3010,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:28:57Z"
+        "inspectedAt": "2026-12-05T23:57:59Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 20,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 23.8
+        "medianMergeHours": 14.7
       },
       "score": {
         "velocity": 26,
@@ -2947,69 +3023,6 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 80
-      }
-    },
-    {
-      "id": "apache/jmeter#5414",
-      "repo": "apache/jmeter",
-      "number": 5414,
-      "title": "Generate summary report may not output a summary line in the configured interval (summariser.interval)",
-      "url": "https://github.com/apache/jmeter/issues/5414",
-      "state": "OPEN",
-      "createdAt": "2020-10-08T14:31:54Z",
-      "updatedAt": "2026-11-29T10:29:14Z",
-      "labels": [
-        "os: All",
-        "P2",
-        "need info",
-        "keyword: FixedInTrunk"
-      ],
-      "commentsCount": 13,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "**nonealexq** ([Bug 64795](https://bz.apache.org/bugzilla//show_bug.cgi?id=64795&redirect=false)): Hello! I want to ask you how you can change this behavior of jmeter: When the tes...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `need info` (issue_triage)",
-          "Issue carries gating/triage label `need info`"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9622,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `need info`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:28:57Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 23.8
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 10,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 76
       }
     },
     {
@@ -3038,7 +3051,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48743,
+          "stars": 48747,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -3058,7 +3071,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:28:59Z"
+        "inspectedAt": "2026-12-05T23:58:01Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -3099,7 +3112,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48743,
+          "stars": 48747,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -3119,7 +3132,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T15:28:59Z"
+        "inspectedAt": "2026-12-05T23:58:01Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -3142,23 +3155,23 @@
       "title": "feat(request-settings): add option to omit charset from file body Content-Type",
       "url": "https://github.com/usebruno/bruno/pull/10089",
       "isDraft": false,
-      "updatedAt": "2026-12-05T12:47:26Z",
-      "headRefOid": "fb4e970ccc99c46bc02ac2a4d7264b831bbb1f56",
+      "updatedAt": "2026-12-05T16:48:23Z",
+      "headRefOid": "d082fb24e4fbebfd0b770a88182af297df0740f4",
       "mergeable": "MERGEABLE",
       "mergeStateStatus": "BLOCKED",
       "reviewDecision": null,
       "category": "needs_action",
       "actionReasons": [
-        "6 unresolved review threads",
+        "2 unresolved review threads",
         "1 failing CI check(s): security/snyk (Bruno)"
       ],
-      "unresolvedThreads": 6,
+      "unresolvedThreads": 2,
       "failingChecks": [
         {
           "name": "security/snyk (Bruno)",
           "status": "COMPLETED",
           "conclusion": "ERROR",
-          "url": "https://app.snyk.io/org/bruno-8a2f42NP3GxXppW5covrLX/pr-checks/305adf9b-04aa-45d4-816d-8e9dc6bc8470"
+          "url": "https://app.snyk.io/org/bruno-8a2f42NP3GxXppW5covrLX/pr-checks/b87e8643-e2b1-47f7-ba94-9a365e77a8ca"
         }
       ],
       "actionRequiredWorkflows": [],
