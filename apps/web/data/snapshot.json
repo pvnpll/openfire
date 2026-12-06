@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T23:58:03Z",
+  "generatedAt": "2026-12-06T07:15:57Z",
   "author": "pvnpll",
   "watchlist": [
     "apache/hop",
@@ -69,7 +69,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:58:03Z"
+        "inspectedAt": "2026-12-06T07:15:54Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -124,7 +124,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:58:00Z"
+        "inspectedAt": "2026-12-06T07:15:54Z"
       },
       "velocity": {
         "recentExternalMergedCount": 19,
@@ -180,7 +180,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:58:00Z"
+        "inspectedAt": "2026-12-06T07:15:54Z"
       },
       "velocity": {
         "recentExternalMergedCount": 19,
@@ -236,7 +236,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:58:00Z"
+        "inspectedAt": "2026-12-06T07:15:54Z"
       },
       "velocity": {
         "recentExternalMergedCount": 19,
@@ -277,7 +277,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48747,
+          "stars": 48753,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -290,7 +290,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:58:02Z"
+        "inspectedAt": "2026-12-06T07:15:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -347,7 +347,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:58:03Z"
+        "inspectedAt": "2026-12-06T07:15:54Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -386,7 +386,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48747,
+          "stars": 48753,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -399,7 +399,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:58:01Z"
+        "inspectedAt": "2026-12-06T07:15:56Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -455,7 +455,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:57:58Z"
+        "inspectedAt": "2026-12-06T07:15:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -501,7 +501,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48747,
+          "stars": 48753,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -547,7 +547,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:58:01Z"
+        "inspectedAt": "2026-12-06T07:15:56Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -626,7 +626,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:58:02Z"
+        "inspectedAt": "2026-12-06T07:15:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -685,7 +685,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:57:59Z"
+        "inspectedAt": "2026-12-06T07:15:55Z"
       },
       "velocity": {
         "recentExternalMergedCount": 19,
@@ -744,7 +744,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:57:59Z"
+        "inspectedAt": "2026-12-06T07:15:55Z"
       },
       "velocity": {
         "recentExternalMergedCount": 19,
@@ -814,7 +814,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:57:57Z"
+        "inspectedAt": "2026-12-06T07:15:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -881,7 +881,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:58:02Z"
+        "inspectedAt": "2026-12-06T07:15:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -904,7 +904,7 @@
       "url": "https://github.com/apache/jmeter/issues/5823",
       "state": "OPEN",
       "createdAt": "2023-04-27T15:21:52Z",
-      "updatedAt": "2026-12-05T23:40:50Z",
+      "updatedAt": "2026-12-06T07:07:59Z",
       "labels": [],
       "commentsCount": 0,
       "stack": "java",
@@ -949,7 +949,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:57:59Z"
+        "inspectedAt": "2026-12-06T07:15:54Z"
       },
       "velocity": {
         "recentExternalMergedCount": 19,
@@ -1020,7 +1020,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:57:57Z"
+        "inspectedAt": "2026-12-06T07:15:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1083,7 +1083,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:57:59Z"
+        "inspectedAt": "2026-12-06T07:15:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1154,7 +1154,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:58:02Z"
+        "inspectedAt": "2026-12-06T07:15:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1216,7 +1216,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:57:57Z"
+        "inspectedAt": "2026-12-06T07:15:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1279,7 +1279,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:57:57Z"
+        "inspectedAt": "2026-12-06T07:15:52Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1319,7 +1319,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48747,
+          "stars": 48753,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1348,7 +1348,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:58:01Z"
+        "inspectedAt": "2026-12-06T07:15:56Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -1388,7 +1388,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48747,
+          "stars": 48753,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1417,7 +1417,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:58:01Z"
+        "inspectedAt": "2026-12-06T07:15:56Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -1486,7 +1486,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:57:59Z"
+        "inspectedAt": "2026-12-06T07:15:54Z"
       },
       "velocity": {
         "recentExternalMergedCount": 19,
@@ -1567,7 +1567,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:57:57Z"
+        "inspectedAt": "2026-12-06T07:15:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1654,7 +1654,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:57:59Z"
+        "inspectedAt": "2026-12-06T07:15:55Z"
       },
       "velocity": {
         "recentExternalMergedCount": 19,
@@ -1717,7 +1717,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:57:57Z"
+        "inspectedAt": "2026-12-06T07:15:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1757,7 +1757,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48747,
+          "stars": 48753,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1779,7 +1779,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:58:01Z"
+        "inspectedAt": "2026-12-06T07:15:56Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -1820,7 +1820,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48747,
+          "stars": 48753,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1842,7 +1842,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:58:01Z"
+        "inspectedAt": "2026-12-06T07:15:56Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -1905,7 +1905,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:57:58Z"
+        "inspectedAt": "2026-12-06T07:15:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1968,7 +1968,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:57:58Z"
+        "inspectedAt": "2026-12-06T07:15:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2007,7 +2007,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48747,
+          "stars": 48753,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2029,7 +2029,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:58:02Z"
+        "inspectedAt": "2026-12-06T07:15:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -2093,7 +2093,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-05T23:57:58Z"
+        "inspectedAt": "2026-12-06T07:15:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2168,7 +2168,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:57:56Z"
+        "inspectedAt": "2026-12-06T07:15:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2210,7 +2210,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48747,
+          "stars": 48753,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2230,7 +2230,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:58:01Z"
+        "inspectedAt": "2026-12-06T07:15:56Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -2270,7 +2270,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48747,
+          "stars": 48753,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2290,7 +2290,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:58:02Z"
+        "inspectedAt": "2026-12-06T07:15:56Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -2359,7 +2359,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:58:02Z"
+        "inspectedAt": "2026-12-06T07:15:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2428,7 +2428,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:57:56Z"
+        "inspectedAt": "2026-12-06T07:15:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2497,7 +2497,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:58:02Z"
+        "inspectedAt": "2026-12-06T07:15:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2558,7 +2558,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:57:59Z"
+        "inspectedAt": "2026-12-06T07:15:54Z"
       },
       "velocity": {
         "recentExternalMergedCount": 19,
@@ -2620,7 +2620,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:57:59Z"
+        "inspectedAt": "2026-12-06T07:15:54Z"
       },
       "velocity": {
         "recentExternalMergedCount": 19,
@@ -2689,7 +2689,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:57:56Z"
+        "inspectedAt": "2026-12-06T07:15:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2758,7 +2758,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:58:02Z"
+        "inspectedAt": "2026-12-06T07:15:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2823,7 +2823,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:58:03Z"
+        "inspectedAt": "2026-12-06T07:15:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2888,7 +2888,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:58:02Z"
+        "inspectedAt": "2026-12-06T07:15:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2949,7 +2949,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:57:59Z"
+        "inspectedAt": "2026-12-06T07:15:54Z"
       },
       "velocity": {
         "recentExternalMergedCount": 19,
@@ -3010,7 +3010,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:57:59Z"
+        "inspectedAt": "2026-12-06T07:15:54Z"
       },
       "velocity": {
         "recentExternalMergedCount": 19,
@@ -3051,7 +3051,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48747,
+          "stars": 48753,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -3071,7 +3071,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:58:01Z"
+        "inspectedAt": "2026-12-06T07:15:56Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -3112,7 +3112,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48747,
+          "stars": 48753,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -3132,7 +3132,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-05T23:58:01Z"
+        "inspectedAt": "2026-12-06T07:15:56Z"
       },
       "velocity": {
         "recentExternalMergedCount": 12,
@@ -3331,7 +3331,7 @@
       "slug": "nejib1-free-llm-router-show-ssh-50",
       "repo": "nejib1/Free-LLM",
       "repoName": "Free LLM",
-      "repoTagline": "77 free LLM API providers & 450+ free models — free AI API keys with rat...",
+      "repoTagline": "78 free LLM API providers & 460+ free models — free AI API keys with rat...",
       "repoUrl": "https://github.com/nejib1/Free-LLM",
       "prNumber": 50,
       "prTitle": "router: show SSH tunnel hint in doctor, status, and dashboard (#46)",
