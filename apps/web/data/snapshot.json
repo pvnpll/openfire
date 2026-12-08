@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:00:42Z",
+  "generatedAt": "2026-12-08T01:48:07Z",
   "author": "pvnpll",
   "watchlist": [
     "apache/hop",
@@ -15,7 +15,7 @@
   "summary": {
     "readyCount": 5,
     "filteredCount": 43,
-    "openPrsCount": 6,
+    "openPrsCount": 8,
     "needsActionPrsCount": 3,
     "mergedExportCount": 3
   },
@@ -69,12 +69,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:33Z"
+        "inspectedAt": "2026-12-08T01:48:00Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.2
+        "medianMergeHours": 4.0
       },
       "score": {
         "velocity": 30,
@@ -82,58 +82,6 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 90
-      }
-    },
-    {
-      "id": "usebruno/bruno#10104",
-      "repo": "usebruno/bruno",
-      "number": 10104,
-      "title": "CLI reports mask {{process.env.X}} from .env, but not from shell environment variables",
-      "url": "https://github.com/usebruno/bruno/issues/10104",
-      "state": "OPEN",
-      "createdAt": "2026-12-07T08:21:13Z",
-      "updatedAt": "2026-12-07T08:21:13Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. The related issues I found are listed at the end, with what is different here. - [ ] Making Bruno unusa...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Zero active claims across 0 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48772,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:41Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 13,
-        "recentSampleSize": 20,
-        "medianMergeHours": 97.4
-      },
-      "score": {
-        "velocity": 21,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 83
       }
     },
     {
@@ -176,19 +124,71 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:36Z"
+        "inspectedAt": "2026-12-08T01:48:02Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 19,
+        "recentExternalMergedCount": 18,
         "recentSampleSize": 20,
-        "medianMergeHours": 12.1
+        "medianMergeHours": 12.0
       },
       "score": {
-        "velocity": 26,
+        "velocity": 30,
         "actionability": 14,
         "repoHealth": 20,
         "stackFit": 20,
-        "total": 80
+        "total": 84
+      }
+    },
+    {
+      "id": "apache/opennlp#1737",
+      "repo": "apache/opennlp",
+      "number": 1737,
+      "title": "Set connect and read timeouts on model downloads in DownloadUtil",
+      "url": "https://github.com/apache/opennlp/issues/1737",
+      "state": "OPEN",
+      "createdAt": "2026-12-07T21:32:24Z",
+      "updatedAt": "2026-12-07T21:32:24Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "`DownloadUtil` opens every remote resource with `URL.openStream()`, which uses no connect or read timeout: the model download. AI Assisted evidence: > (`DownloadUtil.java:165` on m...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Zero active claims across 0 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "apache/opennlp",
+          "url": "https://github.com/apache/opennlp",
+          "stars": 1606,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-08T01:48:06Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 17,
+        "medianMergeHours": 18.9
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 18,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 82
       }
     },
     {
@@ -220,7 +220,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1605,
+          "stars": 1606,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -233,12 +233,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:39Z"
+        "inspectedAt": "2026-12-08T01:48:00Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
-        "recentSampleSize": 18,
-        "medianMergeHours": 17.8
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 17,
+        "medianMergeHours": 18.9
       },
       "score": {
         "velocity": 26,
@@ -276,7 +276,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1605,
+          "stars": 1606,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -289,12 +289,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:34Z"
+        "inspectedAt": "2026-12-08T01:48:02Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
-        "recentSampleSize": 18,
-        "medianMergeHours": 17.8
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 17,
+        "medianMergeHours": 18.9
       },
       "score": {
         "velocity": 26,
@@ -306,6 +306,74 @@
     }
   ],
   "filteredOut": [
+    {
+      "id": "apache/jmeter#5823",
+      "repo": "apache/jmeter",
+      "number": 5823,
+      "title": "Dependency Dashboard",
+      "url": "https://github.com/apache/jmeter/issues/5823",
+      "state": "OPEN",
+      "createdAt": "2023-04-27T15:21:52Z",
+      "updatedAt": "2026-12-07T07:04:03Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "This issue lists Renovate updates and detected dependencies. Read the [Dependency Dashboard](https://docs.renovatebot.com/key-concepts/dashboard/) docs to learn more.<br>[View this...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing merged PR #6769 by @milamberspace (timeline_cross_reference)",
+          "Competing merged PR #6702 by @vlsi (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9625,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 6769,
+            "title": "Update Groovy to 5.1.3 for the Groovy-based scripting environment",
+            "state": "MERGED",
+            "author": "milamberspace",
+            "url": "https://github.com/apache/jmeter/pull/6769",
+            "source": "timeline_cross_reference"
+          },
+          {
+            "number": 6702,
+            "title": "chore: group GitHub-maintained actions (actions/*, github/*) in Renovate",
+            "state": "MERGED",
+            "author": "vlsi",
+            "url": "https://github.com/apache/jmeter/pull/6702",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-08T01:48:03Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 18,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.0
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 18,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 88
+      }
+    },
     {
       "id": "apache/opennlp#1579",
       "repo": "apache/opennlp",
@@ -333,7 +401,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1605,
+          "stars": 1606,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -370,12 +438,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-07T14:00:34Z"
+        "inspectedAt": "2026-12-08T01:48:01Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
-        "recentSampleSize": 18,
-        "medianMergeHours": 17.8
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 17,
+        "medianMergeHours": 18.9
       },
       "score": {
         "velocity": 26,
@@ -383,75 +451,6 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 88
-      }
-    },
-    {
-      "id": "usebruno/bruno#10085",
-      "repo": "usebruno/bruno",
-      "number": 10085,
-      "title": "RequestExchanges.store() lets updateFiles rejections escape in request and response branches",
-      "url": "https://github.com/usebruno/bruno/issues/10085",
-      "state": "OPEN",
-      "createdAt": "2026-12-05T03:00:41Z",
-      "updatedAt": "2026-12-06T07:38:38Z",
-      "labels": [
-        "bug",
-        "status-new"
-      ],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [ ] Slowing me down but I'm able to continue working. - [ ] Annoy...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10087 by @O1sumitkumar (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48772,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `status-new`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10087,
-            "title": "fix(request-exchange): await the file update so store() catches its rejection",
-            "state": "OPEN",
-            "author": "O1sumitkumar",
-            "url": "https://github.com/usebruno/bruno/pull/10087",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-07T14:00:41Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 13,
-        "recentSampleSize": 20,
-        "medianMergeHours": 97.4
-      },
-      "score": {
-        "velocity": 21,
-        "actionability": 26,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 87
       }
     },
     {
@@ -506,12 +505,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-07T14:00:38Z"
+        "inspectedAt": "2026-12-08T01:48:06Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.2
+        "medianMergeHours": 4.0
       },
       "score": {
         "velocity": 30,
@@ -522,24 +521,26 @@
       }
     },
     {
-      "id": "apache/jmeter#5823",
+      "id": "apache/jmeter#6499",
       "repo": "apache/jmeter",
-      "number": 5823,
-      "title": "Dependency Dashboard",
-      "url": "https://github.com/apache/jmeter/issues/5823",
+      "number": 6499,
+      "title": "What’s the best way to get the latest JMeter version immediately after release?",
+      "url": "https://github.com/apache/jmeter/issues/6499",
       "state": "OPEN",
-      "createdAt": "2023-04-27T15:21:52Z",
-      "updatedAt": "2026-12-07T07:04:03Z",
-      "labels": [],
-      "commentsCount": 0,
+      "createdAt": "2025-09-03T01:57:42Z",
+      "updatedAt": "2026-12-05T23:50:58Z",
+      "labels": [
+        "to-triage",
+        "documentation"
+      ],
+      "commentsCount": 1,
       "stack": "java",
       "inWatchlist": true,
-      "reproSummary": "This issue lists Renovate updates and detected dependencies. Read the [Dependency Dashboard](https://docs.renovatebot.com/key-concepts/dashboard/) docs to learn more.<br>[View this...",
+      "reproSummary": "https://jmeter.apache.org/changes.html What’s the best way to get the latest JMeter version immediately after release?",
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing merged PR #6769 by @milamberspace (timeline_cross_reference)",
-          "Competing merged PR #6702 by @vlsi (timeline_cross_reference)"
+          "Competing open PR #6502 by @ShirleyRex (timeline_cross_reference)"
         ],
         "policy": {
           "repo": "apache/jmeter",
@@ -550,7 +551,14 @@
           "archived": false,
           "disabled": false,
           "pullRequestCreationPolicy": "all",
-          "gates": [],
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `to-triage`",
+              "source": "issue_triage"
+            }
+          ],
           "notes": [
             "External pull requests enabled (`pull_request_creation_policy: all`)"
           ]
@@ -558,32 +566,101 @@
         "claimSignals": [],
         "competingPrs": [
           {
-            "number": 6769,
-            "title": "Update Groovy to 5.1.3 for the Groovy-based scripting environment",
-            "state": "MERGED",
-            "author": "milamberspace",
-            "url": "https://github.com/apache/jmeter/pull/6769",
-            "source": "timeline_cross_reference"
-          },
-          {
-            "number": 6702,
-            "title": "chore: group GitHub-maintained actions (actions/*, github/*) in Renovate",
-            "state": "MERGED",
-            "author": "vlsi",
-            "url": "https://github.com/apache/jmeter/pull/6702",
+            "number": 6502,
+            "title": "Docs: clarify how to always get the latest JMeter version",
+            "state": "OPEN",
+            "author": "ShirleyRex",
+            "url": "https://github.com/apache/jmeter/pull/6502",
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-07T14:00:36Z"
+        "inspectedAt": "2026-12-08T01:48:03Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 19,
+        "recentExternalMergedCount": 18,
         "recentSampleSize": 20,
-        "medianMergeHours": 12.1
+        "medianMergeHours": 12.0
       },
       "score": {
-        "velocity": 26,
-        "actionability": 18,
+        "velocity": 30,
+        "actionability": 14,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 84
+      }
+    },
+    {
+      "id": "apache/jmeter#6009",
+      "repo": "apache/jmeter",
+      "number": 6009,
+      "title": "Support throttling on HTTP 429 Too Many Requests, Retry-After",
+      "url": "https://github.com/apache/jmeter/issues/6009",
+      "state": "OPEN",
+      "createdAt": "2023-06-26T13:30:17Z",
+      "updatedAt": "2026-12-07T11:28:24Z",
+      "labels": [
+        "enhancement",
+        "to-triage"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "JMeter should probably throttle requests on receiving 429 _No response_ _No response_ 5.5 _No response_ _No response_",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #6948 by @orimarko (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9625,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `to-triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 6948,
+            "title": "Add opt-in Retry-After throttling for HTTP 429",
+            "state": "OPEN",
+            "author": "orimarko",
+            "url": "https://github.com/apache/jmeter/pull/6948",
+            "source": "timeline_cross_reference"
+          },
+          {
+            "number": 6947,
+            "title": "Add opt-in Retry-After throttling for HTTP 429",
+            "state": "CLOSED",
+            "author": "orimarko",
+            "url": "https://github.com/apache/jmeter/pull/6947",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-08T01:48:02Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 18,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.0
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 14,
         "repoHealth": 20,
         "stackFit": 20,
         "total": 84
@@ -616,7 +693,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1605,
+          "stars": 1606,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -654,12 +731,12 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-07T14:00:34Z"
+        "inspectedAt": "2026-12-08T01:48:01Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
-        "recentSampleSize": 18,
-        "medianMergeHours": 17.8
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 17,
+        "medianMergeHours": 18.9
       },
       "score": {
         "velocity": 26,
@@ -695,7 +772,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1605,
+          "stars": 1606,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -717,12 +794,12 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-07T14:00:34Z"
+        "inspectedAt": "2026-12-08T01:48:02Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
-        "recentSampleSize": 18,
-        "medianMergeHours": 17.8
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 17,
+        "medianMergeHours": 18.9
       },
       "score": {
         "velocity": 26,
@@ -730,419 +807,6 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 84
-      }
-    },
-    {
-      "id": "usebruno/bruno#10111",
-      "repo": "usebruno/bruno",
-      "number": 10111,
-      "title": "Correct the bru run cookie and report format option descriptions",
-      "url": "https://github.com/usebruno/bruno/issues/10111",
-      "state": "OPEN",
-      "createdAt": "2026-12-07T10:08:23Z",
-      "updatedAt": "2026-12-07T10:08:23Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [x] Slowing me down but I'm able to continue working. CLI workspace 1.16.0, upstream commit `e6d777a`...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10116 by @PohpeDJH (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48772,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10116,
-            "title": "docs(cli): correct the cookie and report format option descriptions",
-            "state": "OPEN",
-            "author": "PohpeDJH",
-            "url": "https://github.com/usebruno/bruno/pull/10116",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-07T14:00:38Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 13,
-        "recentSampleSize": 20,
-        "medianMergeHours": 97.4
-      },
-      "score": {
-        "velocity": 21,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 83
-      }
-    },
-    {
-      "id": "usebruno/bruno#10110",
-      "repo": "usebruno/bruno",
-      "number": 10110,
-      "title": "The GitLab CI Docker example needs an entrypoint override",
-      "url": "https://github.com/usebruno/bruno/issues/10110",
-      "state": "OPEN",
-      "createdAt": "2026-12-07T10:08:01Z",
-      "updatedAt": "2026-12-07T10:08:01Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [x] Slowing me down but I'm able to continue working. CLI workspace 1.16.0, upstream commit `e6d777a`...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10115 by @PohpeDJH (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48772,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10115,
-            "title": "docs(cli): clear the Bruno image entrypoint in GitLab CI",
-            "state": "OPEN",
-            "author": "PohpeDJH",
-            "url": "https://github.com/usebruno/bruno/pull/10115",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-07T14:00:38Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 13,
-        "recentSampleSize": 20,
-        "medianMergeHours": 97.4
-      },
-      "score": {
-        "velocity": 21,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 83
-      }
-    },
-    {
-      "id": "usebruno/bruno#10109",
-      "repo": "usebruno/bruno",
-      "number": 10109,
-      "title": "Contributor-facing Jest scripts fail in the default Windows shell",
-      "url": "https://github.com/usebruno/bruno/issues/10109",
-      "state": "OPEN",
-      "createdAt": "2026-12-07T10:07:39Z",
-      "updatedAt": "2026-12-07T10:07:39Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [x] Slowing me down but I'm able to continue working. CLI workspace 1.16.0, upstream commit `e6d777a`...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10114 by @PohpeDJH (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48772,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10114,
-            "title": "fix(test): use the cross-platform Jest command in workspace scripts",
-            "state": "OPEN",
-            "author": "PohpeDJH",
-            "url": "https://github.com/usebruno/bruno/pull/10114",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-07T14:00:38Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 13,
-        "recentSampleSize": 20,
-        "medianMergeHours": 97.4
-      },
-      "score": {
-        "velocity": 21,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 83
-      }
-    },
-    {
-      "id": "usebruno/bruno#10108",
-      "repo": "usebruno/bruno",
-      "number": 10108,
-      "title": "A case-variant request path on Windows runs zero requests",
-      "url": "https://github.com/usebruno/bruno/issues/10108",
-      "state": "OPEN",
-      "createdAt": "2026-12-07T10:07:17Z",
-      "updatedAt": "2026-12-07T10:07:17Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [x] Slowing me down but I'm able to continue working. CLI workspace 1.16.0, upstream commit `e6d777a`...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10113 by @PohpeDJH (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48772,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10113,
-            "title": "fix(cli): match explicit paths using filesystem casing",
-            "state": "OPEN",
-            "author": "PohpeDJH",
-            "url": "https://github.com/usebruno/bruno/pull/10113",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-07T14:00:38Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 13,
-        "recentSampleSize": 20,
-        "medianMergeHours": 97.4
-      },
-      "score": {
-        "velocity": 21,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 83
-      }
-    },
-    {
-      "id": "usebruno/bruno#10107",
-      "repo": "usebruno/bruno",
-      "number": 10107,
-      "title": "A path containing node_modules can make the CLI skip a collection",
-      "url": "https://github.com/usebruno/bruno/issues/10107",
-      "state": "OPEN",
-      "createdAt": "2026-12-07T10:06:31Z",
-      "updatedAt": "2026-12-07T10:06:31Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [x] Slowing me down but I'm able to continue working. CLI workspace 1.16.0, upstream commit `e6d777a`...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10112 by @PohpeDJH (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48772,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10112,
-            "title": "fix(cli): discover collections in paths containing node_modules",
-            "state": "OPEN",
-            "author": "PohpeDJH",
-            "url": "https://github.com/usebruno/bruno/pull/10112",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-07T14:00:38Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 13,
-        "recentSampleSize": 20,
-        "medianMergeHours": 97.4
-      },
-      "score": {
-        "velocity": 21,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 83
-      }
-    },
-    {
-      "id": "usebruno/bruno#10098",
-      "repo": "usebruno/bruno",
-      "number": 10098,
-      "title": "Trailing space typed in a header/param value is not rendered until the next character",
-      "url": "https://github.com/usebruno/bruno/issues/10098",
-      "state": "OPEN",
-      "createdAt": "2026-12-07T04:05:03Z",
-      "updatedAt": "2026-12-07T04:05:03Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "Typing a space at the end of a value in a key/value table (request **Headers**, **Params**, **Vars**, collection/folder headers) shows nothing. The caret does not move and no space...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10099 by @misswell (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48772,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10099,
-            "title": "fix(ui): render a trailing space typed in an EditableTable value",
-            "state": "OPEN",
-            "author": "misswell",
-            "url": "https://github.com/usebruno/bruno/pull/10099",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-07T14:00:42Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 13,
-        "recentSampleSize": 20,
-        "medianMergeHours": 97.4
-      },
-      "score": {
-        "velocity": 21,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 83
-      }
-    },
-    {
-      "id": "usebruno/bruno#10073",
-      "repo": "usebruno/bruno",
-      "number": 10073,
-      "title": "Large HTML responses (~4.9 MB) fail to render and freeze Bruno Desktop UI",
-      "url": "https://github.com/usebruno/bruno/issues/10073",
-      "state": "OPEN",
-      "createdAt": "2026-12-04T09:55:38Z",
-      "updatedAt": "2026-12-07T09:03:52Z",
-      "labels": [],
-      "commentsCount": 1,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [x] Slowing me down but I'm able to continue working. 4.4.0 (also observed on 4.3.0) Windows Windows ...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10097 by @jafersathikbwin (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48772,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10097,
-            "title": "fix: keep large response previews responsive",
-            "state": "OPEN",
-            "author": "jafersathikbwin",
-            "url": "https://github.com/usebruno/bruno/pull/10097",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-07T14:00:40Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 13,
-        "recentSampleSize": 20,
-        "medianMergeHours": 97.4
-      },
-      "score": {
-        "velocity": 21,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 83
       }
     },
     {
@@ -1201,12 +865,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-07T14:00:40Z"
+        "inspectedAt": "2026-12-08T01:48:07Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.2
+        "medianMergeHours": 4.0
       },
       "score": {
         "velocity": 30,
@@ -1236,12 +900,13 @@
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing open PR #1472 by @krickert (timeline_cross_reference)"
+          "Competing open PR #1472 by @krickert (timeline_cross_reference)",
+          "Competing open PR #1 by @krickert (timeline_cross_reference)"
         ],
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1605,
+          "stars": 1606,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1256,19 +921,27 @@
         "competingPrs": [
           {
             "number": 1472,
-            "title": "GH-1471: Add embedding benchmarks and improve SentenceVectorsDL memory and concurrency control",
+            "title": "GH-1471: Bound the direct memory and concurrency of SentenceVectorsDL",
             "state": "OPEN",
             "author": "krickert",
             "url": "https://github.com/apache/opennlp/pull/1472",
             "source": "timeline_cross_reference"
+          },
+          {
+            "number": 1,
+            "title": "GH-1719: Set up opennlp-benchmarks with the OpenNLP JMH benchmarks",
+            "state": "OPEN",
+            "author": "krickert",
+            "url": "https://github.com/apache/opennlp-benchmarks/pull/1",
+            "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-07T14:00:40Z"
+        "inspectedAt": "2026-12-08T01:48:00Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
-        "recentSampleSize": 18,
-        "medianMergeHours": 17.8
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 17,
+        "medianMergeHours": 18.9
       },
       "score": {
         "velocity": 26,
@@ -1304,7 +977,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1605,
+          "stars": 1606,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1326,12 +999,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-07T14:00:39Z"
+        "inspectedAt": "2026-12-08T01:48:00Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
-        "recentSampleSize": 18,
-        "medianMergeHours": 17.8
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 17,
+        "medianMergeHours": 18.9
       },
       "score": {
         "velocity": 26,
@@ -1339,75 +1012,6 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 82
-      }
-    },
-    {
-      "id": "apache/jmeter#6499",
-      "repo": "apache/jmeter",
-      "number": 6499,
-      "title": "What’s the best way to get the latest JMeter version immediately after release?",
-      "url": "https://github.com/apache/jmeter/issues/6499",
-      "state": "OPEN",
-      "createdAt": "2025-09-03T01:57:42Z",
-      "updatedAt": "2026-12-05T23:50:58Z",
-      "labels": [
-        "to-triage",
-        "documentation"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "https://jmeter.apache.org/changes.html What’s the best way to get the latest JMeter version immediately after release?",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #6502 by @ShirleyRex (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9625,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `to-triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 6502,
-            "title": "Docs: clarify how to always get the latest JMeter version",
-            "state": "OPEN",
-            "author": "ShirleyRex",
-            "url": "https://github.com/apache/jmeter/pull/6502",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-07T14:00:36Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 19,
-        "recentSampleSize": 20,
-        "medianMergeHours": 12.1
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 14,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 80
       }
     },
     {
@@ -1439,7 +1043,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1605,
+          "stars": 1606,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1476,12 +1080,12 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-07T14:00:34Z"
+        "inspectedAt": "2026-12-08T01:48:01Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
-        "recentSampleSize": 18,
-        "medianMergeHours": 17.8
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 17,
+        "medianMergeHours": 18.9
       },
       "score": {
         "velocity": 26,
@@ -1489,65 +1093,6 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 80
-      }
-    },
-    {
-      "id": "usebruno/bruno#10100",
-      "repo": "usebruno/bruno",
-      "number": 10100,
-      "title": "MCP client: connect to MCP servers and call their tools from Bruno (proposal and PR plan)",
-      "url": "https://github.com/usebruno/bruno/issues/10100",
-      "state": "OPEN",
-      "createdAt": "2026-12-07T04:13:37Z",
-      "updatedAt": "2026-12-07T04:13:37Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "Use Bruno as an MCP client: add an MCP server as a request, connect to it, browse its tools, resources and prompts, call them and see the results, much like MCP requests in Postman...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10084 by @kanishkaranr (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48772,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10084,
-            "title": "feat(mcp): add an MCP client to bruno-requests (1 of 6)",
-            "state": "OPEN",
-            "author": "kanishkaranr",
-            "url": "https://github.com/usebruno/bruno/pull/10084",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-07T14:00:41Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 13,
-        "recentSampleSize": 20,
-        "medianMergeHours": 97.4
-      },
-      "score": {
-        "velocity": 21,
-        "actionability": 18,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 79
       }
     },
     {
@@ -1576,7 +1121,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1605,
+          "stars": 1606,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1591,19 +1136,19 @@
         "competingPrs": [
           {
             "number": 1472,
-            "title": "GH-1471: Add embedding benchmarks and improve SentenceVectorsDL memory and concurrency control",
+            "title": "GH-1471: Bound the direct memory and concurrency of SentenceVectorsDL",
             "state": "OPEN",
             "author": "krickert",
             "url": "https://github.com/apache/opennlp/pull/1472",
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-07T14:00:40Z"
+        "inspectedAt": "2026-12-08T01:48:01Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
-        "recentSampleSize": 18,
-        "medianMergeHours": 17.8
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 17,
+        "medianMergeHours": 18.9
       },
       "score": {
         "velocity": 26,
@@ -1611,69 +1156,6 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 78
-      }
-    },
-    {
-      "id": "apache/opennlp#1625",
-      "repo": "apache/opennlp",
-      "number": 1625,
-      "title": "[OPENNLP-1162] Add a script detector to the language detector ",
-      "url": "https://github.com/apache/opennlp/issues/1625",
-      "state": "OPEN",
-      "createdAt": "2026-11-19T07:57:32Z",
-      "updatedAt": "2026-11-19T08:45:20Z",
-      "labels": [
-        "new feature",
-        "imported-jira-issue",
-        "component: language detector"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "<p>To be able to make better predictions it seems to be helpful to recognize the script a text is written in.</p> <p>The script detector can be added as a new feature to the langua...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing merged PR #761 by @dependabot (pr_number_reference)"
-        ],
-        "policy": {
-          "repo": "apache/opennlp",
-          "url": "https://github.com/apache/opennlp",
-          "stars": 1605,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 761,
-            "title": "OPENNLP-1722: Update jacoco-maven-plugin to 0.8.13",
-            "state": "MERGED",
-            "author": "dependabot",
-            "url": "https://github.com/apache/opennlp/pull/761",
-            "source": "pr_number_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-07T14:00:35Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 18,
-        "recentSampleSize": 18,
-        "medianMergeHours": 17.8
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 12,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 76
       }
     },
     {
@@ -1702,7 +1184,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1605,
+          "stars": 1606,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1724,12 +1206,12 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-07T14:00:34Z"
+        "inspectedAt": "2026-12-08T01:48:01Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
-        "recentSampleSize": 18,
-        "medianMergeHours": 17.8
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 17,
+        "medianMergeHours": 18.9
       },
       "score": {
         "velocity": 26,
@@ -1740,44 +1222,34 @@
       }
     },
     {
-      "id": "usebruno/bruno#10106",
+      "id": "usebruno/bruno#10141",
       "repo": "usebruno/bruno",
-      "number": 10106,
-      "title": "Sync a Bruno (OpenCollection) collection from a URL, keeping local environments and secrets",
-      "url": "https://github.com/usebruno/bruno/issues/10106",
+      "number": 10141,
+      "title": "CLI: reject conflicting output destinations for different report formats",
+      "url": "https://github.com/usebruno/bruno/issues/10141",
       "state": "OPEN",
-      "createdAt": "2026-12-07T09:12:18Z",
-      "updatedAt": "2026-12-07T10:21:24Z",
-      "labels": [
-        "enhancement",
-        "status-new"
-      ],
+      "createdAt": "2026-12-07T23:18:52Z",
+      "updatedAt": "2026-12-08T00:27:40Z",
+      "labels": [],
       "commentsCount": 0,
       "stack": "typescript",
       "inWatchlist": true,
-      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [ ] Is something I've ...",
+      "reproSummary": "- [x] I searched existing issues, open/closed PRs, commits and indexed discussions for conflicting reporter destinations, duplicate output paths and report overwrites; no matching ...",
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing open PR #10117 by @cdekok (timeline_cross_reference)"
+          "Competing open PR #10142 by @nikkkhil2935 (timeline_cross_reference)"
         ],
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48772,
+          "stars": 48779,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
           "disabled": false,
           "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `status-new`",
-              "source": "issue_triage"
-            }
-          ],
+          "gates": [],
           "notes": [
             "External pull requests enabled (`pull_request_creation_policy: all`)"
           ]
@@ -1785,68 +1257,58 @@
         "claimSignals": [],
         "competingPrs": [
           {
-            "number": 10117,
-            "title": "feat(collection-sync): update a collection from a newer version, keeping local environments",
+            "number": 10142,
+            "title": "fix(cli): reject conflicting reporter output paths",
             "state": "OPEN",
-            "author": "cdekok",
-            "url": "https://github.com/usebruno/bruno/pull/10117",
+            "author": "nikkkhil2935",
+            "url": "https://github.com/usebruno/bruno/pull/10142",
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-07T14:00:38Z"
+        "inspectedAt": "2026-12-08T01:48:05Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 13,
+        "recentExternalMergedCount": 6,
         "recentSampleSize": 20,
-        "medianMergeHours": 97.4
+        "medianMergeHours": 163.5
       },
       "score": {
-        "velocity": 21,
-        "actionability": 14,
+        "velocity": 13,
+        "actionability": 22,
         "repoHealth": 20,
         "stackFit": 20,
         "total": 75
       }
     },
     {
-      "id": "usebruno/bruno#10029",
+      "id": "usebruno/bruno#10139",
       "repo": "usebruno/bruno",
-      "number": 10029,
-      "title": "Add option to switch between tabs in recently used order",
-      "url": "https://github.com/usebruno/bruno/issues/10029",
+      "number": 10139,
+      "title": "[Performance] Avoid repeated collection tree traversal when preparing CLI requests",
+      "url": "https://github.com/usebruno/bruno/issues/10139",
       "state": "OPEN",
-      "createdAt": "2026-12-01T11:20:45Z",
-      "updatedAt": "2026-12-05T11:44:59Z",
-      "labels": [
-        "enhancement",
-        "status-new"
-      ],
+      "createdAt": "2026-12-07T22:58:06Z",
+      "updatedAt": "2026-12-08T00:27:42Z",
+      "labels": [],
       "commentsCount": 1,
       "stack": "typescript",
       "inWatchlist": true,
-      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [ ] Is something I've ...",
+      "reproSummary": "- [x] Searched existing issues and PRs for `getTreePathFromCollectionToItem`, `findParentItemInCollection`, `findItemInCollection`, collection tree indexing, request ancestry, larg...",
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing open PR #10101 by @brave98git (timeline_cross_reference)"
+          "Competing open PR #10140 by @nikkkhil2935 (timeline_cross_reference)"
         ],
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48772,
+          "stars": 48779,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
           "disabled": false,
           "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `status-new`",
-              "source": "issue_triage"
-            }
-          ],
+          "gates": [],
           "notes": [
             "External pull requests enabled (`pull_request_creation_policy: all`)"
           ]
@@ -1854,24 +1316,439 @@
         "claimSignals": [],
         "competingPrs": [
           {
-            "number": 10101,
-            "title": "feat: add recently used tab navigation",
+            "number": 10140,
+            "title": "perf(cli): index request ancestry once per collection run",
             "state": "OPEN",
-            "author": "brave98git",
-            "url": "https://github.com/usebruno/bruno/pull/10101",
+            "author": "nikkkhil2935",
+            "url": "https://github.com/usebruno/bruno/pull/10140",
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-07T14:00:42Z"
+        "inspectedAt": "2026-12-08T01:48:06Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 13,
+        "recentExternalMergedCount": 6,
         "recentSampleSize": 20,
-        "medianMergeHours": 97.4
+        "medianMergeHours": 163.5
       },
       "score": {
-        "velocity": 21,
-        "actionability": 14,
+        "velocity": 13,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 75
+      }
+    },
+    {
+      "id": "usebruno/bruno#10134",
+      "repo": "usebruno/bruno",
+      "number": 10134,
+      "title": "[Bug] OpenAPI and Swagger import generate object bodies for scalar JSON schemas",
+      "url": "https://github.com/usebruno/bruno/issues/10134",
+      "state": "OPEN",
+      "createdAt": "2026-12-07T21:32:30Z",
+      "updatedAt": "2026-12-08T00:27:45Z",
+      "labels": [],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] Searched open and closed issues and PRs for OpenAPI/Swagger scalar, primitive, boolean request bodies and `buildEmptyJsonBody`. Reviewed the relevant merged PRs #6288 and #95...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10135 by @nikkkhil2935 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48779,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10135,
+            "title": "fix(openapi): generate scalar JSON request bodies from schema",
+            "state": "OPEN",
+            "author": "nikkkhil2935",
+            "url": "https://github.com/usebruno/bruno/pull/10135",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-08T01:48:05Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 6,
+        "recentSampleSize": 20,
+        "medianMergeHours": 163.5
+      },
+      "score": {
+        "velocity": 13,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 75
+      }
+    },
+    {
+      "id": "usebruno/bruno#10132",
+      "repo": "usebruno/bruno",
+      "number": 10132,
+      "title": "[Bug] CLI --tests-only silently skips requests with inherited collection or folder tests",
+      "url": "https://github.com/usebruno/bruno/issues/10132",
+      "state": "OPEN",
+      "createdAt": "2026-12-07T21:20:12Z",
+      "updatedAt": "2026-12-08T00:27:49Z",
+      "labels": [],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] Searched open/closed issues and PRs using `tests-only`, `testsOnly`, `hasExecutableTestInScript`, folder, collection, inherited and mergeScripts. Reviewed #1287 (original fla...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10133 by @nikkkhil2935 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48779,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10133,
+            "title": "fix(cli): include inherited tests in --tests-only selection",
+            "state": "OPEN",
+            "author": "nikkkhil2935",
+            "url": "https://github.com/usebruno/bruno/pull/10133",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-08T01:48:05Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 6,
+        "recentSampleSize": 20,
+        "medianMergeHours": 163.5
+      },
+      "score": {
+        "velocity": 13,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 75
+      }
+    },
+    {
+      "id": "usebruno/bruno#10130",
+      "repo": "usebruno/bruno",
+      "number": 10130,
+      "title": "[Bug] CLI ignores disableParsingResponseJson for non-success HTTP responses",
+      "url": "https://github.com/usebruno/bruno/issues/10130",
+      "state": "OPEN",
+      "createdAt": "2026-12-07T21:17:27Z",
+      "updatedAt": "2026-12-08T00:27:52Z",
+      "labels": [],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] Searched open and closed issues and pull requests using `disableParsingResponseJson`, `parseDataFromResponse`, CLI, non-2xx, 4xx and 500. Reviewed the relevant merged PRs #41...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10131 by @nikkkhil2935 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48779,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10131,
+            "title": "fix(cli): honor raw response parsing on HTTP errors",
+            "state": "OPEN",
+            "author": "nikkkhil2935",
+            "url": "https://github.com/usebruno/bruno/pull/10131",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-08T01:48:05Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 6,
+        "recentSampleSize": 20,
+        "medianMergeHours": 163.5
+      },
+      "score": {
+        "velocity": 13,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 75
+      }
+    },
+    {
+      "id": "usebruno/bruno#10128",
+      "repo": "usebruno/bruno",
+      "number": 10128,
+      "title": "[Bug] CLI reports successful HTML/JUnit output even when writing the report fails",
+      "url": "https://github.com/usebruno/bruno/issues/10128",
+      "state": "OPEN",
+      "createdAt": "2026-12-07T21:10:08Z",
+      "updatedAt": "2026-12-08T00:27:55Z",
+      "labels": [],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] Searched open and closed issues and PRs using reporter, await, output errors, EISDIR and related terms. No matching fix found; #10008 changes JUnit timing but retains the una...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10129 by @nikkkhil2935 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48779,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10129,
+            "title": "fix(cli): await report writes before logging success",
+            "state": "OPEN",
+            "author": "nikkkhil2935",
+            "url": "https://github.com/usebruno/bruno/pull/10129",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-08T01:48:05Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 6,
+        "recentSampleSize": 20,
+        "medianMergeHours": 163.5
+      },
+      "score": {
+        "velocity": 13,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 75
+      }
+    },
+    {
+      "id": "usebruno/bruno#10125",
+      "repo": "usebruno/bruno",
+      "number": 10125,
+      "title": "[Bug] JUnit reporter discards partial test results and produces inconsistent counters on request errors",
+      "url": "https://github.com/usebruno/bruno/issues/10125",
+      "state": "OPEN",
+      "createdAt": "2026-12-07T20:42:14Z",
+      "updatedAt": "2026-12-08T00:28:09Z",
+      "labels": [],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] Searched existing issues and active PRs for JUnit partial results and error counters. Current source at `2e733e718f3262b904ab676b14c0d55e4c72b086` (released version not teste...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10127 by @nikkkhil2935 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48779,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10127,
+            "title": "fix(cli): preserve completed JUnit testcases on request errors",
+            "state": "OPEN",
+            "author": "nikkkhil2935",
+            "url": "https://github.com/usebruno/bruno/pull/10127",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-08T01:48:04Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 6,
+        "recentSampleSize": 20,
+        "medianMergeHours": 163.5
+      },
+      "score": {
+        "velocity": 13,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 75
+      }
+    },
+    {
+      "id": "usebruno/bruno#10124",
+      "repo": "usebruno/bruno",
+      "number": 10124,
+      "title": "[Bug] Delayed WebSocket close resolves a replacement socket's pending disconnect",
+      "url": "https://github.com/usebruno/bruno/issues/10124",
+      "state": "OPEN",
+      "createdAt": "2026-12-07T20:42:12Z",
+      "updatedAt": "2026-12-08T00:28:12Z",
+      "labels": [],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] Searched existing issues and active pull requests for stale socket / close resolver races. Current source at `2e733e718f3262b904ab676b14c0d55e4c72b086` (released version not ...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10126 by @nikkkhil2935 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48779,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10126,
+            "title": "fix(ws): ignore stale close events before resolving disconnect",
+            "state": "OPEN",
+            "author": "nikkkhil2935",
+            "url": "https://github.com/usebruno/bruno/pull/10126",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-08T01:48:04Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 6,
+        "recentSampleSize": 20,
+        "medianMergeHours": 163.5
+      },
+      "score": {
+        "velocity": 13,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 75
+      }
+    },
+    {
+      "id": "usebruno/bruno#7304",
+      "repo": "usebruno/bruno",
+      "number": 7304,
+      "title": "Bruno CLI option to only show failures (e.g. --failures-only and --no-stdout)",
+      "url": "https://github.com/usebruno/bruno/issues/7304",
+      "state": "OPEN",
+      "createdAt": "2026-02-26T03:16:09Z",
+      "updatedAt": "2026-12-08T00:28:20Z",
+      "labels": [
+        "enhancement"
+      ],
+      "commentsCount": 2,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] blocks me from using Bruno - [x] would improve my quality of life in Bruno - [ ] is something I've ...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10136 by @nikkkhil2935 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48779,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10136,
+            "title": "feat(cli): add failures-only terminal test output",
+            "state": "OPEN",
+            "author": "nikkkhil2935",
+            "url": "https://github.com/usebruno/bruno/pull/10136",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-08T01:48:04Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 6,
+        "recentSampleSize": 20,
+        "medianMergeHours": 163.5
+      },
+      "score": {
+        "velocity": 13,
+        "actionability": 22,
         "repoHealth": 20,
         "stackFit": 20,
         "total": 75
@@ -1904,7 +1781,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1605,
+          "stars": 1606,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1926,12 +1803,12 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-07T14:00:35Z"
+        "inspectedAt": "2026-12-08T01:48:01Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
-        "recentSampleSize": 18,
-        "medianMergeHours": 17.8
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 17,
+        "medianMergeHours": 18.9
       },
       "score": {
         "velocity": 26,
@@ -1939,6 +1816,207 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 72
+      }
+    },
+    {
+      "id": "usebruno/bruno#6167",
+      "repo": "usebruno/bruno",
+      "number": 6167,
+      "title": "Allow Emacs-style Keybindings Ctrl+n & Ctrl+p navigation in collections search list",
+      "url": "https://github.com/usebruno/bruno/issues/6167",
+      "state": "OPEN",
+      "createdAt": "2025-11-21T05:37:58Z",
+      "updatedAt": "2026-12-08T00:28:15Z",
+      "labels": [
+        "enhancement"
+      ],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] blocks me from using Bruno - [x] would improve my quality of life in Bruno - [ ] is something I've ...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10138 by @nikkkhil2935 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48779,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10138,
+            "title": "feat(search): add Ctrl+N and Ctrl+P result navigation",
+            "state": "OPEN",
+            "author": "nikkkhil2935",
+            "url": "https://github.com/usebruno/bruno/pull/10138",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-08T01:48:04Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 6,
+        "recentSampleSize": 20,
+        "medianMergeHours": 163.5
+      },
+      "score": {
+        "velocity": 13,
+        "actionability": 14,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 67
+      }
+    },
+    {
+      "id": "usebruno/bruno#4633",
+      "repo": "usebruno/bruno",
+      "number": 4633,
+      "title": "Make HTML report configurable",
+      "url": "https://github.com/usebruno/bruno/issues/4633",
+      "state": "OPEN",
+      "createdAt": "2025-05-09T05:41:28Z",
+      "updatedAt": "2026-12-08T00:28:18Z",
+      "labels": [
+        "enhancement"
+      ],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] blocks me from using Bruno - [x] would improve my quality of life in Bruno - [ ] is something I've ...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10137 by @nikkkhil2935 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48779,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10137,
+            "title": "feat(reports): show failed test details in collapsed request headers",
+            "state": "OPEN",
+            "author": "nikkkhil2935",
+            "url": "https://github.com/usebruno/bruno/pull/10137",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-08T01:48:04Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 6,
+        "recentSampleSize": 20,
+        "medianMergeHours": 163.5
+      },
+      "score": {
+        "velocity": 13,
+        "actionability": 14,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 67
+      }
+    },
+    {
+      "id": "usebruno/bruno#5887",
+      "repo": "usebruno/bruno",
+      "number": 5887,
+      "title": "Socket.IO support",
+      "url": "https://github.com/usebruno/bruno/issues/5887",
+      "state": "OPEN",
+      "createdAt": "2025-10-25T04:16:56Z",
+      "updatedAt": "2026-12-08T00:32:57Z",
+      "labels": [
+        "enhancement",
+        "module-socket.IO",
+        "status-tracking"
+      ],
+      "commentsCount": 24,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] blocks me from using Bruno - [x] would improve my quality of life in Bruno - [ ] is something I've ...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10145 by @nikkkhil2935 (timeline_cross_reference)",
+          "Competing open PR #3 by @nikkkhil2935 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48779,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [
+          {
+            "author": "sanjaya999",
+            "createdAt": "2026-06-15T07:05:52Z",
+            "excerpt": "Hi, If this feature aligns with bruno than you can assign it to me.",
+            "url": "https://github.com/usebruno/bruno/issues/5887#issuecomment-4705381002"
+          }
+        ],
+        "competingPrs": [
+          {
+            "number": 10145,
+            "title": "Draft: Socket.IO transport and native request format proposal",
+            "state": "OPEN",
+            "author": "nikkkhil2935",
+            "url": "https://github.com/usebruno/bruno/pull/10145",
+            "source": "timeline_cross_reference"
+          },
+          {
+            "number": 3,
+            "title": "Draft: Socket.IO transport and native request format feasibility",
+            "state": "OPEN",
+            "author": "nikkkhil2935",
+            "url": "https://github.com/nikkkhil2935/bruno/pull/3",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-08T01:48:04Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 6,
+        "recentSampleSize": 20,
+        "medianMergeHours": 163.5
+      },
+      "score": {
+        "velocity": 13,
+        "actionability": 10,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 63
       }
     },
     {
@@ -2001,12 +2079,12 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:39Z"
+        "inspectedAt": "2026-12-08T01:48:00Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.2
+        "medianMergeHours": 4.0
       },
       "score": {
         "velocity": 30,
@@ -2014,6 +2092,128 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 86
+      }
+    },
+    {
+      "id": "apache/jmeter#6099",
+      "repo": "apache/jmeter",
+      "number": 6099,
+      "title": "how to send bytes by http request",
+      "url": "https://github.com/apache/jmeter/issues/6099",
+      "state": "OPEN",
+      "createdAt": "2023-11-02T11:30:44Z",
+      "updatedAt": "2026-12-07T08:49:29Z",
+      "labels": [
+        "defect",
+        "to-triage"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "_No response_ _No response_ Because http body is sensitive, json need to be encrypted byte[] String value=\"{ \\\"k1\\\": 1,\" \\\"k2\\\": 2\\\"}\"; byte[] bytes = value.getBytes(); vars.putObj...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `to-triage` (issue_triage)",
+          "Issue carries gating/triage label `to-triage`"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9625,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `to-triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-08T01:48:02Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 18,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.0
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 92
+      }
+    },
+    {
+      "id": "apache/jmeter#6092",
+      "repo": "apache/jmeter",
+      "number": 6092,
+      "title": "Facing error \"Unsupported Media Type\" while not sending the content-type in APIs header using JMeter",
+      "url": "https://github.com/apache/jmeter/issues/6092",
+      "state": "OPEN",
+      "createdAt": "2023-10-23T14:50:10Z",
+      "updatedAt": "2026-12-07T08:55:52Z",
+      "labels": [
+        "defect",
+        "to-triage"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "JMeter should not append/add the content-type it self when it is not configured in header. JMeter is sending a content-type automatically when it is not configured in the header an...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `to-triage` (issue_triage)",
+          "Issue carries gating/triage label `to-triage`"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9625,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `to-triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-08T01:48:02Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 18,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.0
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 92
       }
     },
     {
@@ -2070,12 +2270,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:40Z"
+        "inspectedAt": "2026-12-08T01:48:00Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.2
+        "medianMergeHours": 4.0
       },
       "score": {
         "velocity": 30,
@@ -2139,12 +2339,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:40Z"
+        "inspectedAt": "2026-12-08T01:48:06Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.2
+        "medianMergeHours": 4.0
       },
       "score": {
         "velocity": 30,
@@ -2155,14 +2355,14 @@
       }
     },
     {
-      "id": "apache/jmeter#6099",
+      "id": "apache/jmeter#6272",
       "repo": "apache/jmeter",
-      "number": 6099,
-      "title": "how to send bytes by http request",
-      "url": "https://github.com/apache/jmeter/issues/6099",
+      "number": 6272,
+      "title": "Cookie Manager not working properly",
+      "url": "https://github.com/apache/jmeter/issues/6272",
       "state": "OPEN",
-      "createdAt": "2023-11-02T11:30:44Z",
-      "updatedAt": "2026-12-07T08:49:29Z",
+      "createdAt": "2024-04-17T04:27:20Z",
+      "updatedAt": "2026-12-04T15:45:58Z",
       "labels": [
         "defect",
         "to-triage"
@@ -2170,7 +2370,7 @@
       "commentsCount": 1,
       "stack": "java",
       "inWatchlist": true,
-      "reproSummary": "_No response_ _No response_ Because http body is sensitive, json need to be encrypted byte[] String value=\"{ \\\"k1\\\": 1,\" \\\"k2\\\": 2\\\"}\"; byte[] bytes = value.getBytes(); vars.putObj...",
+      "reproSummary": "Cookies should clear on next iteration for same user and when unchecked the 'Same user on each iteration' in Thread Group. And tried other valid possibilities, kindly check and res...",
       "preCheck": {
         "verdict": "gated",
         "reasons": [
@@ -2200,30 +2400,30 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:36Z"
+        "inspectedAt": "2026-12-08T01:48:03Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 19,
+        "recentExternalMergedCount": 18,
         "recentSampleSize": 20,
-        "medianMergeHours": 12.1
+        "medianMergeHours": 12.0
       },
       "score": {
-        "velocity": 26,
-        "actionability": 22,
+        "velocity": 30,
+        "actionability": 18,
         "repoHealth": 20,
         "stackFit": 20,
         "total": 88
       }
     },
     {
-      "id": "apache/jmeter#6092",
+      "id": "apache/jmeter#6060",
       "repo": "apache/jmeter",
-      "number": 6092,
-      "title": "Facing error \"Unsupported Media Type\" while not sending the content-type in APIs header using JMeter",
-      "url": "https://github.com/apache/jmeter/issues/6092",
+      "number": 6060,
+      "title": "Renaming the test plan in the script removes the 'selects' from Module Controller to Test Fragment",
+      "url": "https://github.com/apache/jmeter/issues/6060",
       "state": "OPEN",
-      "createdAt": "2023-10-23T14:50:10Z",
-      "updatedAt": "2026-12-07T08:55:52Z",
+      "createdAt": "2023-08-10T22:56:59Z",
+      "updatedAt": "2026-12-07T09:05:28Z",
       "labels": [
         "defect",
         "to-triage"
@@ -2231,7 +2431,7 @@
       "commentsCount": 1,
       "stack": "java",
       "inWatchlist": true,
-      "reproSummary": "JMeter should not append/add the content-type it self when it is not configured in header. JMeter is sending a content-type automatically when it is not configured in the header an...",
+      "reproSummary": "Renaming the test plan in the script does not remove the 'selects' from Module Controller to Test Fragment Without any error message Renaming the test plan in the script removes th...",
       "preCheck": {
         "verdict": "gated",
         "reasons": [
@@ -2261,16 +2461,139 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:36Z"
+        "inspectedAt": "2026-12-08T01:48:02Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 19,
+        "recentExternalMergedCount": 18,
         "recentSampleSize": 20,
-        "medianMergeHours": 12.1
+        "medianMergeHours": 12.0
       },
       "score": {
-        "velocity": 26,
-        "actionability": 22,
+        "velocity": 30,
+        "actionability": 18,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 88
+      }
+    },
+    {
+      "id": "apache/jmeter#5971",
+      "repo": "apache/jmeter",
+      "number": 5971,
+      "title": "Deprecate TestElement.setThreadContext",
+      "url": "https://github.com/apache/jmeter/issues/5971",
+      "state": "OPEN",
+      "createdAt": "2023-06-05T16:48:18Z",
+      "updatedAt": "2026-12-07T11:35:20Z",
+      "labels": [
+        "enhancement",
+        "to-triage"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "`TestElement.setThreadContext` forces `TestElements` to be stateful, and it blocks reusing the same test element across threads. * Deprecate `TestElement.setThreadContext`: throw a...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `to-triage` (issue_triage)",
+          "Issue carries gating/triage label `to-triage`"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9625,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `to-triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-08T01:48:02Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 18,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.0
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 18,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 88
+      }
+    },
+    {
+      "id": "apache/jmeter#5440",
+      "repo": "apache/jmeter",
+      "number": 5440,
+      "title": "Report Generation Exception: Consumer failed with message.. Could not delete intermediate file",
+      "url": "https://github.com/apache/jmeter/issues/5440",
+      "state": "OPEN",
+      "createdAt": "2020-12-01T18:22:50Z",
+      "updatedAt": "2026-12-07T02:22:28Z",
+      "labels": [
+        "P2",
+        "os: macOS",
+        "need info"
+      ],
+      "commentsCount": 4,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "**Sallah** ([Bug 64948](https://bz.apache.org/bugzilla//show_bug.cgi?id=64948&redirect=false)): Hi, When trying to generate a report using the attached jtl file (@kpi.jtl): jmeter ...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `need info` (issue_triage)",
+          "Issue carries gating/triage label `need info`"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9625,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `need info`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-08T01:48:03Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 18,
+        "recentSampleSize": 20,
+        "medianMergeHours": 12.0
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 18,
         "repoHealth": 20,
         "stackFit": 20,
         "total": 88
@@ -2330,12 +2653,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:39Z"
+        "inspectedAt": "2026-12-08T01:48:06Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.2
+        "medianMergeHours": 4.0
       },
       "score": {
         "velocity": 30,
@@ -2346,22 +2669,22 @@
       }
     },
     {
-      "id": "apache/jmeter#6272",
+      "id": "apache/jmeter#6316",
       "repo": "apache/jmeter",
-      "number": 6272,
-      "title": "Cookie Manager not working properly",
-      "url": "https://github.com/apache/jmeter/issues/6272",
+      "number": 6316,
+      "title": "JMeter + Docker",
+      "url": "https://github.com/apache/jmeter/issues/6316",
       "state": "OPEN",
-      "createdAt": "2024-04-17T04:27:20Z",
-      "updatedAt": "2026-12-04T15:45:58Z",
+      "createdAt": "2024-07-15T12:24:00Z",
+      "updatedAt": "2026-12-05T23:49:33Z",
       "labels": [
-        "defect",
-        "to-triage"
+        "to-triage",
+        "documentation"
       ],
-      "commentsCount": 1,
+      "commentsCount": 3,
       "stack": "java",
       "inWatchlist": true,
-      "reproSummary": "Cookies should clear on next iteration for same user and when unchecked the 'Same user on each iteration' in Thread Group. And tried other valid possibilities, kindly check and res...",
+      "reproSummary": "https://jmeter.apache.org/download_jmeter.cgi What is the official, supported docker image? Can you add this to the documentation?",
       "preCheck": {
         "verdict": "gated",
         "reasons": [
@@ -2391,91 +2714,30 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:37Z"
+        "inspectedAt": "2026-12-08T01:48:03Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 19,
+        "recentExternalMergedCount": 18,
         "recentSampleSize": 20,
-        "medianMergeHours": 12.1
+        "medianMergeHours": 12.0
       },
       "score": {
-        "velocity": 26,
-        "actionability": 18,
+        "velocity": 30,
+        "actionability": 14,
         "repoHealth": 20,
         "stackFit": 20,
         "total": 84
       }
     },
     {
-      "id": "apache/jmeter#6060",
+      "id": "apache/jmeter#6302",
       "repo": "apache/jmeter",
-      "number": 6060,
-      "title": "Renaming the test plan in the script removes the 'selects' from Module Controller to Test Fragment",
-      "url": "https://github.com/apache/jmeter/issues/6060",
+      "number": 6302,
+      "title": "Start on a Controller or Sampler",
+      "url": "https://github.com/apache/jmeter/issues/6302",
       "state": "OPEN",
-      "createdAt": "2023-08-10T22:56:59Z",
-      "updatedAt": "2026-12-07T09:05:28Z",
-      "labels": [
-        "defect",
-        "to-triage"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "Renaming the test plan in the script does not remove the 'selects' from Module Controller to Test Fragment Without any error message Renaming the test plan in the script removes th...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `to-triage` (issue_triage)",
-          "Issue carries gating/triage label `to-triage`"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9625,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `to-triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:35Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 19,
-        "recentSampleSize": 20,
-        "medianMergeHours": 12.1
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 18,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 84
-      }
-    },
-    {
-      "id": "apache/jmeter#5971",
-      "repo": "apache/jmeter",
-      "number": 5971,
-      "title": "Deprecate TestElement.setThreadContext",
-      "url": "https://github.com/apache/jmeter/issues/5971",
-      "state": "OPEN",
-      "createdAt": "2023-06-05T16:48:18Z",
-      "updatedAt": "2026-12-07T11:35:20Z",
+      "createdAt": "2024-06-27T13:08:17Z",
+      "updatedAt": "2026-12-02T19:38:40Z",
       "labels": [
         "enhancement",
         "to-triage"
@@ -2483,7 +2745,7 @@
       "commentsCount": 1,
       "stack": "java",
       "inWatchlist": true,
-      "reproSummary": "`TestElement.setThreadContext` forces `TestElements` to be stateful, and it blocks reusing the same test element across threads. * Deprecate `TestElement.setThreadContext`: throw a...",
+      "reproSummary": "We can start a Threat Group with right-click -> Start. It would be an incredibly high time-saver to be able to do the same on a Controller or a Sampler (HTTP Request in my case). C...",
       "preCheck": {
         "verdict": "gated",
         "reasons": [
@@ -2513,78 +2775,16 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:35Z"
+        "inspectedAt": "2026-12-08T01:48:03Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 19,
+        "recentExternalMergedCount": 18,
         "recentSampleSize": 20,
-        "medianMergeHours": 12.1
+        "medianMergeHours": 12.0
       },
       "score": {
-        "velocity": 26,
-        "actionability": 18,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 84
-      }
-    },
-    {
-      "id": "apache/jmeter#5440",
-      "repo": "apache/jmeter",
-      "number": 5440,
-      "title": "Report Generation Exception: Consumer failed with message.. Could not delete intermediate file",
-      "url": "https://github.com/apache/jmeter/issues/5440",
-      "state": "OPEN",
-      "createdAt": "2020-12-01T18:22:50Z",
-      "updatedAt": "2026-12-07T02:22:28Z",
-      "labels": [
-        "P2",
-        "os: macOS",
-        "need info"
-      ],
-      "commentsCount": 4,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "**Sallah** ([Bug 64948](https://bz.apache.org/bugzilla//show_bug.cgi?id=64948&redirect=false)): Hi, When trying to generate a report using the attached jtl file (@kpi.jtl): jmeter ...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `need info` (issue_triage)",
-          "Issue carries gating/triage label `need info`"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9625,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `need info`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:36Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 19,
-        "recentSampleSize": 20,
-        "medianMergeHours": 12.1
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 18,
+        "velocity": 30,
+        "actionability": 14,
         "repoHealth": 20,
         "stackFit": 20,
         "total": 84
@@ -2644,12 +2844,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:39Z"
+        "inspectedAt": "2026-12-08T01:48:06Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.2
+        "medianMergeHours": 4.0
       },
       "score": {
         "velocity": 30,
@@ -2713,12 +2913,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:33Z"
+        "inspectedAt": "2026-12-08T01:48:06Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.2
+        "medianMergeHours": 4.0
       },
       "score": {
         "velocity": 30,
@@ -2778,12 +2978,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:40Z"
+        "inspectedAt": "2026-12-08T01:48:06Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.2
+        "medianMergeHours": 4.0
       },
       "score": {
         "velocity": 30,
@@ -2843,12 +3043,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:33Z"
+        "inspectedAt": "2026-12-08T01:48:06Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.2
+        "medianMergeHours": 4.0
       },
       "score": {
         "velocity": 30,
@@ -2912,12 +3112,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:39Z"
+        "inspectedAt": "2026-12-08T01:48:06Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.2
+        "medianMergeHours": 4.0
       },
       "score": {
         "velocity": 30,
@@ -2926,192 +3126,30 @@
         "stackFit": 20,
         "total": 80
       }
-    },
-    {
-      "id": "apache/jmeter#6316",
-      "repo": "apache/jmeter",
-      "number": 6316,
-      "title": "JMeter + Docker",
-      "url": "https://github.com/apache/jmeter/issues/6316",
-      "state": "OPEN",
-      "createdAt": "2024-07-15T12:24:00Z",
-      "updatedAt": "2026-12-05T23:49:33Z",
-      "labels": [
-        "to-triage",
-        "documentation"
-      ],
-      "commentsCount": 3,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "https://jmeter.apache.org/download_jmeter.cgi What is the official, supported docker image? Can you add this to the documentation?",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `to-triage` (issue_triage)",
-          "Issue carries gating/triage label `to-triage`"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9625,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `to-triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:36Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 19,
-        "recentSampleSize": 20,
-        "medianMergeHours": 12.1
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 14,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 80
-      }
-    },
-    {
-      "id": "apache/jmeter#6302",
-      "repo": "apache/jmeter",
-      "number": 6302,
-      "title": "Start on a Controller or Sampler",
-      "url": "https://github.com/apache/jmeter/issues/6302",
-      "state": "OPEN",
-      "createdAt": "2024-06-27T13:08:17Z",
-      "updatedAt": "2026-12-02T19:38:40Z",
-      "labels": [
-        "enhancement",
-        "to-triage"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "We can start a Threat Group with right-click -> Start. It would be an incredibly high time-saver to be able to do the same on a Controller or a Sampler (HTTP Request in my case). C...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `to-triage` (issue_triage)",
-          "Issue carries gating/triage label `to-triage`"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9625,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `to-triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:37Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 19,
-        "recentSampleSize": 20,
-        "medianMergeHours": 12.1
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 14,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 80
-      }
-    },
-    {
-      "id": "apache/jmeter#6009",
-      "repo": "apache/jmeter",
-      "number": 6009,
-      "title": "Support throttling on HTTP 429 Too Many Requests, Retry-After",
-      "url": "https://github.com/apache/jmeter/issues/6009",
-      "state": "OPEN",
-      "createdAt": "2023-06-26T13:30:17Z",
-      "updatedAt": "2026-12-07T11:28:24Z",
-      "labels": [
-        "enhancement",
-        "to-triage"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "JMeter should probably throttle requests on receiving 429 _No response_ _No response_ 5.5 _No response_ _No response_",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `to-triage` (issue_triage)",
-          "Issue carries gating/triage label `to-triage`"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9625,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `to-triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-07T14:00:35Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 19,
-        "recentSampleSize": 20,
-        "medianMergeHours": 12.1
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 14,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 80
-      }
     }
   ],
   "watchtower": [
+    {
+      "repo": "apache/opennlp",
+      "number": 1710,
+      "title": "GH-1603: Make POS tag separator char configurable in the CLI",
+      "url": "https://github.com/apache/opennlp/pull/1710",
+      "isDraft": false,
+      "updatedAt": "2026-12-07T20:53:51Z",
+      "headRefOid": "879603c43d37f90d3d5bd60c1fd85602d3759564",
+      "mergeable": "MERGEABLE",
+      "mergeStateStatus": "BLOCKED",
+      "reviewDecision": "CHANGES_REQUESTED",
+      "category": "needs_action",
+      "actionReasons": [
+        "11 unresolved review threads",
+        "Changes requested in maintainer review"
+      ],
+      "unresolvedThreads": 11,
+      "failingChecks": [],
+      "actionRequiredWorkflows": [],
+      "passingChecksCount": 0
+    },
     {
       "repo": "usebruno/bruno",
       "number": 10089,
@@ -3161,25 +3199,44 @@
       "passingChecksCount": 0
     },
     {
-      "repo": "apache/opennlp",
-      "number": 1710,
-      "title": "GH-1603: Make POS tag separator char configurable in the CLI",
-      "url": "https://github.com/apache/opennlp/pull/1710",
+      "repo": "SpikeInterface/spikeinterface",
+      "number": 5015,
+      "title": "Account for random_spikes subsampling in Mahalanobis PC metrics",
+      "url": "https://github.com/SpikeInterface/spikeinterface/pull/5015",
       "isDraft": false,
-      "updatedAt": "2026-12-03T10:07:26Z",
-      "headRefOid": "99ca9f7d20736fd498324c8e44bb4fb08fec4e71",
+      "updatedAt": "2026-12-07T17:00:53Z",
+      "headRefOid": "d2ee89ba5f6e0bf184cd9fc5065332b6e4e3fb93",
       "mergeable": "MERGEABLE",
       "mergeStateStatus": "BLOCKED",
-      "reviewDecision": "CHANGES_REQUESTED",
-      "category": "needs_action",
+      "reviewDecision": "REVIEW_REQUIRED",
+      "category": "waiting",
       "actionReasons": [
-        "9 unresolved review threads",
-        "Changes requested in maintainer review"
+        "Awaiting maintainer review"
       ],
-      "unresolvedThreads": 9,
+      "unresolvedThreads": 0,
       "failingChecks": [],
       "actionRequiredWorkflows": [],
-      "passingChecksCount": 12
+      "passingChecksCount": 13
+    },
+    {
+      "repo": "nejib1/Free-LLM",
+      "number": 67,
+      "title": "data(axforge): update vision support and add 6 free chat models (#66)",
+      "url": "https://github.com/nejib1/Free-LLM/pull/67",
+      "isDraft": false,
+      "updatedAt": "2026-12-07T14:36:20Z",
+      "headRefOid": "47289e114b86cfbb559cea8d71104124b4d69ccf",
+      "mergeable": "MERGEABLE",
+      "mergeStateStatus": "CLEAN",
+      "reviewDecision": null,
+      "category": "waiting",
+      "actionReasons": [
+        "Awaiting maintainer review"
+      ],
+      "unresolvedThreads": 0,
+      "failingChecks": [],
+      "actionRequiredWorkflows": [],
+      "passingChecksCount": 0
     },
     {
       "repo": "yarnpkg/berry",
