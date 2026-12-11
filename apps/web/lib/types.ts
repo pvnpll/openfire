@@ -10,6 +10,8 @@ export type PreCheckVerdict =
 export type PolicyGateType =
   | "collaborators_only"
   | "archived_or_disabled"
+  | "ai_contribution_restricted"
+  | "ai_disclosure_notice"
   | "requires_approved_label"
   | "requires_open_for_pr_label"
   | "requires_claim_command"

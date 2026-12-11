@@ -350,10 +350,26 @@ impl GitHubClient for ReqwestGitHubClient {
             })
             .collect();
 
+        let agent_docs = collect_non_empty_named_blobs([
+            ("AGENTS.md", repository.agents_root),
+            ("agents.md", repository.agents_lower),
+            (".github/AGENTS.md", repository.agents_github),
+            ("CLAUDE.md", repository.claude_root),
+            (".github/CLAUDE.md", repository.claude_github),
+            ("AI_POLICY.md", repository.ai_policy_root),
+            (".github/AI_POLICY.md", repository.ai_policy_github),
+            ("CONTRIBUTING_AI.md", repository.contributing_ai_root),
+            (
+                ".github/CONTRIBUTING_AI.md",
+                repository.contributing_ai_github,
+            ),
+        ]);
+
         Ok(RepoFilesSnapshot {
             contributing_md,
             pr_template,
             issue_templates,
+            agent_docs,
         })
     }
 
@@ -881,6 +897,25 @@ fn first_non_empty_blob<const N: usize>(
         .find(|text| !text.trim().is_empty())
 }
 
+fn collect_non_empty_named_blobs<const N: usize>(
+    candidates: [(&str, Option<GraphQlBlobObject>); N],
+) -> Vec<(String, String)> {
+    let mut docs = Vec::new();
+    let mut seen_lower = std::collections::HashSet::new();
+    for (name, blob) in candidates {
+        let Some(text) = blob.and_then(|b| b.text) else {
+            continue;
+        };
+        if text.trim().is_empty() {
+            continue;
+        }
+        if seen_lower.insert(name.to_ascii_lowercase()) {
+            docs.push((name.to_string(), text));
+        }
+    }
+    docs
+}
+
 fn map_graphql_open_pr(pr: GraphQlOpenPrNode) -> AuthorOpenPrDetail {
     let head_commit = pr
         .commits
@@ -1079,6 +1114,15 @@ query RepoFiles($owner: String!, $name: String!) {
     prTemplateGithubLower: object(expression: "HEAD:.github/pull_request_template.md") { ... on Blob { text } }
     prTemplateGithubUpper: object(expression: "HEAD:.github/PULL_REQUEST_TEMPLATE.md") { ... on Blob { text } }
     prTemplateRootUpper: object(expression: "HEAD:PULL_REQUEST_TEMPLATE.md") { ... on Blob { text } }
+    agentsRoot: object(expression: "HEAD:AGENTS.md") { ... on Blob { text } }
+    agentsLower: object(expression: "HEAD:agents.md") { ... on Blob { text } }
+    agentsGithub: object(expression: "HEAD:.github/AGENTS.md") { ... on Blob { text } }
+    claudeRoot: object(expression: "HEAD:CLAUDE.md") { ... on Blob { text } }
+    claudeGithub: object(expression: "HEAD:.github/CLAUDE.md") { ... on Blob { text } }
+    aiPolicyRoot: object(expression: "HEAD:AI_POLICY.md") { ... on Blob { text } }
+    aiPolicyGithub: object(expression: "HEAD:.github/AI_POLICY.md") { ... on Blob { text } }
+    contributingAiRoot: object(expression: "HEAD:CONTRIBUTING_AI.md") { ... on Blob { text } }
+    contributingAiGithub: object(expression: "HEAD:.github/CONTRIBUTING_AI.md") { ... on Blob { text } }
     issueTemplatesDir: object(expression: "HEAD:.github/ISSUE_TEMPLATE") {
       ... on Tree {
         entries {
@@ -1496,6 +1540,24 @@ struct RepoFilesGraphQlRepo {
     pr_template_github_lower: Option<GraphQlBlobObject>,
     pr_template_github_upper: Option<GraphQlBlobObject>,
     pr_template_root_upper: Option<GraphQlBlobObject>,
+    #[serde(default)]
+    agents_root: Option<GraphQlBlobObject>,
+    #[serde(default)]
+    agents_lower: Option<GraphQlBlobObject>,
+    #[serde(default)]
+    agents_github: Option<GraphQlBlobObject>,
+    #[serde(default)]
+    claude_root: Option<GraphQlBlobObject>,
+    #[serde(default)]
+    claude_github: Option<GraphQlBlobObject>,
+    #[serde(default)]
+    ai_policy_root: Option<GraphQlBlobObject>,
+    #[serde(default)]
+    ai_policy_github: Option<GraphQlBlobObject>,
+    #[serde(default)]
+    contributing_ai_root: Option<GraphQlBlobObject>,
+    #[serde(default)]
+    contributing_ai_github: Option<GraphQlBlobObject>,
     issue_templates_dir: Option<GraphQlTreeObject>,
 }
 
@@ -2061,6 +2123,7 @@ mod tests {
                     "prTemplateGithubLower": null,
                     "prTemplateGithubUpper": { "text": "## Checklist" },
                     "prTemplateRootUpper": null,
+                    "agentsRoot": { "text": "Do not open pull requests against this repository." },
                     "issueTemplatesDir": {
                         "entries": [
                             { "name": "bug.yml", "object": { "text": "name: Bug" } }
@@ -2190,6 +2253,8 @@ mod tests {
         );
         assert_eq!(repo_files.pr_template.as_deref(), Some("## Checklist"));
         assert_eq!(repo_files.issue_templates.len(), 1);
+        assert_eq!(repo_files.agent_docs.len(), 1);
+        assert_eq!(repo_files.agent_docs[0].0, "AGENTS.md");
 
         let linked = client
             .list_linked_prs("acme", "open-ready", 104)

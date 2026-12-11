@@ -38,13 +38,15 @@ pub struct GitHubRepoInfo {
     pub pull_request_creation_policy: Option<String>,
 }
 
-/// Contributing policy docs fetched from a repository root and `.github/`.
+/// Contributing and AI/agent policy docs fetched from a repository root and `.github/`.
 #[derive(Debug, Clone, Default, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub struct RepoFilesSnapshot {
     pub contributing_md: Option<String>,
     pub pr_template: Option<String>,
     pub issue_templates: Vec<(String, String)>,
+    #[serde(default)]
+    pub agent_docs: Vec<(String, String)>,
 }
 
 /// Normalized GitHub issue payload returned by search or issue endpoints.

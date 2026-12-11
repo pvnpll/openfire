@@ -52,6 +52,8 @@ pub enum PreCheckVerdict {
 pub enum PolicyGateType {
     CollaboratorsOnly,
     ArchivedOrDisabled,
+    AiContributionRestricted,
+    AiDisclosureNotice,
     RequiresApprovedLabel,
     RequiresOpenForPrLabel,
     RequiresClaimCommand,

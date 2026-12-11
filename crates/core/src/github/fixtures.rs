@@ -59,6 +59,7 @@ pub fn canonical_dataset() -> CanonicalDataset {
                     .to_string(),
             ),
             issue_templates: vec![],
+            agent_docs: vec![],
         },
     );
 
@@ -295,6 +296,7 @@ pub fn canonical_dataset() -> CanonicalDataset {
             ),
             pr_template: None,
             issue_templates: vec![],
+            agent_docs: vec![],
         },
     );
     issues.insert(
@@ -391,6 +393,7 @@ pub fn canonical_dataset() -> CanonicalDataset {
                 "- [ ] Linked issue has `open for pull requests` label".to_string(),
             ),
             issue_templates: vec![],
+            agent_docs: vec![],
         },
     );
     issues.insert(

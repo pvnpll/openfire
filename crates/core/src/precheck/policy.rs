@@ -131,6 +131,9 @@ pub fn audit_repo_bundle(bundle: &RepoBundle) -> RepoPolicyAudit {
     for (name, content) in &bundle.files.issue_templates {
         doc_sources.push((format!(".github/ISSUE_TEMPLATE/{name}"), content));
     }
+    for (name, content) in &bundle.files.agent_docs {
+        doc_sources.push((name.clone(), content.as_str()));
+    }
 
     for (source, text) in &doc_sources {
         scan_text_for_policy_signals(text, source, &mut gates);
@@ -193,9 +196,10 @@ pub fn is_gate_satisfied_for_issue(gate: &PolicyGateSignal, issue: &GitHubIssueD
         PolicyGateType::RequiresPriorAssignment => !issue.assignees.is_empty(),
         PolicyGateType::CollaboratorsOnly
         | PolicyGateType::ArchivedOrDisabled
+        | PolicyGateType::AiContributionRestricted
         | PolicyGateType::RequiresClaimCommand
         | PolicyGateType::NeedsMaintainerDecision => false,
-        PolicyGateType::ClaNotice => true,
+        PolicyGateType::ClaNotice | PolicyGateType::AiDisclosureNotice => true,
     }
 }
 
@@ -208,6 +212,30 @@ fn has_any_label(issue: &GitHubIssueDetail, accepted: &[&str]) -> bool {
 
 fn scan_text_for_policy_signals(text: &str, source: &str, gates: &mut Vec<PolicyGateSignal>) {
     let lower = text.to_ascii_lowercase();
+
+    if matches_ai_contribution_restriction(&lower, source) {
+        push_gate_once(
+            gates,
+            PolicyGateSignal {
+                gate_type: PolicyGateType::AiContributionRestricted,
+                blocking: true,
+                detail: "Repository AI/agent instructions restrict automated-agent or AI-generated pull requests"
+                    .to_string(),
+                source: source.to_string(),
+            },
+        );
+    } else if matches_ai_disclosure_notice(&lower) {
+        push_gate_once(
+            gates,
+            PolicyGateSignal {
+                gate_type: PolicyGateType::AiDisclosureNotice,
+                blocking: false,
+                detail: "Requires AI-usage disclosure, human review, or concise PR-drafting rules"
+                    .to_string(),
+                source: source.to_string(),
+            },
+        );
+    }
 
     if contains_any(
         &lower,
@@ -407,6 +435,89 @@ fn matches_strict_prior_assignment(lower: &str) -> bool {
             "do not submit prs for unassigned issues",
             "only accept prs from assigned contributors",
             "unassigned prs will be closed",
+            "without being assigned first",
+            "and i am assigned",
+        ],
+    )
+}
+
+fn is_agent_policy_source(source: &str) -> bool {
+    let lower = source.to_ascii_lowercase();
+    lower.ends_with("agents.md")
+        || lower.ends_with("claude.md")
+        || lower.ends_with("ai_policy.md")
+        || lower.ends_with("contributing_ai.md")
+}
+
+fn matches_ai_contribution_restriction(lower: &str, source: &str) -> bool {
+    if contains_any(
+        lower,
+        &[
+            "automated agents not to open pull requests",
+            "agents are strictly forbidden",
+            "do not accept ai-generated pull requests",
+            "do not accept ai-generated prs",
+            "do not accept contributions implemented by an ai",
+            "implemented by an ai model will not be accepted",
+            "not accept contributions implemented by",
+            "not accept ai-generated code",
+            "do not accept ai-assisted",
+            "no ai-generated pull requests",
+            "no ai-generated prs",
+            "no ai-generated code",
+            "no llm-generated",
+            "ai-generated pull requests will be closed",
+            "ai-generated prs will be closed",
+            "ai-generated pull requests are not accepted",
+            "ai-generated prs are not accepted",
+            "requires human-authored contributions",
+            "human-authored contributions only",
+            "human-only contributions",
+            "ban ai-generated",
+            "prohibit ai-generated",
+            "you may not: push branches, open prs",
+            "may not: push branches, open prs",
+            "do not run agents or bots",
+            "do not run automated agents",
+        ],
+    ) {
+        return true;
+    }
+
+    if is_agent_policy_source(source)
+        && contains_any(
+            lower,
+            &[
+                "do not open pull requests",
+                "never open pull requests",
+                "do not submit pull requests",
+                "do not open prs",
+                "never open prs",
+                "do not push branches",
+            ],
+        )
+    {
+        return true;
+    }
+
+    false
+}
+
+fn matches_ai_disclosure_notice(lower: &str) -> bool {
+    contains_any(
+        lower,
+        &[
+            "ai-generated content",
+            "ai-generated code",
+            "ai assistance",
+            "ai-assistance",
+            "ai-assisted",
+            "disclose ai",
+            "must disclose its usage",
+            "ai disclosure",
+            "ai usage",
+            "llm involvement",
+            "helping a user draft an issue or pr",
         ],
     )
 }
@@ -462,6 +573,7 @@ mod tests {
                 ),
                 pr_template: None,
                 issue_templates: vec![],
+                agent_docs: vec![],
             },
             recent_closed_prs: vec![],
             recent_closed_pr_comments: vec![],
@@ -471,5 +583,119 @@ mod tests {
         assert!(audit.gates.iter().all(|g| !g.blocking));
         assert_eq!(audit.gates.len(), 1);
         assert_eq!(audit.gates[0].gate_type, PolicyGateType::ClaNotice);
+    }
+
+    #[test]
+    fn detects_ai_agent_pr_restriction_in_agents_md() {
+        let mut bundle_repo = canonical_dataset().repos["acme/open-ready"].clone();
+        bundle_repo.full_name = "bioorg/no-agent-prs".to_string();
+        let bundle = RepoBundle {
+            info: bundle_repo,
+            files: crate::github::RepoFilesSnapshot {
+                contributing_md: Some("External contributions welcome.".to_string()),
+                pr_template: None,
+                issue_templates: vec![],
+                agent_docs: vec![(
+                    "AGENTS.md".to_string(),
+                    "# Instructions for automated agents\nDo not open pull requests against this repository.\nRequires human-authored contributions.".to_string(),
+                )],
+            },
+            recent_closed_prs: vec![],
+            recent_closed_pr_comments: vec![],
+        };
+
+        let audit = audit_repo_bundle(&bundle);
+        assert!(audit.gates.iter().any(|g| {
+            g.gate_type == PolicyGateType::AiContributionRestricted
+                && g.blocking
+                && g.source == "AGENTS.md"
+        }));
+    }
+
+    #[test]
+    fn detects_permissive_ai_disclosure_as_non_blocking_advisory() {
+        let mut bundle_repo = canonical_dataset().repos["acme/open-ready"].clone();
+        bundle_repo.full_name = "prettierorg/ai-disclosure".to_string();
+        let bundle = RepoBundle {
+            info: bundle_repo,
+            files: crate::github::RepoFilesSnapshot {
+                contributing_md: Some(
+                    "Do not open pull requests without linking an issue.".to_string(),
+                ),
+                pr_template: Some(
+                    "- [ ] I have reviewed the AI-generated content before submitting.".to_string(),
+                ),
+                issue_templates: vec![],
+                agent_docs: vec![],
+            },
+            recent_closed_prs: vec![],
+            recent_closed_pr_comments: vec![],
+        };
+
+        let audit = audit_repo_bundle(&bundle);
+        assert!(audit.gates.iter().all(|g| !g.blocking));
+        assert_eq!(audit.gates.len(), 1);
+        assert_eq!(audit.gates[0].gate_type, PolicyGateType::AiDisclosureNotice);
+    }
+
+    #[test]
+    fn detects_without_being_assigned_first_prior_assignment_gate() {
+        let mut bundle_repo = canonical_dataset().repos["acme/open-ready"].clone();
+        bundle_repo.full_name = "pydanticorg/assigned-only".to_string();
+        let bundle = RepoBundle {
+            info: bundle_repo,
+            files: crate::github::RepoFilesSnapshot {
+                contributing_md: Some(
+                    "Any pull request fixing an existing issue without being assigned first will be closed."
+                        .to_string(),
+                ),
+                pr_template: Some(
+                    "* [ ] I have read the contributing guide and I am assigned".to_string(),
+                ),
+                issue_templates: vec![],
+                agent_docs: vec![],
+            },
+            recent_closed_prs: vec![],
+            recent_closed_pr_comments: vec![],
+        };
+
+        let audit = audit_repo_bundle(&bundle);
+        assert!(
+            audit
+                .gates
+                .iter()
+                .any(|g| { g.gate_type == PolicyGateType::RequiresPriorAssignment && g.blocking })
+        );
+    }
+
+    #[test]
+    fn detects_ai_model_implementation_ban_in_pr_template() {
+        let mut bundle_repo = canonical_dataset().repos["acme/open-ready"].clone();
+        bundle_repo.full_name = "typeset/human-only".to_string();
+        let bundle = RepoBundle {
+            info: bundle_repo,
+            files: crate::github::RepoFilesSnapshot {
+                contributing_md: Some(
+                    "**Contributions implemented by an AI model will not be accepted.**"
+                        .to_string(),
+                ),
+                pr_template: Some(
+                    "In particular, please keep in mind that we do not accept contributions implemented by an AI model."
+                        .to_string(),
+                ),
+                issue_templates: vec![],
+                agent_docs: vec![],
+            },
+            recent_closed_prs: vec![],
+            recent_closed_pr_comments: vec![],
+        };
+
+        let audit = audit_repo_bundle(&bundle);
+        assert!(
+            audit
+                .gates
+                .iter()
+                .any(|g| g.gate_type == PolicyGateType::AiContributionRestricted && g.blocking)
+        );
     }
 }

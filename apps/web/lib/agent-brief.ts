@@ -28,8 +28,9 @@ export function buildAgentBrief(issue: CandidateIssue): string {
     issue.reproSummary,
     "",
     "## Implementation Guidelines",
-    "1. Reproduce the failure locally with a failing unit/integration test first.",
-    "2. Keep the fix tightly scoped to the issue and existing codebase conventions.",
-    "3. Run the upstream test suite, linter/formatter, and build checks before preparing a PR referencing this issue.",
+    "1. Read AGENTS.md, CLAUDE.md, AI_POLICY.md, CONTRIBUTING.md, and PR templates first (stop if AI/agent PRs are restricted; follow any disclosure or concise drafting rules).",
+    "2. Reproduce the failure locally with a failing unit/integration test first.",
+    "3. Keep the fix tightly scoped to the issue and existing codebase conventions.",
+    "4. Run the upstream test suite, linter/formatter, and build checks before preparing a PR referencing this issue.",
   ].join("\n");
 }

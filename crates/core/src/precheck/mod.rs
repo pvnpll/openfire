@@ -142,7 +142,9 @@ pub fn evaluate_issue_from_parts(
         if gate.blocking
             && matches!(
                 gate.gate_type,
-                PolicyGateType::ArchivedOrDisabled | PolicyGateType::CollaboratorsOnly
+                PolicyGateType::ArchivedOrDisabled
+                    | PolicyGateType::CollaboratorsOnly
+                    | PolicyGateType::AiContributionRestricted
             )
         {
             hard_block_reasons.push(gate.detail.clone());
@@ -460,5 +462,45 @@ mod tests {
             .await
             .expect("triage");
         assert_eq!(res_triage.verdict, PreCheckVerdict::Gated);
+    }
+
+    #[tokio::test]
+    async fn blocks_ai_restricted_repos_and_keeps_disclosure_advisory_ready() {
+        let mut ds_blocked = canonical_dataset();
+        if let Some(files) = ds_blocked.files.get_mut("acme/open-ready") {
+            files.agent_docs.push((
+                "AGENTS.md".to_string(),
+                "Do not open pull requests against this repository.".to_string(),
+            ));
+        }
+        let mock_blocked = MockGitHubClient::new(ds_blocked);
+        let (_, res_blocked) = check_issue_eligibility(&mock_blocked, "acme", "open-ready", 101)
+            .await
+            .expect("ai restricted");
+        assert_eq!(res_blocked.verdict, PreCheckVerdict::Blocked);
+        assert!(
+            res_blocked
+                .reasons
+                .iter()
+                .any(|r| r.contains("AI/agent instructions"))
+        );
+
+        let mut ds_advisory = canonical_dataset();
+        if let Some(files) = ds_advisory.files.get_mut("acme/open-ready") {
+            files.pr_template = Some(
+                "- [ ] I have reviewed the AI-generated content before submitting.".to_string(),
+            );
+        }
+        let mock_advisory = MockGitHubClient::new(ds_advisory);
+        let (_, res_advisory) = check_issue_eligibility(&mock_advisory, "acme", "open-ready", 101)
+            .await
+            .expect("ai disclosure");
+        assert_eq!(res_advisory.verdict, PreCheckVerdict::Ready);
+        assert!(
+            res_advisory
+                .reasons
+                .iter()
+                .any(|r| r.contains("Advisory:") && r.contains("AI-usage disclosure"))
+        );
     }
 }
