@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T04:16:38Z",
+  "generatedAt": "2026-12-13T21:17:44Z",
   "author": "pvnpll",
   "watchlist": [
     "apache/hop",
@@ -13,10 +13,10 @@
     "nejib1/Free-LLM"
   ],
   "summary": {
-    "readyCount": 8,
-    "filteredCount": 40,
+    "readyCount": 7,
+    "filteredCount": 41,
     "openPrsCount": 9,
-    "needsActionPrsCount": 4,
+    "needsActionPrsCount": 5,
     "mergedExportCount": 3
   },
   "readyIssues": [
@@ -69,12 +69,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:38Z"
+        "inspectedAt": "2026-12-13T21:17:38Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.7
+        "medianMergeHours": 4.2
       },
       "score": {
         "velocity": 30,
@@ -82,113 +82,6 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 90
-      }
-    },
-    {
-      "id": "usebruno/bruno#10212",
-      "repo": "usebruno/bruno",
-      "number": 10212,
-      "title": "[CLI 4.4.0] Requests to api.stripe.com time out (read ETIMEDOUT) when Node is linked against OpenSSL 4",
-      "url": "https://github.com/usebruno/bruno/issues/10212",
-      "state": "OPEN",
-      "createdAt": "2026-12-11T21:01:57Z",
-      "updatedAt": "2026-12-11T21:01:57Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "With Bruno CLI 4.4.0 running on a Node.js linked against OpenSSL 4.x, every request to `https://api.stripe.com` fails with `read ETIMEDOUT` after about 20 seconds. The same request...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Zero active claims across 0 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48859,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:36Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 15,
-        "recentSampleSize": 20,
-        "medianMergeHours": 47.5
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 88
-      }
-    },
-    {
-      "id": "usebruno/bruno#10205",
-      "repo": "usebruno/bruno",
-      "number": 10205,
-      "title": "Configured certificates are not being attached in the requests",
-      "url": "https://github.com/usebruno/bruno/issues/10205",
-      "state": "OPEN",
-      "createdAt": "2026-12-11T11:58:50Z",
-      "updatedAt": "2026-12-11T13:43:20Z",
-      "labels": [
-        "bug",
-        "status-discovery"
-      ],
-      "commentsCount": 1,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [ ] Slowing me down but I'm able to continue working. - [ ] Annoy...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Zero active claims across 1 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48859,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:37Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 15,
-        "recentSampleSize": 20,
-        "medianMergeHours": 47.5
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 88
       }
     },
     {
@@ -249,7 +142,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:32Z"
+        "inspectedAt": "2026-12-13T21:17:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -303,12 +196,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:34Z"
+        "inspectedAt": "2026-12-13T21:17:40Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 16.1
+        "medianMergeHours": 22.0
       },
       "score": {
         "velocity": 26,
@@ -319,19 +212,19 @@
       }
     },
     {
-      "id": "usebruno/bruno#10216",
+      "id": "usebruno/bruno#10212",
       "repo": "usebruno/bruno",
-      "number": 10216,
-      "title": "Bruno is listed on MCP ServerList",
-      "url": "https://github.com/usebruno/bruno/issues/10216",
+      "number": 10212,
+      "title": "[CLI 4.4.0] Requests to api.stripe.com time out (read ETIMEDOUT) when Node is linked against OpenSSL 4",
+      "url": "https://github.com/usebruno/bruno/issues/10212",
       "state": "OPEN",
-      "createdAt": "2026-12-13T01:55:04Z",
-      "updatedAt": "2026-12-13T01:55:04Z",
+      "createdAt": "2026-12-11T21:01:57Z",
+      "updatedAt": "2026-12-11T21:01:57Z",
       "labels": [],
       "commentsCount": 0,
       "stack": "typescript",
       "inWatchlist": true,
-      "reproSummary": "Hi! We operate MCP ServerList and have added Bruno to our directory. Your listing: https://mcp-serverlist.com/mcp/bruno Would you consider adding this \"Listed on MCP ServerList\" ba...",
+      "reproSummary": "With Bruno CLI 4.4.0 running on a Node.js linked against OpenSSL 4.x, every request to `https://api.stripe.com` fails with `read ETIMEDOUT` after about 20 seconds. The same request...",
       "preCheck": {
         "verdict": "ready",
         "reasons": [
@@ -342,7 +235,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48859,
+          "stars": 48861,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -355,19 +248,74 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:36Z"
+        "inspectedAt": "2026-12-13T21:17:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 15,
         "recentSampleSize": 20,
-        "medianMergeHours": 47.5
+        "medianMergeHours": 74.0
       },
       "score": {
-        "velocity": 26,
-        "actionability": 18,
+        "velocity": 21,
+        "actionability": 22,
         "repoHealth": 20,
         "stackFit": 20,
-        "total": 84
+        "total": 83
+      }
+    },
+    {
+      "id": "usebruno/bruno#10205",
+      "repo": "usebruno/bruno",
+      "number": 10205,
+      "title": "Configured certificates are not being attached in the requests",
+      "url": "https://github.com/usebruno/bruno/issues/10205",
+      "state": "OPEN",
+      "createdAt": "2026-12-11T11:58:50Z",
+      "updatedAt": "2026-12-11T13:43:20Z",
+      "labels": [
+        "bug",
+        "status-discovery"
+      ],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [ ] Slowing me down but I'm able to continue working. - [ ] Annoy...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Zero active claims across 1 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48861,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-13T21:17:43Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 15,
+        "recentSampleSize": 20,
+        "medianMergeHours": 74.0
+      },
+      "score": {
+        "velocity": 21,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 83
       }
     },
     {
@@ -410,12 +358,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:34Z"
+        "inspectedAt": "2026-12-13T21:17:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 16.1
+        "medianMergeHours": 22.0
       },
       "score": {
         "velocity": 26,
@@ -484,7 +432,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:32Z"
+        "inspectedAt": "2026-12-13T21:17:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -509,12 +457,12 @@
       "url": "https://github.com/apache/jmeter/issues/6396",
       "state": "OPEN",
       "createdAt": "2024-12-25T14:08:08Z",
-      "updatedAt": "2026-12-12T21:45:12Z",
+      "updatedAt": "2026-12-13T17:50:44Z",
       "labels": [
         "regression",
         "to-triage"
       ],
-      "commentsCount": 1,
+      "commentsCount": 4,
       "stack": "java",
       "inWatchlist": true,
       "reproSummary": "Import from cURL succeeds with parameterized cURL location option. **Example:** `curl --location 'http://${domain_envVar}'` **Description:** In JDK 21, stricter URL parsing is impl...",
@@ -564,136 +512,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-13T04:16:34Z"
+        "inspectedAt": "2026-12-13T21:17:40Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 16.1
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 26,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 92
-      }
-    },
-    {
-      "id": "usebruno/bruno#6921",
-      "repo": "usebruno/bruno",
-      "number": 6921,
-      "title": "Buffer data corrupted by JSON.stringify() when Content-Type includes \"json\" in Bruno CLI",
-      "url": "https://github.com/usebruno/bruno/issues/6921",
-      "state": "OPEN",
-      "createdAt": "2026-01-26T01:35:13Z",
-      "updatedAt": "2026-12-11T05:53:21Z",
-      "labels": [
-        "bug",
-        "has-pr"
-      ],
-      "commentsCount": 1,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [x] making Bruno unusable for me - [ ] slowing me down but I'm able to continue working - [ ] annoyin...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing merged PR #6922 by @so-iwamoto (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48859,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 6922,
-            "title": "Fix CLI Buffer handling in variable interpolation",
-            "state": "MERGED",
-            "author": "so-iwamoto",
-            "url": "https://github.com/usebruno/bruno/pull/6922",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-13T04:16:37Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 15,
-        "recentSampleSize": 20,
-        "medianMergeHours": 47.5
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 26,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 92
-      }
-    },
-    {
-      "id": "usebruno/bruno#4672",
-      "repo": "usebruno/bruno",
-      "number": 4672,
-      "title": "Dynamic variables do not work with setVar",
-      "url": "https://github.com/usebruno/bruno/issues/4672",
-      "state": "OPEN",
-      "createdAt": "2025-05-14T11:20:52Z",
-      "updatedAt": "2026-12-11T05:53:23Z",
-      "labels": [
-        "bug",
-        "P2"
-      ],
-      "commentsCount": 3,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] making Bruno unusable for me - [x] slowing me down but I'm able to continue working - [ ] annoyin...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing merged PR #5900 by @chirag-bruno (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48859,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 5900,
-            "title": "Bugfix/recursive interpolation of dynamic variable",
-            "state": "MERGED",
-            "author": "chirag-bruno",
-            "url": "https://github.com/usebruno/bruno/pull/5900",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-13T04:16:37Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 15,
-        "recentSampleSize": 20,
-        "medianMergeHours": 47.5
+        "medianMergeHours": 22.0
       },
       "score": {
         "velocity": 26,
@@ -772,7 +596,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-13T04:16:32Z"
+        "inspectedAt": "2026-12-13T21:17:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -785,6 +609,207 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 90
+      }
+    },
+    {
+      "id": "usebruno/bruno#6921",
+      "repo": "usebruno/bruno",
+      "number": 6921,
+      "title": "Buffer data corrupted by JSON.stringify() when Content-Type includes \"json\" in Bruno CLI",
+      "url": "https://github.com/usebruno/bruno/issues/6921",
+      "state": "OPEN",
+      "createdAt": "2026-01-26T01:35:13Z",
+      "updatedAt": "2026-12-11T05:53:21Z",
+      "labels": [
+        "bug",
+        "has-pr"
+      ],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [x] making Bruno unusable for me - [ ] slowing me down but I'm able to continue working - [ ] annoyin...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing merged PR #6922 by @so-iwamoto (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48861,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 6922,
+            "title": "Fix CLI Buffer handling in variable interpolation",
+            "state": "MERGED",
+            "author": "so-iwamoto",
+            "url": "https://github.com/usebruno/bruno/pull/6922",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-13T21:17:43Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 15,
+        "recentSampleSize": 20,
+        "medianMergeHours": 74.0
+      },
+      "score": {
+        "velocity": 21,
+        "actionability": 26,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 87
+      }
+    },
+    {
+      "id": "usebruno/bruno#4672",
+      "repo": "usebruno/bruno",
+      "number": 4672,
+      "title": "Dynamic variables do not work with setVar",
+      "url": "https://github.com/usebruno/bruno/issues/4672",
+      "state": "OPEN",
+      "createdAt": "2025-05-14T11:20:52Z",
+      "updatedAt": "2026-12-11T05:53:23Z",
+      "labels": [
+        "bug",
+        "P2"
+      ],
+      "commentsCount": 3,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] making Bruno unusable for me - [x] slowing me down but I'm able to continue working - [ ] annoyin...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing merged PR #5900 by @chirag-bruno (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48861,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 5900,
+            "title": "Bugfix/recursive interpolation of dynamic variable",
+            "state": "MERGED",
+            "author": "chirag-bruno",
+            "url": "https://github.com/usebruno/bruno/pull/5900",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-13T21:17:43Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 15,
+        "recentSampleSize": 20,
+        "medianMergeHours": 74.0
+      },
+      "score": {
+        "velocity": 21,
+        "actionability": 26,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 87
+      }
+    },
+    {
+      "id": "apache/hop#9055",
+      "repo": "apache/hop",
+      "number": 9055,
+      "title": "[Bug]: Error getting execution from Neo4j",
+      "url": "https://github.com/apache/hop/issues/9055",
+      "state": "OPEN",
+      "createdAt": "2026-10-21T07:09:03Z",
+      "updatedAt": "2026-12-13T10:41:58Z",
+      "labels": [
+        "awaiting triage",
+        "P1",
+        "Neo4j"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "2.20.0-SNAPSHOT 21 Windows When I try to go to the execution of a pipeline with an error inside a workflow there is an error. And the console error: 2026/10/21 09:06:54 - General -...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #9980 by @bamaer (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1565,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            },
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `awaiting triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 9980,
+            "title": "Neo4j location: read its own Execution node when graph logging stored one with the same id, fixes #9055",
+            "state": "OPEN",
+            "author": "bamaer",
+            "url": "https://github.com/apache/hop/pull/9980",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-13T21:17:38Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 19,
+        "recentSampleSize": 20,
+        "medianMergeHours": 4.2
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 18,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 86
       }
     },
     {
@@ -812,7 +837,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48859,
+          "stars": 48861,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -842,140 +867,19 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-13T04:16:37Z"
+        "inspectedAt": "2026-12-13T21:17:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 15,
         "recentSampleSize": 20,
-        "medianMergeHours": 47.5
+        "medianMergeHours": 74.0
       },
       "score": {
-        "velocity": 26,
+        "velocity": 21,
         "actionability": 24,
         "repoHealth": 20,
         "stackFit": 20,
-        "total": 90
-      }
-    },
-    {
-      "id": "usebruno/bruno#10182",
-      "repo": "usebruno/bruno",
-      "number": 10182,
-      "title": "OAuth2 Folder Level Auth leaking across folders",
-      "url": "https://github.com/usebruno/bruno/issues/10182",
-      "state": "OPEN",
-      "createdAt": "2026-12-10T08:42:04Z",
-      "updatedAt": "2026-12-11T08:48:09Z",
-      "labels": [
-        "bug",
-        "status-tracking"
-      ],
-      "commentsCount": 1,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "BRU-5251 - [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [x] Slowing me down but I'm able to continue working. - ...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10194 by @sanidhya02 (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48859,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10194,
-            "title": "Fix OAuth2 token leakage across folders and requests",
-            "state": "OPEN",
-            "author": "sanidhya02",
-            "url": "https://github.com/usebruno/bruno/pull/10194",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-13T04:16:37Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 15,
-        "recentSampleSize": 20,
-        "medianMergeHours": 47.5
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 88
-      }
-    },
-    {
-      "id": "usebruno/bruno#10124",
-      "repo": "usebruno/bruno",
-      "number": 10124,
-      "title": "[Bug] Delayed WebSocket close resolves a replacement socket's pending disconnect",
-      "url": "https://github.com/usebruno/bruno/issues/10124",
-      "state": "OPEN",
-      "createdAt": "2026-12-07T20:42:12Z",
-      "updatedAt": "2026-12-11T13:09:00Z",
-      "labels": [],
-      "commentsCount": 2,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] Searched existing issues and active pull requests for stale socket / close resolver races. Current source at `2e733e718f3262b904ab676b14c0d55e4c72b086` (released version not ...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10126 by @nikkkhil2935 (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48859,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10126,
-            "title": "fix(ws): ignore stale close events before resolving disconnect",
-            "state": "OPEN",
-            "author": "nikkkhil2935",
-            "url": "https://github.com/usebruno/bruno/pull/10126",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-13T04:16:36Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 15,
-        "recentSampleSize": 20,
-        "medianMergeHours": 47.5
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 88
+        "total": 85
       }
     },
     {
@@ -1030,12 +934,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-13T04:16:37Z"
+        "inspectedAt": "2026-12-13T21:17:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.7
+        "medianMergeHours": 4.2
       },
       "score": {
         "velocity": 30,
@@ -1053,7 +957,7 @@
       "url": "https://github.com/apache/jmeter/issues/5823",
       "state": "OPEN",
       "createdAt": "2023-04-27T15:21:52Z",
-      "updatedAt": "2026-12-13T04:02:53Z",
+      "updatedAt": "2026-12-13T20:06:58Z",
       "labels": [],
       "commentsCount": 0,
       "stack": "java",
@@ -1098,12 +1002,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-13T04:16:34Z"
+        "inspectedAt": "2026-12-13T21:17:40Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 16.1
+        "medianMergeHours": 22.0
       },
       "score": {
         "velocity": 26,
@@ -1111,6 +1015,127 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 84
+      }
+    },
+    {
+      "id": "usebruno/bruno#10182",
+      "repo": "usebruno/bruno",
+      "number": 10182,
+      "title": "OAuth2 Folder Level Auth leaking across folders",
+      "url": "https://github.com/usebruno/bruno/issues/10182",
+      "state": "OPEN",
+      "createdAt": "2026-12-10T08:42:04Z",
+      "updatedAt": "2026-12-11T08:48:09Z",
+      "labels": [
+        "bug",
+        "status-tracking"
+      ],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "BRU-5251 - [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [x] Slowing me down but I'm able to continue working. - ...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10194 by @sanidhya02 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48861,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10194,
+            "title": "Fix OAuth2 token leakage across folders and requests",
+            "state": "OPEN",
+            "author": "sanidhya02",
+            "url": "https://github.com/usebruno/bruno/pull/10194",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-13T21:17:43Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 15,
+        "recentSampleSize": 20,
+        "medianMergeHours": 74.0
+      },
+      "score": {
+        "velocity": 21,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 83
+      }
+    },
+    {
+      "id": "usebruno/bruno#10124",
+      "repo": "usebruno/bruno",
+      "number": 10124,
+      "title": "[Bug] Delayed WebSocket close resolves a replacement socket's pending disconnect",
+      "url": "https://github.com/usebruno/bruno/issues/10124",
+      "state": "OPEN",
+      "createdAt": "2026-12-07T20:42:12Z",
+      "updatedAt": "2026-12-11T13:09:00Z",
+      "labels": [],
+      "commentsCount": 2,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] Searched existing issues and active pull requests for stale socket / close resolver races. Current source at `2e733e718f3262b904ab676b14c0d55e4c72b086` (released version not ...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10126 by @nikkkhil2935 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48861,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10126,
+            "title": "fix(ws): ignore stale close events before resolving disconnect",
+            "state": "OPEN",
+            "author": "nikkkhil2935",
+            "url": "https://github.com/usebruno/bruno/pull/10126",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-13T21:17:43Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 15,
+        "recentSampleSize": 20,
+        "medianMergeHours": 74.0
+      },
+      "score": {
+        "velocity": 21,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 83
       }
     },
     {
@@ -1169,12 +1194,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-13T04:16:38Z"
+        "inspectedAt": "2026-12-13T21:17:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.7
+        "medianMergeHours": 4.2
       },
       "score": {
         "velocity": 30,
@@ -1192,9 +1217,9 @@
       "url": "https://github.com/apache/opennlp/issues/1737",
       "state": "OPEN",
       "createdAt": "2026-12-07T21:32:24Z",
-      "updatedAt": "2026-12-07T21:32:24Z",
+      "updatedAt": "2026-12-13T10:23:26Z",
       "labels": [],
-      "commentsCount": 0,
+      "commentsCount": 1,
       "stack": "java",
       "inWatchlist": true,
       "reproSummary": "`DownloadUtil` opens every remote resource with `URL.openStream()`, which uses no connect or read timeout: the model download. AI Assisted evidence: > (`DownloadUtil.java:165` on m...",
@@ -1232,7 +1257,14 @@
             "External pull requests enabled (`pull_request_creation_policy: all`)"
           ]
         },
-        "claimSignals": [],
+        "claimSignals": [
+          {
+            "author": "kccrcodes",
+            "createdAt": "2026-12-13T10:21:08Z",
+            "excerpt": "Hi @krickert! I would like to work on this issue. I checked `main` after #1736 and found that stalled `.sha512` response matters too. The model bytes can alread...",
+            "url": "https://github.com/apache/opennlp/issues/1737#issuecomment-7670461262"
+          }
+        ],
         "competingPrs": [
           {
             "number": 1736,
@@ -1243,7 +1275,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-13T04:16:32Z"
+        "inspectedAt": "2026-12-13T21:17:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1321,7 +1353,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-13T04:16:32Z"
+        "inspectedAt": "2026-12-13T21:17:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1344,7 +1376,7 @@
       "url": "https://github.com/apache/opennlp/issues/1603",
       "state": "OPEN",
       "createdAt": "2026-11-19T07:53:28Z",
-      "updatedAt": "2026-12-10T08:06:57Z",
+      "updatedAt": "2026-12-13T07:16:26Z",
       "labels": [
         "improvement",
         "good first issue",
@@ -1417,7 +1449,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-13T04:16:32Z"
+        "inspectedAt": "2026-12-13T21:17:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1495,7 +1527,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-13T04:16:33Z"
+        "inspectedAt": "2026-12-13T21:17:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1564,12 +1596,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-13T04:16:35Z"
+        "inspectedAt": "2026-12-13T21:17:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 16.1
+        "medianMergeHours": 22.0
       },
       "score": {
         "velocity": 26,
@@ -1641,12 +1673,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-13T04:16:34Z"
+        "inspectedAt": "2026-12-13T21:17:40Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 16.1
+        "medianMergeHours": 22.0
       },
       "score": {
         "velocity": 26,
@@ -1736,7 +1768,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-13T04:16:33Z"
+        "inspectedAt": "2026-12-13T21:17:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1747,126 +1779,6 @@
         "velocity": 26,
         "actionability": 16,
         "repoHealth": 18,
-        "stackFit": 20,
-        "total": 80
-      }
-    },
-    {
-      "id": "usebruno/bruno#10196",
-      "repo": "usebruno/bruno",
-      "number": 10196,
-      "title": "Scroll request tabs with the mouse wheel when the tab strip overflows",
-      "url": "https://github.com/usebruno/bruno/issues/10196",
-      "state": "OPEN",
-      "createdAt": "2026-12-10T20:10:09Z",
-      "updatedAt": "2026-12-10T20:10:09Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "When many request tabs are open, the tab strip overflows and the only way to reach hidden tabs is clicking the left/right chevrons. While the mouse is over the request tab strip an...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10197 by @alextchatalov (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48859,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10197,
-            "title": "feat(tabs): scroll request tab strip with the mouse wheel",
-            "state": "OPEN",
-            "author": "alextchatalov",
-            "url": "https://github.com/usebruno/bruno/pull/10197",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-13T04:16:37Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 15,
-        "recentSampleSize": 20,
-        "medianMergeHours": 47.5
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 14,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 80
-      }
-    },
-    {
-      "id": "usebruno/bruno#6399",
-      "repo": "usebruno/bruno",
-      "number": 6399,
-      "title": "gRPC error details",
-      "url": "https://github.com/usebruno/bruno/issues/6399",
-      "state": "OPEN",
-      "createdAt": "2025-12-12T20:27:23Z",
-      "updatedAt": "2026-12-10T19:36:22Z",
-      "labels": [
-        "enhancement"
-      ],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [x] blocks me from using Bruno - [x] would improve my quality of life in Bruno - [ ] is something I've ...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10195 by @sanish-bruno (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48859,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10195,
-            "title": "fix(grpc): report the real reason a call or reflection fails",
-            "state": "OPEN",
-            "author": "sanish-bruno",
-            "url": "https://github.com/usebruno/bruno/pull/10195",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-13T04:16:37Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 15,
-        "recentSampleSize": 20,
-        "medianMergeHours": 47.5
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 14,
-        "repoHealth": 20,
         "stackFit": 20,
         "total": 80
       }
@@ -1933,7 +1845,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-13T04:16:38Z"
+        "inspectedAt": "2026-12-13T21:17:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2011,7 +1923,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-13T04:16:33Z"
+        "inspectedAt": "2026-12-13T21:17:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2024,6 +1936,126 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 76
+      }
+    },
+    {
+      "id": "usebruno/bruno#10196",
+      "repo": "usebruno/bruno",
+      "number": 10196,
+      "title": "Scroll request tabs with the mouse wheel when the tab strip overflows",
+      "url": "https://github.com/usebruno/bruno/issues/10196",
+      "state": "OPEN",
+      "createdAt": "2026-12-10T20:10:09Z",
+      "updatedAt": "2026-12-10T20:10:09Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "When many request tabs are open, the tab strip overflows and the only way to reach hidden tabs is clicking the left/right chevrons. While the mouse is over the request tab strip an...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10197 by @alextchatalov (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48861,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10197,
+            "title": "feat(tabs): scroll request tab strip with the mouse wheel",
+            "state": "OPEN",
+            "author": "alextchatalov",
+            "url": "https://github.com/usebruno/bruno/pull/10197",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-13T21:17:43Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 15,
+        "recentSampleSize": 20,
+        "medianMergeHours": 74.0
+      },
+      "score": {
+        "velocity": 21,
+        "actionability": 14,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 75
+      }
+    },
+    {
+      "id": "usebruno/bruno#6399",
+      "repo": "usebruno/bruno",
+      "number": 6399,
+      "title": "gRPC error details",
+      "url": "https://github.com/usebruno/bruno/issues/6399",
+      "state": "OPEN",
+      "createdAt": "2025-12-12T20:27:23Z",
+      "updatedAt": "2026-12-10T19:36:22Z",
+      "labels": [
+        "enhancement"
+      ],
+      "commentsCount": 0,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [x] blocks me from using Bruno - [x] would improve my quality of life in Bruno - [ ] is something I've ...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10195 by @sanish-bruno (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48861,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10195,
+            "title": "fix(grpc): report the real reason a call or reflection fails",
+            "state": "OPEN",
+            "author": "sanish-bruno",
+            "url": "https://github.com/usebruno/bruno/pull/10195",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-13T21:17:43Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 15,
+        "recentSampleSize": 20,
+        "medianMergeHours": 74.0
+      },
+      "score": {
+        "velocity": 21,
+        "actionability": 14,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 75
       }
     },
     {
@@ -2089,7 +2121,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-13T04:16:33Z"
+        "inspectedAt": "2026-12-13T21:17:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2168,7 +2200,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-13T04:16:33Z"
+        "inspectedAt": "2026-12-13T21:17:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2181,6 +2213,132 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 70
+      }
+    },
+    {
+      "id": "apache/jmeter#6960",
+      "repo": "apache/jmeter",
+      "number": 6960,
+      "title": "jsyntaxtextarea.font.family and jsyntaxtextarea.font.size have no effect under Metal, System, and Nimbus look and feels",
+      "url": "https://github.com/apache/jmeter/issues/6960",
+      "state": "OPEN",
+      "createdAt": "2026-12-13T20:35:03Z",
+      "updatedAt": "2026-12-13T21:02:34Z",
+      "labels": [
+        "defect",
+        "to-triage"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "With `jsyntaxtextarea.font.family=Serif` and `jsyntaxtextarea.font.size=20`, the syntax editors (HTTP Request body, JSR223 script, log viewer, and so on) use Serif 20, as [properti...",
+      "preCheck": {
+        "verdict": "claimed",
+        "reasons": [
+          "Active claim comment by @gtkrish85: \"I'd like to take this one. The default theme applied in getInstance overwrites the font set in the constructor, so the fix should reapply the configured font af...\""
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9630,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `to-triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [
+          {
+            "author": "gtkrish85",
+            "createdAt": "2026-12-13T21:02:34Z",
+            "excerpt": "I'd like to take this one. The default theme applied in getInstance overwrites the font set in the constructor, so the fix should reapply the configured font af...",
+            "url": "https://github.com/apache/jmeter/issues/6960#issuecomment-7680303344"
+          }
+        ],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-13T21:17:40Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 20,
+        "medianMergeHours": 22.0
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 88
+      }
+    },
+    {
+      "id": "usebruno/bruno#5451",
+      "repo": "usebruno/bruno",
+      "number": 5451,
+      "title": "Inconsistent setTimeout behavior between CLI and App",
+      "url": "https://github.com/usebruno/bruno/issues/5451",
+      "state": "OPEN",
+      "createdAt": "2025-08-29T14:10:37Z",
+      "updatedAt": "2026-12-10T16:46:08Z",
+      "labels": [
+        "bug"
+      ],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] making Bruno unusable for me - [x] slowing me down but I'm able to continue working - [x] annoyin...",
+      "preCheck": {
+        "verdict": "claimed",
+        "reasons": [
+          "Active claim comment by @benjaAguilar: \"Hello! I was able to reproduce this issue on the latest version of Bruno running on Fedora Workstation 44, also using the newer collection format `.yml` After i...\""
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48861,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [
+          {
+            "author": "benjaAguilar",
+            "createdAt": "2026-12-10T15:00:55Z",
+            "excerpt": "Hello! I was able to reproduce this issue on the latest version of Bruno running on Fedora Workstation 44, also using the newer collection format `.yml` After i...",
+            "url": "https://github.com/usebruno/bruno/issues/5451#issuecomment-7590269687"
+          }
+        ],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-13T21:17:43Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 15,
+        "recentSampleSize": 20,
+        "medianMergeHours": 74.0
+      },
+      "score": {
+        "velocity": 21,
+        "actionability": 26,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 87
       }
     },
     {
@@ -2243,12 +2401,12 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:37Z"
+        "inspectedAt": "2026-12-13T21:17:38Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.7
+        "medianMergeHours": 4.2
       },
       "score": {
         "velocity": 30,
@@ -2304,12 +2462,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:34Z"
+        "inspectedAt": "2026-12-13T21:17:40Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 16.1
+        "medianMergeHours": 22.0
       },
       "score": {
         "velocity": 26,
@@ -2365,12 +2523,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:34Z"
+        "inspectedAt": "2026-12-13T21:17:40Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 16.1
+        "medianMergeHours": 22.0
       },
       "score": {
         "velocity": 26,
@@ -2434,12 +2592,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:38Z"
+        "inspectedAt": "2026-12-13T21:17:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.7
+        "medianMergeHours": 4.2
       },
       "score": {
         "velocity": 30,
@@ -2503,12 +2661,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:37Z"
+        "inspectedAt": "2026-12-13T21:17:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.7
+        "medianMergeHours": 4.2
       },
       "score": {
         "velocity": 30,
@@ -2564,12 +2722,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:34Z"
+        "inspectedAt": "2026-12-13T21:17:40Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 16.1
+        "medianMergeHours": 22.0
       },
       "score": {
         "velocity": 26,
@@ -2626,12 +2784,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:35Z"
+        "inspectedAt": "2026-12-13T21:17:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 16.1
+        "medianMergeHours": 22.0
       },
       "score": {
         "velocity": 26,
@@ -2639,198 +2797,6 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 84
-      }
-    },
-    {
-      "id": "usebruno/bruno#10214",
-      "repo": "usebruno/bruno",
-      "number": 10214,
-      "title": "Add AppImage Update Metadata and .zsync Support",
-      "url": "https://github.com/usebruno/bruno/issues/10214",
-      "state": "OPEN",
-      "createdAt": "2026-12-12T17:33:20Z",
-      "updatedAt": "2026-12-12T17:34:36Z",
-      "labels": [
-        "enhancement",
-        "status-new"
-      ],
-      "commentsCount": 1,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [x] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [x] Is something I've ...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `status-new` (issue_triage)",
-          "Issue carries gating/triage label `status-new`"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48859,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `status-new`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:36Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 15,
-        "recentSampleSize": 20,
-        "medianMergeHours": 47.5
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 18,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 84
-      }
-    },
-    {
-      "id": "usebruno/bruno#10213",
-      "repo": "usebruno/bruno",
-      "number": 10213,
-      "title": "include zsync update metadata in the appimage",
-      "url": "https://github.com/usebruno/bruno/issues/10213",
-      "state": "OPEN",
-      "createdAt": "2026-12-12T10:58:43Z",
-      "updatedAt": "2026-12-12T10:58:43Z",
-      "labels": [
-        "enhancement",
-        "status-new"
-      ],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [ ] Is something I've ...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `status-new` (issue_triage)",
-          "Issue carries gating/triage label `status-new`"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48859,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `status-new`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:36Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 15,
-        "recentSampleSize": 20,
-        "medianMergeHours": 47.5
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 18,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 84
-      }
-    },
-    {
-      "id": "apache/hop#9376",
-      "repo": "apache/hop",
-      "number": 9376,
-      "title": "[Task]: Remove the positive check results from the transforms and the actions",
-      "url": "https://github.com/apache/hop/issues/9376",
-      "state": "OPEN",
-      "createdAt": "2026-11-07T20:34:12Z",
-      "updatedAt": "2026-11-07T20:34:49Z",
-      "labels": [
-        "awaiting triage",
-        "P3",
-        "Transforms",
-        "Actions"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "Remove the positive check results, `ICheckResult.TYPE_RESULT_OK`, produced by the `check()` methods of the transforms and the actions. They are no longer used and are not visible. ...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `awaiting triage` (issue_triage)",
-          "Issue carries gating/triage label `awaiting triage`"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1565,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            },
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `awaiting triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:38Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 18,
-        "recentSampleSize": 20,
-        "medianMergeHours": 4.7
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 14,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 82
       }
     },
     {
@@ -2883,12 +2849,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:38Z"
+        "inspectedAt": "2026-12-13T21:17:43Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.7
+        "medianMergeHours": 4.2
       },
       "score": {
         "velocity": 30,
@@ -2952,78 +2918,17 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:32Z"
+        "inspectedAt": "2026-12-13T21:17:43Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.7
+        "medianMergeHours": 4.2
       },
       "score": {
         "velocity": 30,
         "actionability": 14,
         "repoHealth": 18,
-        "stackFit": 20,
-        "total": 82
-      }
-    },
-    {
-      "id": "apache/jmeter#6272",
-      "repo": "apache/jmeter",
-      "number": 6272,
-      "title": "Cookie Manager not working properly",
-      "url": "https://github.com/apache/jmeter/issues/6272",
-      "state": "OPEN",
-      "createdAt": "2024-04-17T04:27:20Z",
-      "updatedAt": "2026-12-04T15:45:58Z",
-      "labels": [
-        "defect",
-        "to-triage"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "Cookies should clear on next iteration for same user and when unchecked the 'Same user on each iteration' in Thread Group. And tried other valid possibilities, kindly check and res...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `to-triage` (issue_triage)",
-          "Issue carries gating/triage label `to-triage`"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9630,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `to-triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:35Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 17,
-        "recentSampleSize": 20,
-        "medianMergeHours": 16.1
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 16,
-        "repoHealth": 20,
         "stackFit": 20,
         "total": 82
       }
@@ -3082,12 +2987,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:32Z"
+        "inspectedAt": "2026-12-13T21:17:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.7
+        "medianMergeHours": 4.2
       },
       "score": {
         "velocity": 30,
@@ -3151,12 +3056,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:32Z"
+        "inspectedAt": "2026-12-13T21:17:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.7
+        "medianMergeHours": 4.2
       },
       "score": {
         "velocity": 30,
@@ -3212,12 +3117,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:35Z"
+        "inspectedAt": "2026-12-13T21:17:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 16.1
+        "medianMergeHours": 22.0
       },
       "score": {
         "velocity": 26,
@@ -3225,6 +3130,128 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 80
+      }
+    },
+    {
+      "id": "usebruno/bruno#10214",
+      "repo": "usebruno/bruno",
+      "number": 10214,
+      "title": "Add AppImage Update Metadata and .zsync Support",
+      "url": "https://github.com/usebruno/bruno/issues/10214",
+      "state": "OPEN",
+      "createdAt": "2026-12-12T17:33:20Z",
+      "updatedAt": "2026-12-12T17:34:36Z",
+      "labels": [
+        "enhancement",
+        "status-new"
+      ],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [x] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [x] Is something I've ...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `status-new` (issue_triage)",
+          "Issue carries gating/triage label `status-new`"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48861,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `status-new`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-13T21:17:42Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 15,
+        "recentSampleSize": 20,
+        "medianMergeHours": 74.0
+      },
+      "score": {
+        "velocity": 21,
+        "actionability": 18,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 79
+      }
+    },
+    {
+      "id": "usebruno/bruno#10213",
+      "repo": "usebruno/bruno",
+      "number": 10213,
+      "title": "include zsync update metadata in the appimage",
+      "url": "https://github.com/usebruno/bruno/issues/10213",
+      "state": "OPEN",
+      "createdAt": "2026-12-12T10:58:43Z",
+      "updatedAt": "2026-12-12T10:58:43Z",
+      "labels": [
+        "enhancement",
+        "status-new"
+      ],
+      "commentsCount": 0,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [ ] Is something I've ...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `status-new` (issue_triage)",
+          "Issue carries gating/triage label `status-new`"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48861,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `status-new`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-13T21:17:42Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 15,
+        "recentSampleSize": 20,
+        "medianMergeHours": 74.0
+      },
+      "score": {
+        "velocity": 21,
+        "actionability": 18,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 79
       }
     },
     {
@@ -3277,12 +3304,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-13T04:16:38Z"
+        "inspectedAt": "2026-12-13T21:17:38Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 18,
+        "recentExternalMergedCount": 19,
         "recentSampleSize": 20,
-        "medianMergeHours": 4.7
+        "medianMergeHours": 4.2
       },
       "score": {
         "velocity": 30,
@@ -3294,6 +3321,47 @@
     }
   ],
   "watchtower": [
+    {
+      "repo": "apache/opennlp",
+      "number": 1710,
+      "title": "GH-1603: Make POS tag separator char configurable in the CLI",
+      "url": "https://github.com/apache/opennlp/pull/1710",
+      "isDraft": false,
+      "updatedAt": "2026-12-13T07:16:25Z",
+      "headRefOid": "879603c43d37f90d3d5bd60c1fd85602d3759564",
+      "mergeable": "MERGEABLE",
+      "mergeStateStatus": "BLOCKED",
+      "reviewDecision": "CHANGES_REQUESTED",
+      "category": "needs_action",
+      "actionReasons": [
+        "11 unresolved review threads",
+        "Changes requested in maintainer review"
+      ],
+      "unresolvedThreads": 11,
+      "failingChecks": [],
+      "actionRequiredWorkflows": [],
+      "passingChecksCount": 10
+    },
+    {
+      "repo": "nejib1/Free-LLM",
+      "number": 67,
+      "title": "data(axforge): update vision support and add 6 free chat models (#66)",
+      "url": "https://github.com/nejib1/Free-LLM/pull/67",
+      "isDraft": false,
+      "updatedAt": "2026-12-11T21:40:30Z",
+      "headRefOid": "a6b126a618dc6d9062904aae6f861a55553882d7",
+      "mergeable": "CONFLICTING",
+      "mergeStateStatus": "DIRTY",
+      "reviewDecision": null,
+      "category": "needs_action",
+      "actionReasons": [
+        "Merge conflicts detected against base branch"
+      ],
+      "unresolvedThreads": 0,
+      "failingChecks": [],
+      "actionRequiredWorkflows": [],
+      "passingChecksCount": 0
+    },
     {
       "repo": "DuarteSantos8/openGym",
       "number": 1977,
@@ -3313,27 +3381,6 @@
       "failingChecks": [],
       "actionRequiredWorkflows": [],
       "passingChecksCount": 1
-    },
-    {
-      "repo": "apache/opennlp",
-      "number": 1710,
-      "title": "GH-1603: Make POS tag separator char configurable in the CLI",
-      "url": "https://github.com/apache/opennlp/pull/1710",
-      "isDraft": true,
-      "updatedAt": "2026-12-10T16:42:09Z",
-      "headRefOid": "879603c43d37f90d3d5bd60c1fd85602d3759564",
-      "mergeable": "MERGEABLE",
-      "mergeStateStatus": "BLOCKED",
-      "reviewDecision": "CHANGES_REQUESTED",
-      "category": "needs_action",
-      "actionReasons": [
-        "11 unresolved review threads",
-        "Changes requested in maintainer review"
-      ],
-      "unresolvedThreads": 11,
-      "failingChecks": [],
-      "actionRequiredWorkflows": [],
-      "passingChecksCount": 0
     },
     {
       "repo": "usebruno/bruno",
@@ -3372,8 +3419,8 @@
       "isDraft": false,
       "updatedAt": "2026-12-07T10:18:06Z",
       "headRefOid": "2213ba19772516a67cb09d96f48696e451bab779",
-      "mergeable": "MERGEABLE",
-      "mergeStateStatus": "CLEAN",
+      "mergeable": "UNKNOWN",
+      "mergeStateStatus": "UNKNOWN",
       "reviewDecision": null,
       "category": "needs_action",
       "actionReasons": [
@@ -3383,26 +3430,6 @@
       "failingChecks": [],
       "actionRequiredWorkflows": [],
       "passingChecksCount": 9
-    },
-    {
-      "repo": "nejib1/Free-LLM",
-      "number": 67,
-      "title": "data(axforge): update vision support and add 6 free chat models (#66)",
-      "url": "https://github.com/nejib1/Free-LLM/pull/67",
-      "isDraft": false,
-      "updatedAt": "2026-12-11T21:40:30Z",
-      "headRefOid": "a6b126a618dc6d9062904aae6f861a55553882d7",
-      "mergeable": "UNKNOWN",
-      "mergeStateStatus": "UNKNOWN",
-      "reviewDecision": null,
-      "category": "waiting",
-      "actionReasons": [
-        "Awaiting maintainer review"
-      ],
-      "unresolvedThreads": 0,
-      "failingChecks": [],
-      "actionRequiredWorkflows": [],
-      "passingChecksCount": 0
     },
     {
       "repo": "DuarteSantos8/openGym",
