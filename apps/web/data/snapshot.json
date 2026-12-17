@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T05:34:20Z",
+  "generatedAt": "2026-12-17T12:48:21Z",
   "author": "pvnpll",
   "watchlist": [
     "apache/hop",
@@ -13,13 +13,65 @@
     "nejib1/Free-LLM"
   ],
   "summary": {
-    "readyCount": 12,
-    "filteredCount": 36,
+    "readyCount": 14,
+    "filteredCount": 34,
     "openPrsCount": 6,
     "needsActionPrsCount": 4,
     "mergedExportCount": 6
   },
   "readyIssues": [
+    {
+      "id": "usebruno/bruno#10304",
+      "repo": "usebruno/bruno",
+      "number": 10304,
+      "title": "Allow resizing the environment list pane in the Global Environments tab",
+      "url": "https://github.com/usebruno/bruno/issues/10304",
+      "state": "OPEN",
+      "createdAt": "2026-12-17T12:44:44Z",
+      "updatedAt": "2026-12-17T12:44:44Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I searched existing issues. Related requests are linked below; this request focuses on the environment list pane in the tab view. - [x] Would improve my quality of life in Br...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Zero active claims across 0 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48901,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-17T12:48:19Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 13,
+        "recentSampleSize": 20,
+        "medianMergeHours": 5.4
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 92
+      }
+    },
     {
       "id": "apache/hop#9995",
       "repo": "apache/hop",
@@ -71,12 +123,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:20Z"
+        "inspectedAt": "2026-12-17T12:48:15Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 1.0
+        "medianMergeHours": 1.8
       },
       "score": {
         "velocity": 30,
@@ -135,12 +187,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:20Z"
+        "inspectedAt": "2026-12-17T12:48:16Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 1.0
+        "medianMergeHours": 1.8
       },
       "score": {
         "velocity": 30,
@@ -177,7 +229,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48901,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -190,7 +242,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:18Z"
+        "inspectedAt": "2026-12-17T12:48:20Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -255,12 +307,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:13Z"
+        "inspectedAt": "2026-12-17T12:48:21Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 1.0
+        "medianMergeHours": 1.8
       },
       "score": {
         "velocity": 30,
@@ -321,12 +373,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:20Z"
+        "inspectedAt": "2026-12-17T12:48:20Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 1.0
+        "medianMergeHours": 1.8
       },
       "score": {
         "velocity": 30,
@@ -386,12 +438,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:19Z"
+        "inspectedAt": "2026-12-17T12:48:16Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 1.0
+        "medianMergeHours": 1.8
       },
       "score": {
         "velocity": 30,
@@ -438,7 +490,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:16Z"
+        "inspectedAt": "2026-12-17T12:48:17Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -480,7 +532,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48901,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -493,7 +545,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:19Z"
+        "inspectedAt": "2026-12-17T12:48:20Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -547,7 +599,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:16Z"
+        "inspectedAt": "2026-12-17T12:48:18Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -602,7 +654,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:16Z"
+        "inspectedAt": "2026-12-17T12:48:18Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -675,12 +727,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:14Z"
+        "inspectedAt": "2026-12-17T12:48:16Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
         "recentSampleSize": 7,
-        "medianMergeHours": 106.7
+        "medianMergeHours": 111.4
       },
       "score": {
         "velocity": 18,
@@ -749,12 +801,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:14Z"
+        "inspectedAt": "2026-12-17T12:48:16Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
         "recentSampleSize": 7,
-        "medianMergeHours": 106.7
+        "medianMergeHours": 111.4
       },
       "score": {
         "velocity": 18,
@@ -762,6 +814,79 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 68
+      }
+    },
+    {
+      "id": "apache/opennlp#1622",
+      "repo": "apache/opennlp",
+      "number": 1622,
+      "title": "[OPENNLP-957] Create a normalizer feature generator",
+      "url": "https://github.com/apache/opennlp/issues/1622",
+      "state": "OPEN",
+      "createdAt": "2026-11-19T07:57:24Z",
+      "updatedAt": "2026-11-19T08:45:22Z",
+      "labels": [
+        "improvement",
+        "component: normalizer",
+        "imported-jira-issue"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "<p>Create an aggregate feature generator that can modify the the tokens. For example:</p> <ul class=\"alternate\" type=\"square\"> <li>Numbers: 9838749 -&gt; 9999999</li> <li>Interject...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Advisory: Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+          "Advisory: Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+          "Zero active claims across 1 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "apache/opennlp",
+          "url": "https://github.com/apache/opennlp",
+          "stars": 1606,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "ai_disclosure_notice",
+              "blocking": false,
+              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+              "source": "AGENTS.md"
+            },
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "AGENTS.md"
+            }
+          ],
+          "notes": [
+            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-17T12:48:17Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 7,
+        "recentSampleSize": 7,
+        "medianMergeHours": 111.4
+      },
+      "score": {
+        "velocity": 18,
+        "actionability": 10,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 66
       }
     }
   ],
@@ -829,7 +954,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:16Z"
+        "inspectedAt": "2026-12-17T12:48:17Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -839,65 +964,6 @@
       "score": {
         "velocity": 26,
         "actionability": 26,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 92
-      }
-    },
-    {
-      "id": "usebruno/bruno#10292",
-      "repo": "usebruno/bruno",
-      "number": 10292,
-      "title": "OpenAPI import ignores schema default values in JSON request bodies",
-      "url": "https://github.com/usebruno/bruno/issues/10292",
-      "state": "OPEN",
-      "createdAt": "2026-12-16T23:29:37Z",
-      "updatedAt": "2026-12-16T23:29:37Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [x] Slowing me down but I'm able to continue working. - [ ] Annoy...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10293 by @arnavsharma93 (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10293,
-            "title": "fix(openapi): use schema default values in JSON request bodies",
-            "state": "OPEN",
-            "author": "arnavsharma93",
-            "url": "https://github.com/usebruno/bruno/pull/10293",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-17T05:34:18Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 13,
-        "recentSampleSize": 20,
-        "medianMergeHours": 5.4
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 22,
         "repoHealth": 20,
         "stackFit": 20,
         "total": 92
@@ -925,7 +991,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48901,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -947,7 +1013,69 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:18Z"
+        "inspectedAt": "2026-12-17T12:48:20Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 13,
+        "recentSampleSize": 20,
+        "medianMergeHours": 5.4
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 92
+      }
+    },
+    {
+      "id": "usebruno/bruno#8216",
+      "repo": "usebruno/bruno",
+      "number": 8216,
+      "title": "Rembmer last location when saving responses",
+      "url": "https://github.com/usebruno/bruno/issues/8216",
+      "state": "OPEN",
+      "createdAt": "2026-06-09T14:10:32Z",
+      "updatedAt": "2026-12-17T09:47:05Z",
+      "labels": [
+        "bug",
+        "status-discovery"
+      ],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] making Bruno unusable for me - [x] slowing me down but I'm able to continue working - [x] annoyin...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #8417 by @wang5333 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48901,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 8417,
+            "title": "fix(electron): remember response save directory",
+            "state": "OPEN",
+            "author": "wang5333",
+            "url": "https://github.com/usebruno/bruno/pull/8417",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-17T12:48:19Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -989,7 +1117,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48901,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1019,7 +1147,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:19Z"
+        "inspectedAt": "2026-12-17T12:48:20Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -1095,7 +1223,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:16Z"
+        "inspectedAt": "2026-12-17T12:48:17Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1135,7 +1263,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48901,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1164,7 +1292,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:18Z"
+        "inspectedAt": "2026-12-17T12:48:20Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -1204,7 +1332,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48901,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1226,7 +1354,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:18Z"
+        "inspectedAt": "2026-12-17T12:48:19Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -1242,27 +1370,27 @@
       }
     },
     {
-      "id": "apache/hop#10035",
+      "id": "apache/hop#10039",
       "repo": "apache/hop",
-      "number": 10035,
-      "title": "[Feature Request]: enable to initialize client info on JDBC connection",
-      "url": "https://github.com/apache/hop/issues/10035",
+      "number": 10039,
+      "title": "[Feature Request]: Native Spark engine: read Parquet files with Spark's Parquet reader",
+      "url": "https://github.com/apache/hop/issues/10039",
       "state": "OPEN",
-      "createdAt": "2026-12-16T17:19:00Z",
-      "updatedAt": "2026-12-16T17:26:35Z",
+      "createdAt": "2026-12-17T07:39:54Z",
+      "updatedAt": "2026-12-17T10:37:37Z",
       "labels": [
         "awaiting triage",
-        "P3",
-        "Database"
+        "P2",
+        "Spark"
       ],
       "commentsCount": 0,
       "stack": "java",
       "inWatchlist": true,
-      "reproSummary": "Currently with EXTRA_OPTIONS RDBMS configuration you can set JDBC connection properties which enables to customize the connection at some extent (for example the program name repor...",
+      "reproSummary": "Run the Parquet File Input transform natively on the native Spark engine, using Spark's own Parquet reader instead of Hop's reader inside `mapPartitions`. For every input row with ...",
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing open PR #10036 by @rmannibucau (pr_number_reference)"
+          "Competing open PR #10041 by @hansva (timeline_cross_reference)"
         ],
         "policy": {
           "repo": "apache/hop",
@@ -1295,20 +1423,20 @@
         "claimSignals": [],
         "competingPrs": [
           {
-            "number": 10036,
-            "title": "Fixes #10035, Support JDBC client info on relational connections",
+            "number": 10041,
+            "title": "Native Spark engine: read Parquet files with Spark's Parquet reader, …",
             "state": "OPEN",
-            "author": "rmannibucau",
-            "url": "https://github.com/apache/hop/pull/10036",
-            "source": "pr_number_reference"
+            "author": "hansva",
+            "url": "https://github.com/apache/hop/pull/10041",
+            "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:13Z"
+        "inspectedAt": "2026-12-17T12:48:15Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 1.0
+        "medianMergeHours": 1.8
       },
       "score": {
         "velocity": 30,
@@ -1371,7 +1499,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:16Z"
+        "inspectedAt": "2026-12-17T12:48:17Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1412,7 +1540,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48901,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1456,7 +1584,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:18Z"
+        "inspectedAt": "2026-12-17T12:48:20Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -1497,7 +1625,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48901,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1541,7 +1669,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:19Z"
+        "inspectedAt": "2026-12-17T12:48:20Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -1581,7 +1709,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48901,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1603,7 +1731,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:19Z"
+        "inspectedAt": "2026-12-17T12:48:20Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -1626,7 +1754,7 @@
       "url": "https://github.com/apache/opennlp/issues/1574",
       "state": "OPEN",
       "createdAt": "2026-11-17T02:38:54Z",
-      "updatedAt": "2026-12-10T09:17:31Z",
+      "updatedAt": "2026-12-17T09:46:17Z",
       "labels": [
         "bug",
         "component: ml"
@@ -1687,12 +1815,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:14Z"
+        "inspectedAt": "2026-12-17T12:48:21Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
         "recentSampleSize": 7,
-        "medianMergeHours": 106.7
+        "medianMergeHours": 111.4
       },
       "score": {
         "velocity": 18,
@@ -1756,7 +1884,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:16Z"
+        "inspectedAt": "2026-12-17T12:48:18Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1833,7 +1961,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:16Z"
+        "inspectedAt": "2026-12-17T12:48:18Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1923,90 +2051,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:14Z"
+        "inspectedAt": "2026-12-17T12:48:21Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
         "recentSampleSize": 7,
-        "medianMergeHours": 106.7
-      },
-      "score": {
-        "velocity": 18,
-        "actionability": 18,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 74
-      }
-    },
-    {
-      "id": "apache/opennlp#1674",
-      "repo": "apache/opennlp",
-      "number": 1674,
-      "title": "[OPENNLP-1976] AbstractDL.close() does not wait for in-flight inference, so a concurrent close can free the native session during a run",
-      "url": "https://github.com/apache/opennlp/issues/1674",
-      "state": "OPEN",
-      "createdAt": "2026-11-19T08:00:20Z",
-      "updatedAt": "2026-12-10T07:58:01Z",
-      "labels": [
-        "bug",
-        "component: dl",
-        "imported-jira-issue"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "<p><tt>AbstractDL.close&#40;&#41;</tt> only guards against a second close &#40;<tt>AtomicBoolean</tt> compare&#45;and&#45;set&#41; and then calls <tt>OrtSession.close&#40;&#41;</tt...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #1715 by @guru-bharadwaj20 (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/opennlp",
-          "url": "https://github.com/apache/opennlp",
-          "stars": 1606,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "ai_disclosure_notice",
-              "blocking": false,
-              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-              "source": "AGENTS.md"
-            },
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "AGENTS.md"
-            }
-          ],
-          "notes": [
-            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 1715,
-            "title": "GH-1674: Wait for running inference before closing the ONNX session",
-            "state": "OPEN",
-            "author": "guru-bharadwaj20",
-            "url": "https://github.com/apache/opennlp/pull/1715",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-17T05:34:14Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 7,
-        "recentSampleSize": 7,
-        "medianMergeHours": 106.7
+        "medianMergeHours": 111.4
       },
       "score": {
         "velocity": 18,
@@ -2097,12 +2147,12 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:14Z"
+        "inspectedAt": "2026-12-17T12:48:16Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
         "recentSampleSize": 7,
-        "medianMergeHours": 106.7
+        "medianMergeHours": 111.4
       },
       "score": {
         "velocity": 18,
@@ -2175,12 +2225,12 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:15Z"
+        "inspectedAt": "2026-12-17T12:48:17Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
         "recentSampleSize": 7,
-        "medianMergeHours": 106.7
+        "medianMergeHours": 111.4
       },
       "score": {
         "velocity": 18,
@@ -2270,12 +2320,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:14Z"
+        "inspectedAt": "2026-12-17T12:48:17Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
         "recentSampleSize": 7,
-        "medianMergeHours": 106.7
+        "medianMergeHours": 111.4
       },
       "score": {
         "velocity": 18,
@@ -2347,12 +2397,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:14Z"
+        "inspectedAt": "2026-12-17T12:48:21Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
         "recentSampleSize": 7,
-        "medianMergeHours": 106.7
+        "medianMergeHours": 111.4
       },
       "score": {
         "velocity": 18,
@@ -2425,12 +2475,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:14Z"
+        "inspectedAt": "2026-12-17T12:48:16Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
         "recentSampleSize": 7,
-        "medianMergeHours": 106.7
+        "medianMergeHours": 111.4
       },
       "score": {
         "velocity": 18,
@@ -2503,12 +2553,12 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:15Z"
+        "inspectedAt": "2026-12-17T12:48:17Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
         "recentSampleSize": 7,
-        "medianMergeHours": 106.7
+        "medianMergeHours": 111.4
       },
       "score": {
         "velocity": 18,
@@ -2582,12 +2632,12 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T05:34:15Z"
+        "inspectedAt": "2026-12-17T12:48:17Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
         "recentSampleSize": 7,
-        "medianMergeHours": 106.7
+        "medianMergeHours": 111.4
       },
       "score": {
         "velocity": 18,
@@ -2595,73 +2645,6 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 62
-      }
-    },
-    {
-      "id": "usebruno/bruno#10157",
-      "repo": "usebruno/bruno",
-      "number": 10157,
-      "title": "PDF iframe in response visualization is blank due to CSP blocking Chromium resources",
-      "url": "https://github.com/usebruno/bruno/issues/10157",
-      "state": "OPEN",
-      "createdAt": "2026-12-08T22:19:38Z",
-      "updatedAt": "2026-12-14T12:41:04Z",
-      "labels": [
-        "bug",
-        "status-new"
-      ],
-      "commentsCount": 2,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [x] Slowing me down but I'm able to continue working. - [ ] Annoy...",
-      "preCheck": {
-        "verdict": "claimed",
-        "reasons": [
-          "Active claim comment by @Roshithapendela: \"I am interested to work on this issue , Could you please assign it to me?\""
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `status-new`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [
-          {
-            "author": "Roshithapendela",
-            "createdAt": "2026-12-14T11:40:04Z",
-            "excerpt": "I am interested to work on this issue , Could you please assign it to me?",
-            "url": "https://github.com/usebruno/bruno/issues/10157#issuecomment-7697540254"
-          }
-        ],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:19Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 13,
-        "recentSampleSize": 20,
-        "medianMergeHours": 5.4
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 26,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 96
       }
     },
     {
@@ -2724,12 +2707,12 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:13Z"
+        "inspectedAt": "2026-12-17T12:48:21Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 1.0
+        "medianMergeHours": 1.8
       },
       "score": {
         "velocity": 30,
@@ -2737,136 +2720,6 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 86
-      }
-    },
-    {
-      "id": "usebruno/bruno#10286",
-      "repo": "usebruno/bruno",
-      "number": 10286,
-      "title": "Operations with multiple tags only appear in the first tag's folder",
-      "url": "https://github.com/usebruno/bruno/issues/10286",
-      "state": "OPEN",
-      "createdAt": "2026-12-16T13:12:02Z",
-      "updatedAt": "2026-12-16T13:43:06Z",
-      "labels": [
-        "bug",
-        "status-new"
-      ],
-      "commentsCount": 1,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [x] Making Bruno unusable for me. - [ ] Slowing me down but I'm able to continue working. - [x] Annoy...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `status-new` (issue_triage)",
-          "Issue carries gating/triage label `status-new`"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `status-new`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:18Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 13,
-        "recentSampleSize": 20,
-        "medianMergeHours": 5.4
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 26,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 96
-      }
-    },
-    {
-      "id": "apache/hop#9985",
-      "repo": "apache/hop",
-      "number": 9985,
-      "title": "[Bug]: [Hop-Web] Git perspective: commit graph not rendered",
-      "url": "https://github.com/apache/hop/issues/9985",
-      "state": "OPEN",
-      "createdAt": "2026-12-14T09:30:04Z",
-      "updatedAt": "2026-12-14T09:36:55Z",
-      "labels": [
-        "awaiting triage",
-        "P3",
-        "Hop Web"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "2.20 21 Docker Hello, In Hop-Web 2.20, the Git perspective lists the commits, but the \"Graph\" column is blank (no branch lines, branch names or tags). It displays correctly in Hop ...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `awaiting triage` (issue_triage)",
-          "Issue carries gating/triage label `awaiting triage`"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1570,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            },
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `awaiting triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:19Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 1.0
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 22,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 90
       }
     },
     {
@@ -2915,7 +2768,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:16Z"
+        "inspectedAt": "2026-12-17T12:48:18Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2976,7 +2829,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:16Z"
+        "inspectedAt": "2026-12-17T12:48:18Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2989,6 +2842,67 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 86
+      }
+    },
+    {
+      "id": "usebruno/bruno#10300",
+      "repo": "usebruno/bruno",
+      "number": 10300,
+      "title": "Clearer environment markers in UI",
+      "url": "https://github.com/usebruno/bruno/issues/10300",
+      "state": "OPEN",
+      "createdAt": "2026-12-17T09:24:49Z",
+      "updatedAt": "2026-12-17T09:24:49Z",
+      "labels": [
+        "enhancement",
+        "status-new"
+      ],
+      "commentsCount": 0,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [ ] Is something I've ...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `status-new` (issue_triage)",
+          "Issue carries gating/triage label `status-new`"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48901,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `status-new`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-17T12:48:20Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 13,
+        "recentSampleSize": 20,
+        "medianMergeHours": 5.4
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 14,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 84
       }
     },
     {
@@ -3045,77 +2959,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:19Z"
+        "inspectedAt": "2026-12-17T12:48:21Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 1.0
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 14,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 82
-      }
-    },
-    {
-      "id": "apache/hop#8710",
-      "repo": "apache/hop",
-      "number": 8710,
-      "title": "Umbrella: Relational database connection & database plugin issues",
-      "url": "https://github.com/apache/hop/issues/8710",
-      "state": "OPEN",
-      "createdAt": "2026-09-30T15:49:49Z",
-      "updatedAt": "2026-12-09T07:05:51Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "This umbrella issue groups the open issues related to **Relational database connections, database types (dialects/drivers) and DB cache** so they can be reviewed, prioritized and f...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue is an umbrella or tracking ticket rather than a standalone PR (issue_triage)",
-          "Issue is an umbrella or tracking ticket rather than a standalone PR"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1570,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            },
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue is an umbrella or tracking ticket rather than a standalone PR",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:19Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 1.0
+        "medianMergeHours": 1.8
       },
       "score": {
         "velocity": 30,
@@ -3179,12 +3028,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:19Z"
+        "inspectedAt": "2026-12-17T12:48:15Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 1.0
+        "medianMergeHours": 1.8
       },
       "score": {
         "velocity": 30,
@@ -3240,7 +3089,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:16Z"
+        "inspectedAt": "2026-12-17T12:48:18Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -3302,7 +3151,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:16Z"
+        "inspectedAt": "2026-12-17T12:48:18Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -3315,6 +3164,140 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 82
+      }
+    },
+    {
+      "id": "apache/hop#9860",
+      "repo": "apache/hop",
+      "number": 9860,
+      "title": "[Feature Request]: Changing the bottom bar icons and metrics",
+      "url": "https://github.com/apache/hop/issues/9860",
+      "state": "OPEN",
+      "createdAt": "2026-12-03T15:48:07Z",
+      "updatedAt": "2026-12-03T15:49:36Z",
+      "labels": [
+        "awaiting triage",
+        "P3",
+        "Hop Gui"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "I am initiating a proposal to discuss with the community the possibility of changing the icons at the bottom of the sidebar. The two current ones look very similar to each other, a...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `awaiting triage` (issue_triage)",
+          "Issue carries gating/triage label `awaiting triage`"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1570,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            },
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `awaiting triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-17T12:48:15Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 1.8
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 12,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 80
+      }
+    },
+    {
+      "id": "apache/hop#8710",
+      "repo": "apache/hop",
+      "number": 8710,
+      "title": "Umbrella: Relational database connection & database plugin issues",
+      "url": "https://github.com/apache/hop/issues/8710",
+      "state": "OPEN",
+      "createdAt": "2026-09-30T15:49:49Z",
+      "updatedAt": "2026-12-09T07:05:51Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "This umbrella issue groups the open issues related to **Relational database connections, database types (dialects/drivers) and DB cache** so they can be reviewed, prioritized and f...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue is an umbrella or tracking ticket rather than a standalone PR (issue_triage)",
+          "Issue is an umbrella or tracking ticket rather than a standalone PR"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1570,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            },
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue is an umbrella or tracking ticket rather than a standalone PR",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-17T12:48:16Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 1.8
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 12,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 80
       }
     },
     {
@@ -3371,12 +3354,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T05:34:19Z"
+        "inspectedAt": "2026-12-17T12:48:20Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 1.0
+        "medianMergeHours": 1.8
       },
       "score": {
         "velocity": 30,
@@ -3394,20 +3377,19 @@
       "title": "GH-1603: Make POS tag separator char configurable in the CLI",
       "url": "https://github.com/apache/opennlp/pull/1710",
       "isDraft": false,
-      "updatedAt": "2026-12-13T07:16:25Z",
-      "headRefOid": "879603c43d37f90d3d5bd60c1fd85602d3759564",
+      "updatedAt": "2026-12-17T09:58:48Z",
+      "headRefOid": "9240e55652c59b53ffbb53a18bd8bef4828bab0a",
       "mergeable": "MERGEABLE",
-      "mergeStateStatus": "BLOCKED",
-      "reviewDecision": "CHANGES_REQUESTED",
+      "mergeStateStatus": "CLEAN",
+      "reviewDecision": "APPROVED",
       "category": "needs_action",
       "actionReasons": [
-        "11 unresolved review threads",
-        "Changes requested in maintainer review"
+        "1 unresolved review thread"
       ],
-      "unresolvedThreads": 11,
+      "unresolvedThreads": 1,
       "failingChecks": [],
       "actionRequiredWorkflows": [],
-      "passingChecksCount": 10
+      "passingChecksCount": 12
     },
     {
       "repo": "nejib1/Free-LLM",
@@ -3506,8 +3488,8 @@
       "isDraft": false,
       "updatedAt": "2026-11-27T08:02:15Z",
       "headRefOid": "0a08cf6e8a3bef9a6519f26fb8ee1aee17d8848f",
-      "mergeable": "UNKNOWN",
-      "mergeStateStatus": "UNKNOWN",
+      "mergeable": "MERGEABLE",
+      "mergeStateStatus": "BLOCKED",
       "reviewDecision": null,
       "category": "waiting",
       "actionReasons": [
