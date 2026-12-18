@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T21:57:51Z",
+  "generatedAt": "2026-12-18T04:58:43Z",
   "author": "pvnpll",
   "watchlist": [
     "apache/hop",
@@ -13,13 +13,65 @@
     "nejib1/Free-LLM"
   ],
   "summary": {
-    "readyCount": 12,
-    "filteredCount": 36,
+    "readyCount": 13,
+    "filteredCount": 35,
     "openPrsCount": 5,
-    "needsActionPrsCount": 3,
+    "needsActionPrsCount": 2,
     "mergedExportCount": 7
   },
   "readyIssues": [
+    {
+      "id": "usebruno/bruno#10309",
+      "repo": "usebruno/bruno",
+      "number": 10309,
+      "title": "bru.visualize() output is hidden for SSE responses after the stream closes",
+      "url": "https://github.com/usebruno/bruno/issues/10309",
+      "state": "OPEN",
+      "createdAt": "2026-12-18T03:28:56Z",
+      "updatedAt": "2026-12-18T03:28:56Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "When an HTTP request returns a Server-Sent Events (SSE) response (`Content-Type: text/event-stream`), Bruno does not display the **Visualize** tab, even after the stream has comple...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Zero active claims across 0 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48899,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-18T04:58:41Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 13,
+        "recentSampleSize": 20,
+        "medianMergeHours": 5.4
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 92
+      }
+    },
     {
       "id": "apache/hop#9532",
       "repo": "apache/hop",
@@ -69,7 +121,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:50Z"
+        "inspectedAt": "2026-12-18T04:58:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -111,7 +163,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48899,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -124,7 +176,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:49Z"
+        "inspectedAt": "2026-12-18T04:58:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -189,7 +241,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:50Z"
+        "inspectedAt": "2026-12-18T04:58:36Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -255,7 +307,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:50Z"
+        "inspectedAt": "2026-12-18T04:58:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -320,7 +372,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:44Z"
+        "inspectedAt": "2026-12-18T04:58:36Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -359,7 +411,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9630,
+          "stars": 9629,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -372,7 +424,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:46Z"
+        "inspectedAt": "2026-12-18T04:58:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -413,7 +465,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9630,
+          "stars": 9629,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -426,7 +478,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:47Z"
+        "inspectedAt": "2026-12-18T04:58:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -468,7 +520,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9630,
+          "stars": 9629,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -481,7 +533,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:47Z"
+        "inspectedAt": "2026-12-18T04:58:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -554,7 +606,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:45Z"
+        "inspectedAt": "2026-12-18T04:58:37Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -628,7 +680,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:45Z"
+        "inspectedAt": "2026-12-18T04:58:37Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -702,7 +754,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:46Z"
+        "inspectedAt": "2026-12-18T04:58:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -775,7 +827,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:45Z"
+        "inspectedAt": "2026-12-18T04:58:37Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -819,7 +871,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48899,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -857,7 +909,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:48Z"
+        "inspectedAt": "2026-12-18T04:58:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -898,7 +950,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9630,
+          "stars": 9629,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -935,7 +987,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:47Z"
+        "inspectedAt": "2026-12-18T04:58:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -972,7 +1024,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48899,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1001,7 +1053,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:48Z"
+        "inspectedAt": "2026-12-18T04:58:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -1038,7 +1090,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48899,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1060,7 +1112,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:49Z"
+        "inspectedAt": "2026-12-18T04:58:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -1100,7 +1152,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48899,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1122,7 +1174,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:48Z"
+        "inspectedAt": "2026-12-18T04:58:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -1164,7 +1216,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48899,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1194,7 +1246,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:49Z"
+        "inspectedAt": "2026-12-18T04:58:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -1234,7 +1286,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9630,
+          "stars": 9629,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1270,7 +1322,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:46Z"
+        "inspectedAt": "2026-12-18T04:58:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1310,7 +1362,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48899,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1339,7 +1391,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:49Z"
+        "inspectedAt": "2026-12-18T04:58:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -1379,7 +1431,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48899,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1401,7 +1453,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:49Z"
+        "inspectedAt": "2026-12-18T04:58:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -1478,7 +1530,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:50Z"
+        "inspectedAt": "2026-12-18T04:58:36Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1501,7 +1553,7 @@
       "url": "https://github.com/apache/jmeter/issues/5823",
       "state": "OPEN",
       "createdAt": "2023-04-27T15:21:52Z",
-      "updatedAt": "2026-12-16T23:43:35Z",
+      "updatedAt": "2026-12-17T22:30:40Z",
       "labels": [],
       "commentsCount": 0,
       "stack": "java",
@@ -1516,7 +1568,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9630,
+          "stars": 9629,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1546,7 +1598,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:46Z"
+        "inspectedAt": "2026-12-18T04:58:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1587,7 +1639,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48899,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1631,7 +1683,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:49Z"
+        "inspectedAt": "2026-12-18T04:58:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -1672,7 +1724,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48899,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1716,69 +1768,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:49Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 13,
-        "recentSampleSize": 20,
-        "medianMergeHours": 5.4
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 14,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 84
-      }
-    },
-    {
-      "id": "usebruno/bruno#5205",
-      "repo": "usebruno/bruno",
-      "number": 5205,
-      "title": "Support for client_assertion and client_assertion_type in OAuth 2.0 Client Credentials Flow",
-      "url": "https://github.com/usebruno/bruno/issues/5205",
-      "state": "OPEN",
-      "createdAt": "2025-07-28T08:00:25Z",
-      "updatedAt": "2026-12-14T17:34:37Z",
-      "labels": [
-        "enhancement",
-        "status-discovery"
-      ],
-      "commentsCount": 3,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] blocks me from using Bruno - [x] would improve my quality of life in Bruno - [ ] is something I've ...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #8051 by @jattsson (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 8051,
-            "title": "feat(oauth2): full set of token-endpoint client authentication methods (RFC 7591 / 7523 / 8705)",
-            "state": "OPEN",
-            "author": "jattsson",
-            "url": "https://github.com/usebruno/bruno/pull/8051",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-17T21:57:49Z"
+        "inspectedAt": "2026-12-18T04:58:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -1818,7 +1808,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9630,
+          "stars": 9629,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1847,7 +1837,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:47Z"
+        "inspectedAt": "2026-12-18T04:58:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1887,7 +1877,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9630,
+          "stars": 9629,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1924,7 +1914,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:47Z"
+        "inspectedAt": "2026-12-18T04:58:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2014,7 +2004,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:50Z"
+        "inspectedAt": "2026-12-18T04:58:37Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -2092,7 +2082,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:45Z"
+        "inspectedAt": "2026-12-18T04:58:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -2187,7 +2177,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:45Z"
+        "inspectedAt": "2026-12-18T04:58:37Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -2222,6 +2212,8 @@
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
+          "Competing open PR #1767 by @dependabot (pr_number_reference)",
+          "Competing open PR #1765 by @dependabot (pr_number_reference)",
           "Competing open PR #1472 by @krickert (timeline_cross_reference)"
         ],
         "policy": {
@@ -2256,6 +2248,22 @@
         "claimSignals": [],
         "competingPrs": [
           {
+            "number": 1767,
+            "title": "Bump org.apache.maven.plugins:maven-failsafe-plugin from 3.6.1 to 3.7.0",
+            "state": "OPEN",
+            "author": "dependabot",
+            "url": "https://github.com/apache/opennlp/pull/1767",
+            "source": "pr_number_reference"
+          },
+          {
+            "number": 1765,
+            "title": "[2.x]: Bump org.apache.maven.plugins:maven-failsafe-plugin from 3.6.1 to 3.7.0",
+            "state": "OPEN",
+            "author": "dependabot",
+            "url": "https://github.com/apache/opennlp/pull/1765",
+            "source": "pr_number_reference"
+          },
+          {
             "number": 1472,
             "title": "GH-1471: Bound the direct memory and concurrency of SentenceVectorsDL",
             "state": "OPEN",
@@ -2264,7 +2272,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:51Z"
+        "inspectedAt": "2026-12-18T04:58:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -2342,7 +2350,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:45Z"
+        "inspectedAt": "2026-12-18T04:58:37Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -2420,7 +2428,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:45Z"
+        "inspectedAt": "2026-12-18T04:58:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -2498,7 +2506,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:45Z"
+        "inspectedAt": "2026-12-18T04:58:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -2577,7 +2585,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-17T21:57:45Z"
+        "inspectedAt": "2026-12-18T04:58:37Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -2652,7 +2660,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:50Z"
+        "inspectedAt": "2026-12-18T04:58:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2693,7 +2701,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9630,
+          "stars": 9629,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2713,7 +2721,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:47Z"
+        "inspectedAt": "2026-12-18T04:58:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2754,7 +2762,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9630,
+          "stars": 9629,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2774,7 +2782,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:47Z"
+        "inspectedAt": "2026-12-18T04:58:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2843,7 +2851,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:50Z"
+        "inspectedAt": "2026-12-18T04:58:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2884,7 +2892,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48898,
+          "stars": 48899,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2904,7 +2912,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:49Z"
+        "inspectedAt": "2026-12-18T04:58:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -2973,7 +2981,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:44Z"
+        "inspectedAt": "2026-12-18T04:58:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3042,7 +3050,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:50Z"
+        "inspectedAt": "2026-12-18T04:58:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3083,7 +3091,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9630,
+          "stars": 9629,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -3103,7 +3111,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:47Z"
+        "inspectedAt": "2026-12-18T04:58:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -3145,7 +3153,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9630,
+          "stars": 9629,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -3165,7 +3173,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:47Z"
+        "inspectedAt": "2026-12-18T04:58:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -3234,7 +3242,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:50Z"
+        "inspectedAt": "2026-12-18T04:58:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3299,7 +3307,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:44Z"
+        "inspectedAt": "2026-12-18T04:58:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3368,7 +3376,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-17T21:57:50Z"
+        "inspectedAt": "2026-12-18T04:58:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3385,26 +3393,6 @@
     }
   ],
   "watchtower": [
-    {
-      "repo": "nejib1/Free-LLM",
-      "number": 67,
-      "title": "data(axforge): update vision support and add 6 free chat models (#66)",
-      "url": "https://github.com/nejib1/Free-LLM/pull/67",
-      "isDraft": false,
-      "updatedAt": "2026-12-11T21:40:30Z",
-      "headRefOid": "a6b126a618dc6d9062904aae6f861a55553882d7",
-      "mergeable": "CONFLICTING",
-      "mergeStateStatus": "DIRTY",
-      "reviewDecision": null,
-      "category": "needs_action",
-      "actionReasons": [
-        "Merge conflicts detected against base branch"
-      ],
-      "unresolvedThreads": 0,
-      "failingChecks": [],
-      "actionRequiredWorkflows": [],
-      "passingChecksCount": 0
-    },
     {
       "repo": "usebruno/bruno",
       "number": 10089,
@@ -3453,6 +3441,26 @@
       "failingChecks": [],
       "actionRequiredWorkflows": [],
       "passingChecksCount": 9
+    },
+    {
+      "repo": "nejib1/Free-LLM",
+      "number": 67,
+      "title": "data(axforge): update vision support and add 6 free chat models (#66)",
+      "url": "https://github.com/nejib1/Free-LLM/pull/67",
+      "isDraft": false,
+      "updatedAt": "2026-12-11T21:40:30Z",
+      "headRefOid": "a6b126a618dc6d9062904aae6f861a55553882d7",
+      "mergeable": "UNKNOWN",
+      "mergeStateStatus": "UNKNOWN",
+      "reviewDecision": null,
+      "category": "waiting",
+      "actionReasons": [
+        "Awaiting maintainer review"
+      ],
+      "unresolvedThreads": 0,
+      "failingChecks": [],
+      "actionRequiredWorkflows": [],
+      "passingChecksCount": 0
     },
     {
       "repo": "pgjdbc/pgjdbc",
