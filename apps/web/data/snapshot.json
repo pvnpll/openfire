@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:50:15Z",
+  "generatedAt": "2026-12-19T16:54:19Z",
   "author": "pvnpll",
   "watchlist": [
     "apache/hop",
@@ -13,8 +13,8 @@
     "nejib1/Free-LLM"
   ],
   "summary": {
-    "readyCount": 8,
-    "filteredCount": 40,
+    "readyCount": 7,
+    "filteredCount": 41,
     "openPrsCount": 5,
     "needsActionPrsCount": 3,
     "mergedExportCount": 7
@@ -69,12 +69,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:14Z"
+        "inspectedAt": "2026-12-19T16:54:19Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 5.0
+        "medianMergeHours": 2.1
       },
       "score": {
         "velocity": 30,
@@ -121,7 +121,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:10Z"
+        "inspectedAt": "2026-12-19T16:54:16Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -175,7 +175,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:10Z"
+        "inspectedAt": "2026-12-19T16:54:16Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -184,10 +184,10 @@
       },
       "score": {
         "velocity": 26,
-        "actionability": 18,
+        "actionability": 16,
         "repoHealth": 20,
         "stackFit": 20,
-        "total": 84
+        "total": 82
       }
     },
     {
@@ -230,7 +230,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:11Z"
+        "inspectedAt": "2026-12-19T16:54:16Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -303,7 +303,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:08Z"
+        "inspectedAt": "2026-12-19T16:54:15Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -316,77 +316,6 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 71
-      }
-    },
-    {
-      "id": "apache/opennlp#1779",
-      "repo": "apache/opennlp",
-      "number": 1779,
-      "title": "Use the model language when a sentence model omits EOS metadata",
-      "url": "https://github.com/apache/opennlp/issues/1779",
-      "state": "OPEN",
-      "createdAt": "2026-12-19T04:46:37Z",
-      "updatedAt": "2026-12-19T04:46:37Z",
-      "labels": [
-        "component: sentence detector"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "When a loaded model has no `eosCharacters` entry (or an empty one), `SentenceDetectorFactory` passes its raw `languageCode` field to the scanner and context-generator factories. Th...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Advisory: Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-          "Advisory: Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-          "Zero active claims across 0 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "apache/opennlp",
-          "url": "https://github.com/apache/opennlp",
-          "stars": 1608,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "ai_disclosure_notice",
-              "blocking": false,
-              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-              "source": "AGENTS.md"
-            },
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "AGENTS.md"
-            }
-          ],
-          "notes": [
-            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:14Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 6,
-        "recentSampleSize": 6,
-        "medianMergeHours": 144.7
-      },
-      "score": {
-        "velocity": 13,
-        "actionability": 18,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 69
       }
     },
     {
@@ -445,7 +374,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:14Z"
+        "inspectedAt": "2026-12-19T16:54:14Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -519,7 +448,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:09Z"
+        "inspectedAt": "2026-12-19T16:54:15Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -599,7 +528,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:10Z"
+        "inspectedAt": "2026-12-19T16:54:16Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -641,7 +570,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48918,
+          "stars": 48920,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -679,7 +608,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:12Z"
+        "inspectedAt": "2026-12-19T16:54:18Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -755,7 +684,66 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:10Z"
+        "inspectedAt": "2026-12-19T16:54:16Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 20,
+        "medianMergeHours": 30.2
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 88
+      }
+    },
+    {
+      "id": "apache/jmeter#6896",
+      "repo": "apache/jmeter",
+      "number": 6896,
+      "title": "Regression on master: CSV Data Set keeps the UTF-8 BOM when File encoding is set",
+      "url": "https://github.com/apache/jmeter/issues/6896",
+      "state": "OPEN",
+      "createdAt": "2026-12-01T10:43:43Z",
+      "updatedAt": "2026-12-19T16:17:38Z",
+      "labels": [],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "A UTF-8 byte order mark (BOM) at the start of a CSV file is skipped, as in JMeter 5.6.3. Excel adds one when you save as \"CSV UTF-8\". With **File encoding** set to `UTF-8`, the BOM...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #6898 by @pvnpll (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9631,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 6898,
+            "title": "Fix FileServer skipping BOM when file encoding is set",
+            "state": "OPEN",
+            "author": "pvnpll",
+            "url": "https://github.com/apache/jmeter/pull/6898",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-19T16:54:16Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -792,7 +780,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48918,
+          "stars": 48920,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -822,7 +810,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:12Z"
+        "inspectedAt": "2026-12-19T16:54:18Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -862,7 +850,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48918,
+          "stars": 48920,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -891,7 +879,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:12Z"
+        "inspectedAt": "2026-12-19T16:54:18Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -928,7 +916,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48918,
+          "stars": 48920,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -950,7 +938,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:13Z"
+        "inspectedAt": "2026-12-19T16:54:19Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -990,7 +978,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48918,
+          "stars": 48920,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1012,7 +1000,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:13Z"
+        "inspectedAt": "2026-12-19T16:54:18Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1035,7 +1023,7 @@
       "url": "https://github.com/apache/jmeter/issues/5823",
       "state": "OPEN",
       "createdAt": "2023-04-27T15:21:52Z",
-      "updatedAt": "2026-12-19T03:16:16Z",
+      "updatedAt": "2026-12-19T11:50:58Z",
       "labels": [],
       "commentsCount": 0,
       "stack": "java",
@@ -1080,7 +1068,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:10Z"
+        "inspectedAt": "2026-12-19T16:54:16Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1118,7 +1106,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48918,
+          "stars": 48920,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1156,7 +1144,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:12Z"
+        "inspectedAt": "2026-12-19T16:54:18Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1196,7 +1184,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48918,
+          "stars": 48920,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1225,7 +1213,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:13Z"
+        "inspectedAt": "2026-12-19T16:54:19Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1265,7 +1253,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48918,
+          "stars": 48920,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1287,7 +1275,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:13Z"
+        "inspectedAt": "2026-12-19T16:54:19Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1358,12 +1346,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:14Z"
+        "inspectedAt": "2026-12-19T16:54:19Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 5.0
+        "medianMergeHours": 2.1
       },
       "score": {
         "velocity": 30,
@@ -1398,7 +1386,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48918,
+          "stars": 48920,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1427,92 +1415,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:13Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 20,
-        "medianMergeHours": 24.4
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 14,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 80
-      }
-    },
-    {
-      "id": "usebruno/bruno#10232",
-      "repo": "usebruno/bruno",
-      "number": 10232,
-      "title": "[Mock Server] Generate and save examples automatically when creating a new server",
-      "url": "https://github.com/usebruno/bruno/issues/10232",
-      "state": "OPEN",
-      "createdAt": "2026-12-14T09:02:09Z",
-      "updatedAt": "2026-12-15T11:10:27Z",
-      "labels": [
-        "enhancement",
-        "status-new"
-      ],
-      "commentsCount": 1,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [ ] Is something I've ...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10265 by @rohitkumar329 (timeline_cross_reference)",
-          "Competing open PR #10234 by @getharshit (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48918,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `status-new`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [
-          {
-            "author": "rohitkumar329",
-            "createdAt": "2026-12-15T11:10:27Z",
-            "excerpt": "Hi! I'd like to work on this feature. I checked the related PR #10234 and understand that it only adds the empty-examples warning, while this issue covers autom...",
-            "url": "https://github.com/usebruno/bruno/issues/10232#issuecomment-7732849052"
-          }
-        ],
-        "competingPrs": [
-          {
-            "number": 10265,
-            "title": "feat: generate mock server examples from selected requests",
-            "state": "OPEN",
-            "author": "rohitkumar329",
-            "url": "https://github.com/usebruno/bruno/pull/10265",
-            "source": "timeline_cross_reference"
-          },
-          {
-            "number": 10234,
-            "title": "feat(mock-server): warn when a collection has no saved examples",
-            "state": "OPEN",
-            "author": "getharshit",
-            "url": "https://github.com/usebruno/bruno/pull/10234",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-19T11:50:13Z"
+        "inspectedAt": "2026-12-19T16:54:18Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1554,7 +1457,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48918,
+          "stars": 48920,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1606,7 +1509,76 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:12Z"
+        "inspectedAt": "2026-12-19T16:54:18Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 20,
+        "medianMergeHours": 24.4
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 14,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 80
+      }
+    },
+    {
+      "id": "usebruno/bruno#9535",
+      "repo": "usebruno/bruno",
+      "number": 9535,
+      "title": "Collection Runner: Edit BRU tags on without complete reset",
+      "url": "https://github.com/usebruno/bruno/issues/9535",
+      "state": "OPEN",
+      "createdAt": "2026-10-13T14:31:53Z",
+      "updatedAt": "2026-12-19T12:37:44Z",
+      "labels": [
+        "enhancement",
+        "status-new"
+      ],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [ ] Is something I've ...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10329 by @ritzykey (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48920,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `status-new`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10329,
+            "title": "feat(runner): accept comma-separated include and exclude tags",
+            "state": "OPEN",
+            "author": "ritzykey",
+            "url": "https://github.com/usebruno/bruno/pull/10329",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-19T16:54:18Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1646,7 +1618,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48918,
+          "stars": 48920,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1668,7 +1640,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:12Z"
+        "inspectedAt": "2026-12-19T16:54:18Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1681,75 +1653,6 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 80
-      }
-    },
-    {
-      "id": "apache/jmeter#6499",
-      "repo": "apache/jmeter",
-      "number": 6499,
-      "title": "What’s the best way to get the latest JMeter version immediately after release?",
-      "url": "https://github.com/apache/jmeter/issues/6499",
-      "state": "OPEN",
-      "createdAt": "2025-09-03T01:57:42Z",
-      "updatedAt": "2026-12-05T23:50:58Z",
-      "labels": [
-        "to-triage",
-        "documentation"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "https://jmeter.apache.org/changes.html What’s the best way to get the latest JMeter version immediately after release?",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #6502 by @ShirleyRex (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9631,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `to-triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 6502,
-            "title": "Docs: clarify how to always get the latest JMeter version",
-            "state": "OPEN",
-            "author": "ShirleyRex",
-            "url": "https://github.com/apache/jmeter/pull/6502",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-19T11:50:11Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 17,
-        "recentSampleSize": 20,
-        "medianMergeHours": 30.2
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 12,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 78
       }
     },
     {
@@ -1814,7 +1717,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:10Z"
+        "inspectedAt": "2026-12-19T16:54:16Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1908,7 +1811,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:14Z"
+        "inspectedAt": "2026-12-19T16:54:14Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -2065,7 +1968,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:14Z"
+        "inspectedAt": "2026-12-19T16:54:14Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -2078,6 +1981,82 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 73
+      }
+    },
+    {
+      "id": "apache/opennlp#1779",
+      "repo": "apache/opennlp",
+      "number": 1779,
+      "title": "Use the model language when a sentence model omits EOS metadata",
+      "url": "https://github.com/apache/opennlp/issues/1779",
+      "state": "OPEN",
+      "createdAt": "2026-12-19T04:46:37Z",
+      "updatedAt": "2026-12-19T04:46:37Z",
+      "labels": [
+        "component: sentence detector"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "When a loaded model has no `eosCharacters` entry (or an empty one), `SentenceDetectorFactory` passes its raw `languageCode` field to the scanner and context-generator factories. Th...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #1781 by @DarkCreative1 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/opennlp",
+          "url": "https://github.com/apache/opennlp",
+          "stars": 1608,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "ai_disclosure_notice",
+              "blocking": false,
+              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+              "source": "AGENTS.md"
+            },
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "AGENTS.md"
+            }
+          ],
+          "notes": [
+            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 1781,
+            "title": "GH-1779: Use the model language when a sentence model omits EOS metadata",
+            "state": "OPEN",
+            "author": "DarkCreative1",
+            "url": "https://github.com/apache/opennlp/pull/1781",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-19T16:54:14Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 6,
+        "recentSampleSize": 6,
+        "medianMergeHours": 144.7
+      },
+      "score": {
+        "velocity": 13,
+        "actionability": 18,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 69
       }
     },
     {
@@ -2155,7 +2134,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:08Z"
+        "inspectedAt": "2026-12-19T16:54:15Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -2233,7 +2212,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:09Z"
+        "inspectedAt": "2026-12-19T16:54:15Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -2328,7 +2307,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:09Z"
+        "inspectedAt": "2026-12-19T16:54:15Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -2423,7 +2402,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:08Z"
+        "inspectedAt": "2026-12-19T16:54:14Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -2501,7 +2480,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:09Z"
+        "inspectedAt": "2026-12-19T16:54:15Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -2580,7 +2559,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T11:50:09Z"
+        "inspectedAt": "2026-12-19T16:54:14Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -2655,12 +2634,12 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:14Z"
+        "inspectedAt": "2026-12-19T16:54:14Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 5.0
+        "medianMergeHours": 2.1
       },
       "score": {
         "velocity": 30,
@@ -2727,81 +2706,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:15Z"
+        "inspectedAt": "2026-12-19T16:54:19Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 5.0
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 18,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 86
-      }
-    },
-    {
-      "id": "apache/hop#9587",
-      "repo": "apache/hop",
-      "number": 9587,
-      "title": "[Feature Request]: Add batch sequence retrieval support to the Add Sequence transform",
-      "url": "https://github.com/apache/hop/issues/9587",
-      "state": "OPEN",
-      "createdAt": "2026-11-19T19:26:35Z",
-      "updatedAt": "2026-11-19T21:28:13Z",
-      "labels": [
-        "awaiting triage",
-        "P3",
-        "Transforms"
-      ],
-      "commentsCount": 3,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "The existing **Add Sequence** transform supports database sequences, but currently retrieves one sequence value for each input row. For large pipelines, this results in many indivi...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `awaiting triage` (issue_triage)",
-          "Issue carries gating/triage label `awaiting triage`"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1571,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            },
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `awaiting triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:14Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 5.0
+        "medianMergeHours": 2.1
       },
       "score": {
         "velocity": 30,
@@ -2857,7 +2767,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:10Z"
+        "inspectedAt": "2026-12-19T16:54:17Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2918,7 +2828,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:10Z"
+        "inspectedAt": "2026-12-19T16:54:16Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2987,12 +2897,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:13Z"
+        "inspectedAt": "2026-12-19T16:54:19Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 5.0
+        "medianMergeHours": 2.1
       },
       "score": {
         "velocity": 30,
@@ -3000,6 +2910,75 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 84
+      }
+    },
+    {
+      "id": "apache/hop#10113",
+      "repo": "apache/hop",
+      "number": 10113,
+      "title": "[Bug]: Table Output doesn't drop and recreate a table",
+      "url": "https://github.com/apache/hop/issues/10113",
+      "state": "OPEN",
+      "createdAt": "2026-12-19T15:45:46Z",
+      "updatedAt": "2026-12-19T15:56:22Z",
+      "labels": [
+        "awaiting triage",
+        "P2",
+        "Hop Run"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "2.19 21.0.13.1 Linux We have pipelines that write data to staging tables. To make this flexible, we use DDL Options automatically update table structure en always drop and recreate...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `awaiting triage` (issue_triage)",
+          "Issue carries gating/triage label `awaiting triage`"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1571,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            },
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `awaiting triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-19T16:54:14Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 2.1
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 14,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 82
       }
     },
     {
@@ -3056,12 +3035,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:08Z"
+        "inspectedAt": "2026-12-19T16:54:19Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 5.0
+        "medianMergeHours": 2.1
       },
       "score": {
         "velocity": 30,
@@ -3125,12 +3104,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:13Z"
+        "inspectedAt": "2026-12-19T16:54:19Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 5.0
+        "medianMergeHours": 2.1
       },
       "score": {
         "velocity": 30,
@@ -3194,12 +3173,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:13Z"
+        "inspectedAt": "2026-12-19T16:54:14Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 5.0
+        "medianMergeHours": 2.1
       },
       "score": {
         "velocity": 30,
@@ -3255,7 +3234,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:10Z"
+        "inspectedAt": "2026-12-19T16:54:16Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -3317,7 +3296,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:11Z"
+        "inspectedAt": "2026-12-19T16:54:17Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -3386,12 +3365,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:08Z"
+        "inspectedAt": "2026-12-19T16:54:19Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 5.0
+        "medianMergeHours": 2.1
       },
       "score": {
         "velocity": 30,
@@ -3451,12 +3430,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:14Z"
+        "inspectedAt": "2026-12-19T16:54:14Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 5.0
+        "medianMergeHours": 2.1
       },
       "score": {
         "velocity": 30,
@@ -3520,12 +3499,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T11:50:08Z"
+        "inspectedAt": "2026-12-19T16:54:19Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 5.0
+        "medianMergeHours": 2.1
       },
       "score": {
         "velocity": 30,
@@ -3565,11 +3544,12 @@
       "isDraft": false,
       "updatedAt": "2026-12-07T10:29:21Z",
       "headRefOid": "415eba5dbbde69447d41f1da6eb85caaa07d2f31",
-      "mergeable": "UNKNOWN",
-      "mergeStateStatus": "UNKNOWN",
+      "mergeable": "CONFLICTING",
+      "mergeStateStatus": "DIRTY",
       "reviewDecision": null,
       "category": "needs_action",
       "actionReasons": [
+        "Merge conflicts detected against base branch",
         "1 unresolved review thread",
         "1 failing CI check(s): security/snyk (Bruno)"
       ],
@@ -3613,8 +3593,8 @@
       "isDraft": false,
       "updatedAt": "2026-12-05T11:56:22Z",
       "headRefOid": "6500a5b18d24ddea78df492bc3f338ae3900e75f",
-      "mergeable": "UNKNOWN",
-      "mergeStateStatus": "UNKNOWN",
+      "mergeable": "MERGEABLE",
+      "mergeStateStatus": "CLEAN",
       "reviewDecision": null,
       "category": "waiting",
       "actionReasons": [
@@ -3633,8 +3613,8 @@
       "isDraft": false,
       "updatedAt": "2026-11-27T08:02:15Z",
       "headRefOid": "0a08cf6e8a3bef9a6519f26fb8ee1aee17d8848f",
-      "mergeable": "UNKNOWN",
-      "mergeStateStatus": "UNKNOWN",
+      "mergeable": "MERGEABLE",
+      "mergeStateStatus": "BLOCKED",
       "reviewDecision": null,
       "category": "waiting",
       "actionReasons": [
