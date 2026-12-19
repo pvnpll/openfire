@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T16:54:19Z",
+  "generatedAt": "2026-12-19T21:08:32Z",
   "author": "pvnpll",
   "watchlist": [
     "apache/hop",
@@ -13,8 +13,8 @@
     "nejib1/Free-LLM"
   ],
   "summary": {
-    "readyCount": 7,
-    "filteredCount": 41,
+    "readyCount": 8,
+    "filteredCount": 40,
     "openPrsCount": 5,
     "needsActionPrsCount": 3,
     "mergedExportCount": 7
@@ -69,17 +69,69 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:19Z"
+        "inspectedAt": "2026-12-19T21:08:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 2.1
+        "medianMergeHours": 2.8
       },
       "score": {
         "velocity": 30,
         "actionability": 20,
         "repoHealth": 18,
+        "stackFit": 20,
+        "total": 88
+      }
+    },
+    {
+      "id": "usebruno/bruno#10333",
+      "repo": "usebruno/bruno",
+      "number": 10333,
+      "title": "Postman export writes an empty body for requests with a File body",
+      "url": "https://github.com/usebruno/bruno/issues/10333",
+      "state": "OPEN",
+      "createdAt": "2026-12-19T20:32:57Z",
+      "updatedAt": "2026-12-19T20:32:57Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [x] Slowing me down but I'm able to continue working. - [ ] Annoy...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Zero active claims across 0 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48919,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-19T21:08:31Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 20,
+        "medianMergeHours": 24.4
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 22,
+        "repoHealth": 20,
         "stackFit": 20,
         "total": 88
       }
@@ -121,7 +173,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:16Z"
+        "inspectedAt": "2026-12-19T21:08:29Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -175,7 +227,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:16Z"
+        "inspectedAt": "2026-12-19T21:08:29Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -230,7 +282,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:16Z"
+        "inspectedAt": "2026-12-19T21:08:30Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -303,7 +355,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:15Z"
+        "inspectedAt": "2026-12-19T21:08:28Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -374,7 +426,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:14Z"
+        "inspectedAt": "2026-12-19T21:08:28Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -448,7 +500,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:15Z"
+        "inspectedAt": "2026-12-19T21:08:28Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -528,7 +580,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:16Z"
+        "inspectedAt": "2026-12-19T21:08:29Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -570,7 +622,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48920,
+          "stars": 48919,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -608,7 +660,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:18Z"
+        "inspectedAt": "2026-12-19T21:08:31Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -684,7 +736,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:16Z"
+        "inspectedAt": "2026-12-19T21:08:29Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -709,7 +761,7 @@
       "createdAt": "2026-12-01T10:43:43Z",
       "updatedAt": "2026-12-19T16:17:38Z",
       "labels": [],
-      "commentsCount": 1,
+      "commentsCount": 0,
       "stack": "java",
       "inWatchlist": true,
       "reproSummary": "A UTF-8 byte order mark (BOM) at the start of a CSV file is skipped, as in JMeter 5.6.3. Excel adds one when you save as \"CSV UTF-8\". With **File encoding** set to `UTF-8`, the BOM...",
@@ -743,12 +795,71 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:16Z"
+        "inspectedAt": "2026-12-19T21:08:29Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
         "medianMergeHours": 30.2
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 88
+      }
+    },
+    {
+      "id": "usebruno/bruno#10331",
+      "repo": "usebruno/bruno",
+      "number": 10331,
+      "title": "Postman export turns disabled query params into enabled ones",
+      "url": "https://github.com/usebruno/bruno/issues/10331",
+      "state": "OPEN",
+      "createdAt": "2026-12-19T18:45:47Z",
+      "updatedAt": "2026-12-19T18:45:47Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [x] Slowing me down but I'm able to continue working. - [ ] Annoy...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10332 by @emme1t (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48919,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10332,
+            "title": "fix(converters): preserve disabled query parameters in Postman exports",
+            "state": "OPEN",
+            "author": "emme1t",
+            "url": "https://github.com/usebruno/bruno/pull/10332",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-19T21:08:31Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 20,
+        "medianMergeHours": 24.4
       },
       "score": {
         "velocity": 26,
@@ -780,7 +891,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48920,
+          "stars": 48919,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -810,7 +921,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:18Z"
+        "inspectedAt": "2026-12-19T21:08:31Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -850,7 +961,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48920,
+          "stars": 48919,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -879,7 +990,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:18Z"
+        "inspectedAt": "2026-12-19T21:08:31Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -916,7 +1027,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48920,
+          "stars": 48919,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -938,7 +1049,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:19Z"
+        "inspectedAt": "2026-12-19T21:08:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -978,7 +1089,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48920,
+          "stars": 48919,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1000,7 +1111,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:18Z"
+        "inspectedAt": "2026-12-19T21:08:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1068,7 +1179,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:16Z"
+        "inspectedAt": "2026-12-19T21:08:29Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1106,7 +1217,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48920,
+          "stars": 48919,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1144,7 +1255,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:18Z"
+        "inspectedAt": "2026-12-19T21:08:31Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1157,208 +1268,6 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 84
-      }
-    },
-    {
-      "id": "usebruno/bruno#10259",
-      "repo": "usebruno/bruno",
-      "number": 10259,
-      "title": ".gitignore of new collections should allow .env.example",
-      "url": "https://github.com/usebruno/bruno/issues/10259",
-      "state": "OPEN",
-      "createdAt": "2026-12-15T12:58:21Z",
-      "updatedAt": "2026-12-15T13:22:07Z",
-      "labels": [
-        "enhancement",
-        "status-new"
-      ],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [ ] Is something I've ...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10289 by @kminz-saloni (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48920,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `status-new`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10289,
-            "title": "feat(electron): allow .env.example in generated gitignore files",
-            "state": "OPEN",
-            "author": "kminz-saloni",
-            "url": "https://github.com/usebruno/bruno/pull/10289",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-19T16:54:19Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 20,
-        "medianMergeHours": 24.4
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 18,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 84
-      }
-    },
-    {
-      "id": "usebruno/bruno#8093",
-      "repo": "usebruno/bruno",
-      "number": 8093,
-      "title": "feat: native JWT Bearer auth type (HMAC HS256/384/512)",
-      "url": "https://github.com/usebruno/bruno/issues/8093",
-      "state": "OPEN",
-      "createdAt": "2026-05-25T14:42:00Z",
-      "updatedAt": "2026-12-15T14:16:51Z",
-      "labels": [
-        "enhancement",
-        "module-auth"
-      ],
-      "commentsCount": 2,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] blocks me from using Bruno - [x] would improve my quality of life in Bruno - [ ] is something I've ...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #8094 by @AlessandroGoller (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48920,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 8094,
-            "title": "feat: add JWT Bearer auth type",
-            "state": "OPEN",
-            "author": "AlessandroGoller",
-            "url": "https://github.com/usebruno/bruno/pull/8094",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-19T16:54:19Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 20,
-        "medianMergeHours": 24.4
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 18,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 84
-      }
-    },
-    {
-      "id": "apache/hop#7677",
-      "repo": "apache/hop",
-      "number": 7677,
-      "title": "[Bug]: Linux HopRun ignores HOP_EMPTY_STRING_DIFFERS_FROM_NULL=Y while Windows HopRun honors it",
-      "url": "https://github.com/apache/hop/issues/7677",
-      "state": "OPEN",
-      "createdAt": "2026-07-29T12:44:53Z",
-      "updatedAt": "2026-11-24T10:14:51Z",
-      "labels": [
-        "P2",
-        "Hop Run",
-        "Infrastructure"
-      ],
-      "commentsCount": 7,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "2.18.1 21 Linux Environment Apache Hop 2.18.1 Official Docker image (apache/hop:2.18.1) Linux (Docker) Windows 11 Java 21 SQL Server (Microsoft JDBC 13.4.0) Summary When running th...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #9708 by @mattcasters (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1571,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 9708,
-            "title": "Issue #7677 : Honor empty-string setting from the environment",
-            "state": "OPEN",
-            "author": "mattcasters",
-            "url": "https://github.com/apache/hop/pull/9708",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-19T16:54:19Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 2.1
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 12,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 80
       }
     },
     {
@@ -1386,7 +1295,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48920,
+          "stars": 48919,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1415,7 +1324,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:18Z"
+        "inspectedAt": "2026-12-19T21:08:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1457,7 +1366,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48920,
+          "stars": 48919,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1509,7 +1418,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:18Z"
+        "inspectedAt": "2026-12-19T21:08:31Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1549,7 +1458,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48920,
+          "stars": 48919,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1578,7 +1487,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:18Z"
+        "inspectedAt": "2026-12-19T21:08:31Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1618,7 +1527,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48920,
+          "stars": 48919,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1640,7 +1549,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:18Z"
+        "inspectedAt": "2026-12-19T21:08:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1717,7 +1626,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:16Z"
+        "inspectedAt": "2026-12-19T21:08:30Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1811,7 +1720,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:14Z"
+        "inspectedAt": "2026-12-19T21:08:28Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -1968,7 +1877,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:14Z"
+        "inspectedAt": "2026-12-19T21:08:28Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -2044,7 +1953,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:14Z"
+        "inspectedAt": "2026-12-19T21:08:28Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -2134,7 +2043,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:15Z"
+        "inspectedAt": "2026-12-19T21:08:28Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -2212,7 +2121,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:15Z"
+        "inspectedAt": "2026-12-19T21:08:29Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -2307,7 +2216,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:15Z"
+        "inspectedAt": "2026-12-19T21:08:28Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -2402,7 +2311,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:14Z"
+        "inspectedAt": "2026-12-19T21:08:28Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -2480,7 +2389,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:15Z"
+        "inspectedAt": "2026-12-19T21:08:29Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -2559,7 +2468,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-19T16:54:14Z"
+        "inspectedAt": "2026-12-19T21:08:29Z"
       },
       "velocity": {
         "recentExternalMergedCount": 6,
@@ -2634,12 +2543,81 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:14Z"
+        "inspectedAt": "2026-12-19T21:08:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 2.1
+        "medianMergeHours": 2.8
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 18,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 86
+      }
+    },
+    {
+      "id": "apache/hop#10115",
+      "repo": "apache/hop",
+      "number": 10115,
+      "title": "[Task]: Beam: a compact encoding for Hop rows, half the bytes per shuffled row",
+      "url": "https://github.com/apache/hop/issues/10115",
+      "state": "OPEN",
+      "createdAt": "2026-12-19T17:12:38Z",
+      "updatedAt": "2026-12-19T17:13:06Z",
+      "labels": [
+        "awaiting triage",
+        "P2",
+        "Beam"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "`HopRowCoder` wrote every row as its own Java object stream: a stream header, an `int` type and a null flag per value, fixed-width numbers. Every row a runner shuffles, groups or k...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `awaiting triage` (issue_triage)",
+          "Issue carries gating/triage label `awaiting triage`"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1571,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            },
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `awaiting triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-19T21:08:27Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 2.8
       },
       "score": {
         "velocity": 30,
@@ -2706,12 +2684,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:19Z"
+        "inspectedAt": "2026-12-19T21:08:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 2.1
+        "medianMergeHours": 2.8
       },
       "score": {
         "velocity": 30,
@@ -2767,7 +2745,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:17Z"
+        "inspectedAt": "2026-12-19T21:08:30Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2828,7 +2806,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:16Z"
+        "inspectedAt": "2026-12-19T21:08:30Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2897,12 +2875,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:19Z"
+        "inspectedAt": "2026-12-19T21:08:28Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 2.1
+        "medianMergeHours": 2.8
       },
       "score": {
         "velocity": 30,
@@ -2966,12 +2944,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:14Z"
+        "inspectedAt": "2026-12-19T21:08:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 2.1
+        "medianMergeHours": 2.8
       },
       "score": {
         "velocity": 30,
@@ -3035,12 +3013,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:19Z"
+        "inspectedAt": "2026-12-19T21:08:27Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 2.1
+        "medianMergeHours": 2.8
       },
       "score": {
         "velocity": 30,
@@ -3104,12 +3082,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:19Z"
+        "inspectedAt": "2026-12-19T21:08:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 2.1
+        "medianMergeHours": 2.8
       },
       "score": {
         "velocity": 30,
@@ -3173,12 +3151,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:14Z"
+        "inspectedAt": "2026-12-19T21:08:27Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 2.1
+        "medianMergeHours": 2.8
       },
       "score": {
         "velocity": 30,
@@ -3234,7 +3212,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:16Z"
+        "inspectedAt": "2026-12-19T21:08:30Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -3296,7 +3274,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:17Z"
+        "inspectedAt": "2026-12-19T21:08:30Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -3365,12 +3343,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:19Z"
+        "inspectedAt": "2026-12-19T21:08:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 2.1
+        "medianMergeHours": 2.8
       },
       "score": {
         "velocity": 30,
@@ -3430,12 +3408,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:14Z"
+        "inspectedAt": "2026-12-19T21:08:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 2.1
+        "medianMergeHours": 2.8
       },
       "score": {
         "velocity": 30,
@@ -3499,12 +3477,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-19T16:54:19Z"
+        "inspectedAt": "2026-12-19T21:08:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 2.1
+        "medianMergeHours": 2.8
       },
       "score": {
         "velocity": 30,
