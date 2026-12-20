@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T17:09:32Z",
+  "generatedAt": "2026-12-20T21:24:58Z",
   "author": "pvnpll",
   "watchlist": [
     "apache/hop",
@@ -13,8 +13,8 @@
     "nejib1/Free-LLM"
   ],
   "summary": {
-    "readyCount": 9,
-    "filteredCount": 39,
+    "readyCount": 13,
+    "filteredCount": 35,
     "openPrsCount": 5,
     "needsActionPrsCount": 3,
     "mergedExportCount": 7
@@ -69,7 +69,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:32Z"
+        "inspectedAt": "2026-12-20T21:24:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -80,6 +80,162 @@
         "velocity": 30,
         "actionability": 20,
         "repoHealth": 18,
+        "stackFit": 20,
+        "total": 88
+      }
+    },
+    {
+      "id": "usebruno/bruno#10348",
+      "repo": "usebruno/bruno",
+      "number": 10348,
+      "title": "WSDL import to .bru writes \"undefined\" settings, turning off redirects",
+      "url": "https://github.com/usebruno/bruno/issues/10348",
+      "state": "OPEN",
+      "createdAt": "2026-12-20T21:12:52Z",
+      "updatedAt": "2026-12-20T21:12:52Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [x] Slowing me down but I'm able to continue working. - [ ] Annoy...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Zero active claims across 0 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48936,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-20T21:24:56Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 20,
+        "medianMergeHours": 24.4
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 88
+      }
+    },
+    {
+      "id": "usebruno/bruno#10346",
+      "repo": "usebruno/bruno",
+      "number": 10346,
+      "title": "Generated code for a File body sends the file path as text",
+      "url": "https://github.com/usebruno/bruno/issues/10346",
+      "state": "OPEN",
+      "createdAt": "2026-12-20T20:25:53Z",
+      "updatedAt": "2026-12-20T20:25:53Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [x] Slowing me down but I'm able to continue working. - [ ] Annoy...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Zero active claims across 0 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48936,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-20T21:24:56Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 20,
+        "medianMergeHours": 24.4
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 88
+      }
+    },
+    {
+      "id": "usebruno/bruno#10345",
+      "repo": "usebruno/bruno",
+      "number": 10345,
+      "title": "cURL import does not encode --data-urlencode values (+ becomes space, & splits)",
+      "url": "https://github.com/usebruno/bruno/issues/10345",
+      "state": "OPEN",
+      "createdAt": "2026-12-20T18:43:02Z",
+      "updatedAt": "2026-12-20T18:43:02Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [x] Slowing me down but I'm able to continue working. - [ ] Annoy...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Zero active claims across 0 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48936,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-20T21:24:56Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 20,
+        "medianMergeHours": 24.4
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 22,
+        "repoHealth": 20,
         "stackFit": 20,
         "total": 88
       }
@@ -121,7 +277,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:28Z"
+        "inspectedAt": "2026-12-20T21:24:54Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -175,7 +331,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:28Z"
+        "inspectedAt": "2026-12-20T21:24:54Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -216,7 +372,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48932,
+          "stars": 48936,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -229,7 +385,61 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:30Z"
+        "inspectedAt": "2026-12-20T21:24:56Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 20,
+        "medianMergeHours": 24.4
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 14,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 80
+      }
+    },
+    {
+      "id": "usebruno/bruno#1478",
+      "repo": "usebruno/bruno",
+      "number": 1478,
+      "title": "Bug on additive cookie on domain",
+      "url": "https://github.com/usebruno/bruno/issues/1478",
+      "state": "OPEN",
+      "createdAt": "2024-01-30T10:44:17Z",
+      "updatedAt": "2026-12-20T21:13:38Z",
+      "labels": [
+        "module-request"
+      ],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "Hi, is there a way to handle additive cookies on a specific domain? I'm adding a cookie to have xdebug trigger in PHP but as soon as there is another cookie on the domain, my heade...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Zero active claims across 1 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48936,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-20T21:24:56Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -284,7 +494,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:29Z"
+        "inspectedAt": "2026-12-20T21:24:55Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -358,7 +568,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:26Z"
+        "inspectedAt": "2026-12-20T21:24:52Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -431,7 +641,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:27Z"
+        "inspectedAt": "2026-12-20T21:24:52Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -505,7 +715,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:27Z"
+        "inspectedAt": "2026-12-20T21:24:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -578,7 +788,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:27Z"
+        "inspectedAt": "2026-12-20T21:24:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -658,7 +868,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:29Z"
+        "inspectedAt": "2026-12-20T21:24:54Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -700,7 +910,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48932,
+          "stars": 48936,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -738,7 +948,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:31Z"
+        "inspectedAt": "2026-12-20T21:24:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -751,82 +961,6 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 90
-      }
-    },
-    {
-      "id": "apache/jmeter#6960",
-      "repo": "apache/jmeter",
-      "number": 6960,
-      "title": "jsyntaxtextarea.font.family and jsyntaxtextarea.font.size have no effect under Metal, System, and Nimbus look and feels",
-      "url": "https://github.com/apache/jmeter/issues/6960",
-      "state": "OPEN",
-      "createdAt": "2026-12-13T20:35:03Z",
-      "updatedAt": "2026-12-13T21:02:34Z",
-      "labels": [
-        "defect",
-        "to-triage"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "With `jsyntaxtextarea.font.family=Serif` and `jsyntaxtextarea.font.size=20`, the syntax editors (HTTP Request body, JSR223 script, log viewer, and so on) use Serif 20, as [properti...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #6961 by @gtkrish85 (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9634,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `to-triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [
-          {
-            "author": "gtkrish85",
-            "createdAt": "2026-12-13T21:02:34Z",
-            "excerpt": "I'd like to take this one. The default theme applied in getInstance overwrites the font set in the constructor, so the fix should reapply the configured font af...",
-            "url": "https://github.com/apache/jmeter/issues/6960#issuecomment-7680303344"
-          }
-        ],
-        "competingPrs": [
-          {
-            "number": 6961,
-            "title": "Honor jsyntaxtextarea.font.family and jsyntaxtextarea.font.size under…",
-            "state": "OPEN",
-            "author": "gtkrish85",
-            "url": "https://github.com/apache/jmeter/pull/6961",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-20T17:09:28Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 17,
-        "recentSampleSize": 20,
-        "medianMergeHours": 30.2
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 88
       }
     },
     {
@@ -873,7 +1007,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:28Z"
+        "inspectedAt": "2026-12-20T21:24:54Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -910,7 +1044,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48932,
+          "stars": 48936,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -932,7 +1066,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:30Z"
+        "inspectedAt": "2026-12-20T21:24:56Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -969,7 +1103,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48932,
+          "stars": 48936,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -991,7 +1125,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:30Z"
+        "inspectedAt": "2026-12-20T21:24:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1028,7 +1162,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48932,
+          "stars": 48936,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1050,7 +1184,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:30Z"
+        "inspectedAt": "2026-12-20T21:24:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1087,7 +1221,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48932,
+          "stars": 48936,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1109,143 +1243,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:31Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 20,
-        "medianMergeHours": 24.4
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 88
-      }
-    },
-    {
-      "id": "usebruno/bruno#10313",
-      "repo": "usebruno/bruno",
-      "number": 10313,
-      "title": "Importing and loading a large OpenAPI collection freezes the window",
-      "url": "https://github.com/usebruno/bruno/issues/10313",
-      "state": "OPEN",
-      "createdAt": "2026-12-18T12:58:29Z",
-      "updatedAt": "2026-12-18T12:58:29Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues. Related: #10013 (freeze when opening a large collection), #8562 (UI freezes with thousands of requests) and #10226 (the mount walk, one cause...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10315 by @abishek77s (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48932,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10315,
-            "title": "Keep Bruno responsive when importing and loading a large OpenAPI collection",
-            "state": "OPEN",
-            "author": "abishek77s",
-            "url": "https://github.com/usebruno/bruno/pull/10315",
-            "source": "timeline_cross_reference"
-          },
-          {
-            "number": 10225,
-            "title": "perf: keep the UI responsive when importing and loading large collections",
-            "state": "CLOSED",
-            "author": "abishek77s",
-            "url": "https://github.com/usebruno/bruno/pull/10225",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-20T17:09:31Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 20,
-        "medianMergeHours": 24.4
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 88
-      }
-    },
-    {
-      "id": "usebruno/bruno#10304",
-      "repo": "usebruno/bruno",
-      "number": 10304,
-      "title": "Allow resizing the environment list pane in the Global Environments tab",
-      "url": "https://github.com/usebruno/bruno/issues/10304",
-      "state": "OPEN",
-      "createdAt": "2026-12-17T12:44:44Z",
-      "updatedAt": "2026-12-18T11:06:33Z",
-      "labels": [
-        "enhancement",
-        "status-discovery"
-      ],
-      "commentsCount": 2,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I searched existing issues. Related requests are linked below; this request focuses on the environment list pane in the tab view. - [x] Would improve my quality of life in Br...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10307 by @rohitkumar329 (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48932,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [
-          {
-            "author": "rohitkumar329",
-            "createdAt": "2026-12-17T13:02:49Z",
-            "excerpt": "I'd like to work on this issue. I'll look into making the Global Environments list pane resizable while keeping the existing layout and behavior intact.",
-            "url": "https://github.com/usebruno/bruno/issues/10304#issuecomment-7806798710"
-          }
-        ],
-        "competingPrs": [
-          {
-            "number": 10307,
-            "title": "feat: allow resizing global environment list pane",
-            "state": "OPEN",
-            "author": "rohitkumar329",
-            "url": "https://github.com/usebruno/bruno/pull/10307",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-20T17:09:31Z"
+        "inspectedAt": "2026-12-20T21:24:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1268,7 +1266,7 @@
       "url": "https://github.com/apache/jmeter/issues/5823",
       "state": "OPEN",
       "createdAt": "2023-04-27T15:21:52Z",
-      "updatedAt": "2026-12-20T07:43:35Z",
+      "updatedAt": "2026-12-20T18:39:54Z",
       "labels": [],
       "commentsCount": 0,
       "stack": "java",
@@ -1313,88 +1311,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:28Z"
+        "inspectedAt": "2026-12-20T21:24:54Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
         "medianMergeHours": 30.2
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 18,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 84
-      }
-    },
-    {
-      "id": "usebruno/bruno#10314",
-      "repo": "usebruno/bruno",
-      "number": 10314,
-      "title": "Show loading on the Import button until the import finishes",
-      "url": "https://github.com/usebruno/bruno/issues/10314",
-      "state": "OPEN",
-      "createdAt": "2026-12-18T12:58:30Z",
-      "updatedAt": "2026-12-18T12:58:30Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [ ] Is something I've ...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10316 by @abishek77s (timeline_cross_reference)",
-          "Competing open PR #10315 by @abishek77s (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48932,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10316,
-            "title": "Show loading on the Import button until the import finishes",
-            "state": "OPEN",
-            "author": "abishek77s",
-            "url": "https://github.com/usebruno/bruno/pull/10316",
-            "source": "timeline_cross_reference"
-          },
-          {
-            "number": 10315,
-            "title": "Keep Bruno responsive when importing and loading a large OpenAPI collection",
-            "state": "OPEN",
-            "author": "abishek77s",
-            "url": "https://github.com/usebruno/bruno/pull/10315",
-            "source": "timeline_cross_reference"
-          },
-          {
-            "number": 10225,
-            "title": "perf: keep the UI responsive when importing and loading large collections",
-            "state": "CLOSED",
-            "author": "abishek77s",
-            "url": "https://github.com/usebruno/bruno/pull/10225",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-20T17:09:31Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 20,
-        "medianMergeHours": 24.4
       },
       "score": {
         "velocity": 26,
@@ -1431,7 +1353,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48932,
+          "stars": 48936,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1483,7 +1405,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:31Z"
+        "inspectedAt": "2026-12-20T21:24:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1523,7 +1445,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48932,
+          "stars": 48936,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1552,7 +1474,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:31Z"
+        "inspectedAt": "2026-12-20T21:24:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1568,37 +1490,44 @@
       }
     },
     {
-      "id": "usebruno/bruno#5205",
-      "repo": "usebruno/bruno",
-      "number": 5205,
-      "title": "Support for client_assertion and client_assertion_type in OAuth 2.0 Client Credentials Flow",
-      "url": "https://github.com/usebruno/bruno/issues/5205",
+      "id": "apache/jmeter#6499",
+      "repo": "apache/jmeter",
+      "number": 6499,
+      "title": "What’s the best way to get the latest JMeter version immediately after release?",
+      "url": "https://github.com/apache/jmeter/issues/6499",
       "state": "OPEN",
-      "createdAt": "2025-07-28T08:00:25Z",
-      "updatedAt": "2026-12-18T07:45:37Z",
+      "createdAt": "2025-09-03T01:57:42Z",
+      "updatedAt": "2026-12-05T23:50:58Z",
       "labels": [
-        "enhancement",
-        "status-discovery"
+        "to-triage",
+        "documentation"
       ],
-      "commentsCount": 4,
-      "stack": "typescript",
+      "commentsCount": 1,
+      "stack": "java",
       "inWatchlist": true,
-      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] blocks me from using Bruno - [x] would improve my quality of life in Bruno - [ ] is something I've ...",
+      "reproSummary": "https://jmeter.apache.org/changes.html What’s the best way to get the latest JMeter version immediately after release?",
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing open PR #8051 by @jattsson (timeline_cross_reference)"
+          "Competing open PR #6502 by @ShirleyRex (timeline_cross_reference)"
         ],
         "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48932,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9634,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
           "archived": false,
           "disabled": false,
           "pullRequestCreationPolicy": "all",
-          "gates": [],
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `to-triage`",
+              "source": "issue_triage"
+            }
+          ],
           "notes": [
             "External pull requests enabled (`pull_request_creation_policy: all`)"
           ]
@@ -1606,27 +1535,27 @@
         "claimSignals": [],
         "competingPrs": [
           {
-            "number": 8051,
-            "title": "feat(oauth2): full set of token-endpoint client authentication methods (RFC 7591 / 7523 / 8705)",
+            "number": 6502,
+            "title": "Docs: clarify how to always get the latest JMeter version",
             "state": "OPEN",
-            "author": "jattsson",
-            "url": "https://github.com/usebruno/bruno/pull/8051",
+            "author": "ShirleyRex",
+            "url": "https://github.com/apache/jmeter/pull/6502",
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:31Z"
+        "inspectedAt": "2026-12-20T21:24:55Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 14,
+        "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 24.4
+        "medianMergeHours": 30.2
       },
       "score": {
         "velocity": 26,
-        "actionability": 14,
+        "actionability": 12,
         "repoHealth": 20,
         "stackFit": 20,
-        "total": 80
+        "total": 78
       }
     },
     {
@@ -1691,7 +1620,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:29Z"
+        "inspectedAt": "2026-12-20T21:24:55Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1769,7 +1698,7 @@
             "source": "open_pr_title_overlap"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:26Z"
+        "inspectedAt": "2026-12-20T21:24:52Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -1845,7 +1774,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:26Z"
+        "inspectedAt": "2026-12-20T21:24:52Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -1923,7 +1852,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:27Z"
+        "inspectedAt": "2026-12-20T21:24:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -2018,7 +1947,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:27Z"
+        "inspectedAt": "2026-12-20T21:24:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -2113,7 +2042,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:27Z"
+        "inspectedAt": "2026-12-20T21:24:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -2191,7 +2120,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:27Z"
+        "inspectedAt": "2026-12-20T21:24:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -2269,7 +2198,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:27Z"
+        "inspectedAt": "2026-12-20T21:24:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -2348,7 +2277,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T17:09:27Z"
+        "inspectedAt": "2026-12-20T21:24:53Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
@@ -2423,7 +2352,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:32Z"
+        "inspectedAt": "2026-12-20T21:24:52Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2492,7 +2421,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:26Z"
+        "inspectedAt": "2026-12-20T21:24:52Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2564,7 +2493,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:26Z"
+        "inspectedAt": "2026-12-20T21:24:58Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2625,7 +2554,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:29Z"
+        "inspectedAt": "2026-12-20T21:24:55Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2686,7 +2615,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:29Z"
+        "inspectedAt": "2026-12-20T21:24:55Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2755,7 +2684,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:26Z"
+        "inspectedAt": "2026-12-20T21:24:52Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2824,7 +2753,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:32Z"
+        "inspectedAt": "2026-12-20T21:24:58Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2893,7 +2822,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:32Z"
+        "inspectedAt": "2026-12-20T21:24:58Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2962,7 +2891,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:32Z"
+        "inspectedAt": "2026-12-20T21:24:58Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3023,7 +2952,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:29Z"
+        "inspectedAt": "2026-12-20T21:24:54Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -3085,7 +3014,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:29Z"
+        "inspectedAt": "2026-12-20T21:24:55Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -3154,7 +3083,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:32Z"
+        "inspectedAt": "2026-12-20T21:24:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3219,7 +3148,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:32Z"
+        "inspectedAt": "2026-12-20T21:24:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3288,7 +3217,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:26Z"
+        "inspectedAt": "2026-12-20T21:24:52Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3357,7 +3286,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T17:09:32Z"
+        "inspectedAt": "2026-12-20T21:24:57Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3431,8 +3360,8 @@
       "isDraft": false,
       "updatedAt": "2026-12-07T10:18:06Z",
       "headRefOid": "2213ba19772516a67cb09d96f48696e451bab779",
-      "mergeable": "MERGEABLE",
-      "mergeStateStatus": "CLEAN",
+      "mergeable": "UNKNOWN",
+      "mergeStateStatus": "UNKNOWN",
       "reviewDecision": null,
       "category": "needs_action",
       "actionReasons": [
