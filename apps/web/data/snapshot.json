@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T21:24:58Z",
+  "generatedAt": "2026-12-21T05:09:46Z",
   "author": "pvnpll",
   "watchlist": [
     "apache/hop",
@@ -13,10 +13,10 @@
     "nejib1/Free-LLM"
   ],
   "summary": {
-    "readyCount": 13,
-    "filteredCount": 35,
+    "readyCount": 12,
+    "filteredCount": 36,
     "openPrsCount": 5,
-    "needsActionPrsCount": 3,
+    "needsActionPrsCount": 2,
     "mergedExportCount": 7
   },
   "readyIssues": [
@@ -69,7 +69,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:57Z"
+        "inspectedAt": "2026-12-21T05:09:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -80,58 +80,6 @@
         "velocity": 30,
         "actionability": 20,
         "repoHealth": 18,
-        "stackFit": 20,
-        "total": 88
-      }
-    },
-    {
-      "id": "usebruno/bruno#10348",
-      "repo": "usebruno/bruno",
-      "number": 10348,
-      "title": "WSDL import to .bru writes \"undefined\" settings, turning off redirects",
-      "url": "https://github.com/usebruno/bruno/issues/10348",
-      "state": "OPEN",
-      "createdAt": "2026-12-20T21:12:52Z",
-      "updatedAt": "2026-12-20T21:12:52Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [x] Slowing me down but I'm able to continue working. - [ ] Annoy...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Zero active claims across 0 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48936,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:56Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 20,
-        "medianMergeHours": 24.4
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 22,
-        "repoHealth": 20,
         "stackFit": 20,
         "total": 88
       }
@@ -160,7 +108,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48936,
+          "stars": 48942,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -173,59 +121,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:56Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 14,
-        "recentSampleSize": 20,
-        "medianMergeHours": 24.4
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 88
-      }
-    },
-    {
-      "id": "usebruno/bruno#10345",
-      "repo": "usebruno/bruno",
-      "number": 10345,
-      "title": "cURL import does not encode --data-urlencode values (+ becomes space, & splits)",
-      "url": "https://github.com/usebruno/bruno/issues/10345",
-      "state": "OPEN",
-      "createdAt": "2026-12-20T18:43:02Z",
-      "updatedAt": "2026-12-20T18:43:02Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [x] Slowing me down but I'm able to continue working. - [ ] Annoy...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Zero active claims across 0 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 48936,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:56Z"
+        "inspectedAt": "2026-12-21T05:09:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -277,7 +173,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:54Z"
+        "inspectedAt": "2026-12-21T05:09:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -290,6 +186,67 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 86
+      }
+    },
+    {
+      "id": "apache/hop#10124",
+      "repo": "apache/hop",
+      "number": 10124,
+      "title": "Weekly Windows core tests are failing",
+      "url": "https://github.com/apache/hop/issues/10124",
+      "state": "OPEN",
+      "createdAt": "2026-12-21T04:09:01Z",
+      "updatedAt": "2026-12-21T04:09:01Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "The scheduled Windows run of the core tests failed: https://github.com/apache/hop/actions/runs/50725545424 Linux builds do not catch these: Windows will not replace or delete a fil...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Advisory: Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+          "Zero active claims across 0 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1571,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-21T05:09:41Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 3.0
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 14,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 82
       }
     },
     {
@@ -331,7 +288,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:54Z"
+        "inspectedAt": "2026-12-21T05:09:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -372,7 +329,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48936,
+          "stars": 48942,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -385,7 +342,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:56Z"
+        "inspectedAt": "2026-12-21T05:09:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -426,7 +383,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48936,
+          "stars": 48942,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -439,7 +396,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:56Z"
+        "inspectedAt": "2026-12-21T05:09:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -494,7 +451,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:55Z"
+        "inspectedAt": "2026-12-21T05:09:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -568,11 +525,11 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:52Z"
+        "inspectedAt": "2026-12-21T05:09:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
-        "recentSampleSize": 7,
+        "recentSampleSize": 8,
         "medianMergeHours": 78.0
       },
       "score": {
@@ -641,11 +598,11 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:52Z"
+        "inspectedAt": "2026-12-21T05:09:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
-        "recentSampleSize": 7,
+        "recentSampleSize": 8,
         "medianMergeHours": 78.0
       },
       "score": {
@@ -715,11 +672,11 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:53Z"
+        "inspectedAt": "2026-12-21T05:09:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
-        "recentSampleSize": 7,
+        "recentSampleSize": 8,
         "medianMergeHours": 78.0
       },
       "score": {
@@ -788,11 +745,11 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:53Z"
+        "inspectedAt": "2026-12-21T05:09:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
-        "recentSampleSize": 7,
+        "recentSampleSize": 8,
         "medianMergeHours": 78.0
       },
       "score": {
@@ -868,7 +825,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:54Z"
+        "inspectedAt": "2026-12-21T05:09:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -910,7 +867,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48936,
+          "stars": 48942,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -948,7 +905,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:57Z"
+        "inspectedAt": "2026-12-21T05:09:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1007,12 +964,130 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:54Z"
+        "inspectedAt": "2026-12-21T05:09:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
         "medianMergeHours": 30.2
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 88
+      }
+    },
+    {
+      "id": "usebruno/bruno#10348",
+      "repo": "usebruno/bruno",
+      "number": 10348,
+      "title": "WSDL import to .bru writes \"undefined\" settings, turning off redirects",
+      "url": "https://github.com/usebruno/bruno/issues/10348",
+      "state": "OPEN",
+      "createdAt": "2026-12-20T21:12:52Z",
+      "updatedAt": "2026-12-20T21:12:52Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [x] Slowing me down but I'm able to continue working. - [ ] Annoy...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10349 by @aphasiadev (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48942,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10349,
+            "title": "fix(wsdl): set collection root and name fallback for .bru import",
+            "state": "OPEN",
+            "author": "aphasiadev",
+            "url": "https://github.com/usebruno/bruno/pull/10349",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-21T05:09:45Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 20,
+        "medianMergeHours": 24.4
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 88
+      }
+    },
+    {
+      "id": "usebruno/bruno#10345",
+      "repo": "usebruno/bruno",
+      "number": 10345,
+      "title": "cURL import does not encode --data-urlencode values (+ becomes space, & splits)",
+      "url": "https://github.com/usebruno/bruno/issues/10345",
+      "state": "OPEN",
+      "createdAt": "2026-12-20T18:43:02Z",
+      "updatedAt": "2026-12-20T18:43:02Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [x] Slowing me down but I'm able to continue working. - [ ] Annoy...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10350 by @aphasiadev (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 48942,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10350,
+            "title": "fix(curl): url-encode --data-urlencode values on import",
+            "state": "OPEN",
+            "author": "aphasiadev",
+            "url": "https://github.com/usebruno/bruno/pull/10350",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-21T05:09:45Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 20,
+        "medianMergeHours": 24.4
       },
       "score": {
         "velocity": 26,
@@ -1044,7 +1119,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48936,
+          "stars": 48942,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1066,7 +1141,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:56Z"
+        "inspectedAt": "2026-12-21T05:09:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1103,7 +1178,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48936,
+          "stars": 48942,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1125,7 +1200,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:57Z"
+        "inspectedAt": "2026-12-21T05:09:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1162,7 +1237,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48936,
+          "stars": 48942,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1184,7 +1259,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:57Z"
+        "inspectedAt": "2026-12-21T05:09:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1221,7 +1296,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48936,
+          "stars": 48942,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1243,7 +1318,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:57Z"
+        "inspectedAt": "2026-12-21T05:09:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1311,7 +1386,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:54Z"
+        "inspectedAt": "2026-12-21T05:09:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1353,7 +1428,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48936,
+          "stars": 48942,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1405,7 +1480,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:57Z"
+        "inspectedAt": "2026-12-21T05:09:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1445,7 +1520,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 48936,
+          "stars": 48942,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1474,7 +1549,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:57Z"
+        "inspectedAt": "2026-12-21T05:09:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 14,
@@ -1543,7 +1618,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:55Z"
+        "inspectedAt": "2026-12-21T05:09:44Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1620,7 +1695,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:55Z"
+        "inspectedAt": "2026-12-21T05:09:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1698,11 +1773,11 @@
             "source": "open_pr_title_overlap"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:52Z"
+        "inspectedAt": "2026-12-21T05:09:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
-        "recentSampleSize": 7,
+        "recentSampleSize": 8,
         "medianMergeHours": 78.0
       },
       "score": {
@@ -1774,11 +1849,11 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:52Z"
+        "inspectedAt": "2026-12-21T05:09:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
-        "recentSampleSize": 7,
+        "recentSampleSize": 8,
         "medianMergeHours": 78.0
       },
       "score": {
@@ -1852,11 +1927,11 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:53Z"
+        "inspectedAt": "2026-12-21T05:09:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
-        "recentSampleSize": 7,
+        "recentSampleSize": 8,
         "medianMergeHours": 78.0
       },
       "score": {
@@ -1947,11 +2022,11 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:53Z"
+        "inspectedAt": "2026-12-21T05:09:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
-        "recentSampleSize": 7,
+        "recentSampleSize": 8,
         "medianMergeHours": 78.0
       },
       "score": {
@@ -2042,11 +2117,11 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:53Z"
+        "inspectedAt": "2026-12-21T05:09:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
-        "recentSampleSize": 7,
+        "recentSampleSize": 8,
         "medianMergeHours": 78.0
       },
       "score": {
@@ -2120,11 +2195,11 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:53Z"
+        "inspectedAt": "2026-12-21T05:09:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
-        "recentSampleSize": 7,
+        "recentSampleSize": 8,
         "medianMergeHours": 78.0
       },
       "score": {
@@ -2198,11 +2273,11 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:53Z"
+        "inspectedAt": "2026-12-21T05:09:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
-        "recentSampleSize": 7,
+        "recentSampleSize": 8,
         "medianMergeHours": 78.0
       },
       "score": {
@@ -2277,11 +2352,11 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-20T21:24:53Z"
+        "inspectedAt": "2026-12-21T05:09:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 7,
-        "recentSampleSize": 7,
+        "recentSampleSize": 8,
         "medianMergeHours": 78.0
       },
       "score": {
@@ -2352,7 +2427,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:52Z"
+        "inspectedAt": "2026-12-21T05:09:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2421,7 +2496,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:52Z"
+        "inspectedAt": "2026-12-21T05:09:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2493,7 +2568,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:58Z"
+        "inspectedAt": "2026-12-21T05:09:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2554,7 +2629,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:55Z"
+        "inspectedAt": "2026-12-21T05:09:44Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2615,7 +2690,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:55Z"
+        "inspectedAt": "2026-12-21T05:09:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2628,75 +2703,6 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 86
-      }
-    },
-    {
-      "id": "apache/hop#9702",
-      "repo": "apache/hop",
-      "number": 9702,
-      "title": "[Feature Request]: Hop GUI API for plugins to ask the default AI provider",
-      "url": "https://github.com/apache/hop/issues/9702",
-      "state": "OPEN",
-      "createdAt": "2026-11-23T21:03:10Z",
-      "updatedAt": "2026-11-30T20:44:28Z",
-      "labels": [
-        "awaiting triage",
-        "P3",
-        "AI"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "A plugin that wants to ask the configured AI provider a simple question has to use too much Java reflection. This came up while prototyping a button in the Git commit perspective t...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `awaiting triage` (issue_triage)",
-          "Issue carries gating/triage label `awaiting triage`"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1571,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            },
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `awaiting triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:52Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 3.0
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 16,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 84
       }
     },
     {
@@ -2753,7 +2759,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:58Z"
+        "inspectedAt": "2026-12-21T05:09:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2822,7 +2828,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:58Z"
+        "inspectedAt": "2026-12-21T05:09:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2891,7 +2897,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:58Z"
+        "inspectedAt": "2026-12-21T05:09:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2952,7 +2958,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:54Z"
+        "inspectedAt": "2026-12-21T05:09:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -3014,7 +3020,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:55Z"
+        "inspectedAt": "2026-12-21T05:09:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -3083,7 +3089,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:57Z"
+        "inspectedAt": "2026-12-21T05:09:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3148,7 +3154,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:57Z"
+        "inspectedAt": "2026-12-21T05:09:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3217,7 +3223,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:52Z"
+        "inspectedAt": "2026-12-21T05:09:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3286,7 +3292,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-20T21:24:57Z"
+        "inspectedAt": "2026-12-21T05:09:41Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3303,26 +3309,6 @@
     }
   ],
   "watchtower": [
-    {
-      "repo": "nejib1/Free-LLM",
-      "number": 67,
-      "title": "data(axforge): update vision support and add 6 free chat models (#66)",
-      "url": "https://github.com/nejib1/Free-LLM/pull/67",
-      "isDraft": false,
-      "updatedAt": "2026-12-11T21:40:30Z",
-      "headRefOid": "a6b126a618dc6d9062904aae6f861a55553882d7",
-      "mergeable": "CONFLICTING",
-      "mergeStateStatus": "DIRTY",
-      "reviewDecision": null,
-      "category": "needs_action",
-      "actionReasons": [
-        "Merge conflicts detected against base branch"
-      ],
-      "unresolvedThreads": 0,
-      "failingChecks": [],
-      "actionRequiredWorkflows": [],
-      "passingChecksCount": 0
-    },
     {
       "repo": "usebruno/bruno",
       "number": 10089,
@@ -3360,8 +3346,8 @@
       "isDraft": false,
       "updatedAt": "2026-12-07T10:18:06Z",
       "headRefOid": "2213ba19772516a67cb09d96f48696e451bab779",
-      "mergeable": "UNKNOWN",
-      "mergeStateStatus": "UNKNOWN",
+      "mergeable": "MERGEABLE",
+      "mergeStateStatus": "CLEAN",
       "reviewDecision": null,
       "category": "needs_action",
       "actionReasons": [
@@ -3371,6 +3357,26 @@
       "failingChecks": [],
       "actionRequiredWorkflows": [],
       "passingChecksCount": 9
+    },
+    {
+      "repo": "nejib1/Free-LLM",
+      "number": 67,
+      "title": "data(axforge): update vision support and add 6 free chat models (#66)",
+      "url": "https://github.com/nejib1/Free-LLM/pull/67",
+      "isDraft": false,
+      "updatedAt": "2026-12-11T21:40:30Z",
+      "headRefOid": "a6b126a618dc6d9062904aae6f861a55553882d7",
+      "mergeable": "UNKNOWN",
+      "mergeStateStatus": "UNKNOWN",
+      "reviewDecision": null,
+      "category": "waiting",
+      "actionReasons": [
+        "Awaiting maintainer review"
+      ],
+      "unresolvedThreads": 0,
+      "failingChecks": [],
+      "actionRequiredWorkflows": [],
+      "passingChecksCount": 0
     },
     {
       "repo": "pgjdbc/pgjdbc",
@@ -3674,7 +3680,7 @@
       "slug": "nejib1-free-llm-router-show-ssh-50",
       "repo": "nejib1/Free-LLM",
       "repoName": "Free LLM",
-      "repoTagline": "84 free LLM API providers & 490+ free models — free AI API keys with rat...",
+      "repoTagline": "83 free LLM API providers & 490+ free models — free AI API keys with rat...",
       "repoUrl": "https://github.com/nejib1/Free-LLM",
       "prNumber": 50,
       "prTitle": "router: show SSH tunnel hint in doctor, status, and dashboard (#46)",
