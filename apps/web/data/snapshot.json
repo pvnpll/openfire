@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T05:34:39Z",
+  "generatedAt": "2026-12-26T12:48:45Z",
   "author": "pvnpll",
   "watchlist": [
     "apache/hop",
@@ -13,8 +13,8 @@
     "nejib1/Free-LLM"
   ],
   "summary": {
-    "readyCount": 15,
-    "filteredCount": 33,
+    "readyCount": 16,
+    "filteredCount": 32,
     "openPrsCount": 4,
     "needsActionPrsCount": 2,
     "mergedExportCount": 7
@@ -48,7 +48,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49005,
+          "stars": 49008,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -61,12 +61,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:37Z"
+        "inspectedAt": "2026-12-26T12:48:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 16,
         "recentSampleSize": 20,
-        "medianMergeHours": 46.9
+        "medianMergeHours": 47.8
       },
       "score": {
         "velocity": 26,
@@ -100,7 +100,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49005,
+          "stars": 49008,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -122,12 +122,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:38Z"
+        "inspectedAt": "2026-12-26T12:48:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 16,
         "recentSampleSize": 20,
-        "medianMergeHours": 46.9
+        "medianMergeHours": 47.8
       },
       "score": {
         "velocity": 26,
@@ -161,7 +161,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49005,
+          "stars": 49008,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -174,12 +174,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:37Z"
+        "inspectedAt": "2026-12-26T12:48:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 16,
         "recentSampleSize": 20,
-        "medianMergeHours": 46.9
+        "medianMergeHours": 47.8
       },
       "score": {
         "velocity": 26,
@@ -216,7 +216,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49005,
+          "stars": 49008,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -229,12 +229,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:37Z"
+        "inspectedAt": "2026-12-26T12:48:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 16,
         "recentSampleSize": 20,
-        "medianMergeHours": 46.9
+        "medianMergeHours": 47.8
       },
       "score": {
         "velocity": 26,
@@ -273,7 +273,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49005,
+          "stars": 49008,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -286,12 +286,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:37Z"
+        "inspectedAt": "2026-12-26T12:48:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 16,
         "recentSampleSize": 20,
-        "medianMergeHours": 46.9
+        "medianMergeHours": 47.8
       },
       "score": {
         "velocity": 26,
@@ -347,7 +347,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:38Z"
+        "inspectedAt": "2026-12-26T12:48:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -386,7 +386,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9638,
+          "stars": 9640,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -399,7 +399,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:35Z"
+        "inspectedAt": "2026-12-26T12:48:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -463,7 +463,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:32Z"
+        "inspectedAt": "2026-12-26T12:48:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -504,7 +504,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9638,
+          "stars": 9640,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -517,7 +517,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:35Z"
+        "inspectedAt": "2026-12-26T12:48:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -530,6 +530,60 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 82
+      }
+    },
+    {
+      "id": "usebruno/bruno#9173",
+      "repo": "usebruno/bruno",
+      "number": 9173,
+      "title": "Add SQL Support",
+      "url": "https://github.com/usebruno/bruno/issues/9173",
+      "state": "OPEN",
+      "createdAt": "2026-09-04T07:55:16Z",
+      "updatedAt": "2026-12-26T12:10:13Z",
+      "labels": [
+        "enhancement"
+      ],
+      "commentsCount": 1,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [ ] Is something I've ...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Zero active claims across 1 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 49008,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-26T12:48:43Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 16,
+        "recentSampleSize": 20,
+        "medianMergeHours": 47.8
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 14,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 80
       }
     },
     {
@@ -559,7 +613,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9638,
+          "stars": 9640,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -572,7 +626,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:36Z"
+        "inspectedAt": "2026-12-26T12:48:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -614,7 +668,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49005,
+          "stars": 49008,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -627,12 +681,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:37Z"
+        "inspectedAt": "2026-12-26T12:48:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 16,
         "recentSampleSize": 20,
-        "medianMergeHours": 46.9
+        "medianMergeHours": 47.8
       },
       "score": {
         "velocity": 26,
@@ -640,80 +694,6 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 76
-      }
-    },
-    {
-      "id": "apache/opennlp#1785",
-      "repo": "apache/opennlp",
-      "number": 1785,
-      "title": "Detect Japanese sentence boundaries without a following space",
-      "url": "https://github.com/apache/opennlp/issues/1785",
-      "state": "OPEN",
-      "createdAt": "2026-12-20T09:29:32Z",
-      "updatedAt": "2026-12-21T13:40:14Z",
-      "labels": [
-        "improvement",
-        "good first issue",
-        "component: formats",
-        "component: sentence detector"
-      ],
-      "commentsCount": 6,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "The Japanese sentence model of the 1.4 model release candidate (UD Japanese-GSD) only ends a sentence at `。` when a space follows: - `私は昨日東京へ行きました。友達と一緒に映画を見ました。` stays one sentenc...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Advisory: Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-          "Advisory: Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-          "Zero active claims across 6 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "apache/opennlp",
-          "url": "https://github.com/apache/opennlp",
-          "stars": 1612,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "ai_disclosure_notice",
-              "blocking": false,
-              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-              "source": "AGENTS.md"
-            },
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "AGENTS.md"
-            }
-          ],
-          "notes": [
-            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:33Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 12,
-        "recentSampleSize": 13,
-        "medianMergeHours": 122.2
-      },
-      "score": {
-        "velocity": 16,
-        "actionability": 20,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 74
       }
     },
     {
@@ -747,7 +727,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1612,
+          "stars": 1613,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -775,11 +755,11 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:34Z"
+        "inspectedAt": "2026-12-26T12:48:41Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 12,
-        "recentSampleSize": 13,
+        "recentExternalMergedCount": 10,
+        "recentSampleSize": 11,
         "medianMergeHours": 122.2
       },
       "score": {
@@ -821,7 +801,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1612,
+          "stars": 1613,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -849,11 +829,84 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:34Z"
+        "inspectedAt": "2026-12-26T12:48:40Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 12,
-        "recentSampleSize": 13,
+        "recentExternalMergedCount": 10,
+        "recentSampleSize": 11,
+        "medianMergeHours": 122.2
+      },
+      "score": {
+        "velocity": 16,
+        "actionability": 10,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 64
+      }
+    },
+    {
+      "id": "apache/opennlp#1629",
+      "repo": "apache/opennlp",
+      "number": 1629,
+      "title": "[OPENNLP-1316] Expand common contractions in the english language",
+      "url": "https://github.com/apache/opennlp/issues/1629",
+      "state": "OPEN",
+      "createdAt": "2026-11-19T07:57:58Z",
+      "updatedAt": "2026-11-19T08:45:15Z",
+      "labels": [
+        "new feature",
+        "component: tokenizer",
+        "imported-jira-issue"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "<p>Hi, I want to know if OPENNLP needs to expand contractions.</p> <p>i.g. <ins><em><b>n't</b></em></ins> -&gt; <em><b>not</b></em>, <ins><em><b>'ve</b></em></ins> -&gt; <em><b>hav...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Advisory: Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+          "Advisory: Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+          "Zero active claims across 1 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "apache/opennlp",
+          "url": "https://github.com/apache/opennlp",
+          "stars": 1613,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "ai_disclosure_notice",
+              "blocking": false,
+              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+              "source": "AGENTS.md"
+            },
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "AGENTS.md"
+            }
+          ],
+          "notes": [
+            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-26T12:48:41Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 10,
+        "recentSampleSize": 11,
         "medianMergeHours": 122.2
       },
       "score": {
@@ -894,7 +947,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1612,
+          "stars": 1613,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -922,11 +975,11 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:34Z"
+        "inspectedAt": "2026-12-26T12:48:41Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 12,
-        "recentSampleSize": 13,
+        "recentExternalMergedCount": 10,
+        "recentSampleSize": 11,
         "medianMergeHours": 122.2
       },
       "score": {
@@ -939,67 +992,6 @@
     }
   ],
   "filteredOut": [
-    {
-      "id": "usebruno/bruno#7307",
-      "repo": "usebruno/bruno",
-      "number": 7307,
-      "title": "Corrupted .bru file when saving while out of disk space (`ENOSPC`)",
-      "url": "https://github.com/usebruno/bruno/issues/7307",
-      "state": "OPEN",
-      "createdAt": "2026-02-26T09:22:30Z",
-      "updatedAt": "2026-12-23T09:42:32Z",
-      "labels": [
-        "bug"
-      ],
-      "commentsCount": 3,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] making Bruno unusable for me - [x] slowing me down but I'm able to continue working - [x] annoyin...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10377 by @ebinesh25 (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 49005,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10377,
-            "title": "fix: preserve request files when saving fails with ENOSPC",
-            "state": "OPEN",
-            "author": "ebinesh25",
-            "url": "https://github.com/usebruno/bruno/pull/10377",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-26T05:34:38Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 17,
-        "recentSampleSize": 20,
-        "medianMergeHours": 46.9
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 26,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 92
-      }
-    },
     {
       "id": "apache/hop#10253",
       "repo": "apache/hop",
@@ -1060,7 +1052,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:32Z"
+        "inspectedAt": "2026-12-26T12:48:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1101,7 +1093,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9638,
+          "stars": 9640,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1138,7 +1130,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:35Z"
+        "inspectedAt": "2026-12-26T12:48:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1175,7 +1167,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9638,
+          "stars": 9640,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1197,7 +1189,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:35Z"
+        "inspectedAt": "2026-12-26T12:48:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1234,7 +1226,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49005,
+          "stars": 49008,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1256,12 +1248,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:37Z"
+        "inspectedAt": "2026-12-26T12:48:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 16,
         "recentSampleSize": 20,
-        "medianMergeHours": 46.9
+        "medianMergeHours": 47.8
       },
       "score": {
         "velocity": 26,
@@ -1296,7 +1288,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9638,
+          "stars": 9640,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1325,7 +1317,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:35Z"
+        "inspectedAt": "2026-12-26T12:48:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1348,7 +1340,7 @@
       "url": "https://github.com/apache/jmeter/issues/5823",
       "state": "OPEN",
       "createdAt": "2023-04-27T15:21:52Z",
-      "updatedAt": "2026-12-26T04:37:19Z",
+      "updatedAt": "2026-12-26T12:11:06Z",
       "labels": [],
       "commentsCount": 0,
       "stack": "java",
@@ -1363,7 +1355,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9638,
+          "stars": 9640,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1393,7 +1385,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:35Z"
+        "inspectedAt": "2026-12-26T12:48:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1433,7 +1425,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49005,
+          "stars": 49008,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1455,12 +1447,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:37Z"
+        "inspectedAt": "2026-12-26T12:48:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 16,
         "recentSampleSize": 20,
-        "medianMergeHours": 46.9
+        "medianMergeHours": 47.8
       },
       "score": {
         "velocity": 26,
@@ -1532,7 +1524,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:38Z"
+        "inspectedAt": "2026-12-26T12:48:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1572,7 +1564,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9638,
+          "stars": 9640,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1609,7 +1601,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:36Z"
+        "inspectedAt": "2026-12-26T12:48:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1650,7 +1642,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1612,
+          "stars": 1613,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1687,11 +1679,11 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:33Z"
+        "inspectedAt": "2026-12-26T12:48:40Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 12,
-        "recentSampleSize": 13,
+        "recentExternalMergedCount": 10,
+        "recentSampleSize": 11,
         "medianMergeHours": 122.2
       },
       "score": {
@@ -1730,7 +1722,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1612,
+          "stars": 1613,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1790,11 +1782,11 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:39Z"
+        "inspectedAt": "2026-12-26T12:48:40Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 12,
-        "recentSampleSize": 13,
+        "recentExternalMergedCount": 10,
+        "recentSampleSize": 11,
         "medianMergeHours": 122.2
       },
       "score": {
@@ -1803,82 +1795,6 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 74
-      }
-    },
-    {
-      "id": "apache/opennlp#1779",
-      "repo": "apache/opennlp",
-      "number": 1779,
-      "title": "Use the model language when a sentence model omits EOS metadata",
-      "url": "https://github.com/apache/opennlp/issues/1779",
-      "state": "OPEN",
-      "createdAt": "2026-12-19T04:46:37Z",
-      "updatedAt": "2026-12-19T04:46:37Z",
-      "labels": [
-        "component: sentence detector"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "When a loaded model has no `eosCharacters` entry (or an empty one), `SentenceDetectorFactory` passes its raw `languageCode` field to the scanner and context-generator factories. Th...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #1781 by @DarkCreative (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/opennlp",
-          "url": "https://github.com/apache/opennlp",
-          "stars": 1612,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "ai_disclosure_notice",
-              "blocking": false,
-              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-              "source": "AGENTS.md"
-            },
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "AGENTS.md"
-            }
-          ],
-          "notes": [
-            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 1781,
-            "title": "GH-1779: Use the model language when a sentence model omits EOS metadata",
-            "state": "OPEN",
-            "author": "DarkCreative",
-            "url": "https://github.com/apache/opennlp/pull/1781",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-26T05:34:33Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 12,
-        "recentSampleSize": 13,
-        "medianMergeHours": 122.2
-      },
-      "score": {
-        "velocity": 16,
-        "actionability": 18,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 72
       }
     },
     {
@@ -1907,7 +1823,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1612,
+          "stars": 1613,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1944,11 +1860,11 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:34Z"
+        "inspectedAt": "2026-12-26T12:48:40Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 12,
-        "recentSampleSize": 13,
+        "recentExternalMergedCount": 10,
+        "recentSampleSize": 11,
         "medianMergeHours": 122.2
       },
       "score": {
@@ -1985,7 +1901,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1612,
+          "stars": 1613,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2022,11 +1938,89 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:34Z"
+        "inspectedAt": "2026-12-26T12:48:40Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 12,
-        "recentSampleSize": 13,
+        "recentExternalMergedCount": 10,
+        "recentSampleSize": 11,
+        "medianMergeHours": 122.2
+      },
+      "score": {
+        "velocity": 16,
+        "actionability": 10,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 64
+      }
+    },
+    {
+      "id": "apache/opennlp#1631",
+      "repo": "apache/opennlp",
+      "number": 1631,
+      "title": "[OPENNLP-1388] Inconsistency in span.getCoveredText()",
+      "url": "https://github.com/apache/opennlp/issues/1631",
+      "state": "OPEN",
+      "createdAt": "2026-11-19T07:58:05Z",
+      "updatedAt": "2026-11-19T08:45:13Z",
+      "labels": [
+        "task",
+        "component: api",
+        "imported-jira-issue"
+      ],
+      "commentsCount": 3,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "<p>Span.getCoveredText() is getting the string based on the character start/end and not the token start/end.</p> <p>Example:</p> <p>string = \"Neil Abercrombie Anibal Acevedo-Vila G...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing merged PR #761 by @dependabot (pr_number_reference)"
+        ],
+        "policy": {
+          "repo": "apache/opennlp",
+          "url": "https://github.com/apache/opennlp",
+          "stars": 1613,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "ai_disclosure_notice",
+              "blocking": false,
+              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+              "source": "AGENTS.md"
+            },
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "AGENTS.md"
+            }
+          ],
+          "notes": [
+            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 761,
+            "title": "OPENNLP-1722: Update jacoco-maven-plugin to 0.8.13",
+            "state": "MERGED",
+            "author": "dependabot",
+            "url": "https://github.com/apache/opennlp/pull/761",
+            "source": "pr_number_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-26T12:48:41Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 10,
+        "recentSampleSize": 11,
         "medianMergeHours": 122.2
       },
       "score": {
@@ -2063,7 +2057,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1612,
+          "stars": 1613,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2100,11 +2094,11 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:34Z"
+        "inspectedAt": "2026-12-26T12:48:41Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 12,
-        "recentSampleSize": 13,
+        "recentExternalMergedCount": 10,
+        "recentSampleSize": 11,
         "medianMergeHours": 122.2
       },
       "score": {
@@ -2141,7 +2135,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1612,
+          "stars": 1613,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2178,11 +2172,11 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:34Z"
+        "inspectedAt": "2026-12-26T12:48:40Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 12,
-        "recentSampleSize": 13,
+        "recentExternalMergedCount": 10,
+        "recentSampleSize": 11,
         "medianMergeHours": 122.2
       },
       "score": {
@@ -2220,7 +2214,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1612,
+          "stars": 1613,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2257,11 +2251,11 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:34Z"
+        "inspectedAt": "2026-12-26T12:48:40Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 12,
-        "recentSampleSize": 13,
+        "recentExternalMergedCount": 10,
+        "recentSampleSize": 11,
         "medianMergeHours": 122.2
       },
       "score": {
@@ -2296,7 +2290,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49005,
+          "stars": 49008,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2316,12 +2310,12 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:37Z"
+        "inspectedAt": "2026-12-26T12:48:43Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 16,
         "recentSampleSize": 20,
-        "medianMergeHours": 46.9
+        "medianMergeHours": 47.8
       },
       "score": {
         "velocity": 26,
@@ -2391,7 +2385,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:38Z"
+        "inspectedAt": "2026-12-26T12:48:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2432,7 +2426,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9638,
+          "stars": 9640,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2452,7 +2446,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:35Z"
+        "inspectedAt": "2026-12-26T12:48:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -2493,7 +2487,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49005,
+          "stars": 49008,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2513,12 +2507,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:37Z"
+        "inspectedAt": "2026-12-26T12:48:43Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 16,
         "recentSampleSize": 20,
-        "medianMergeHours": 46.9
+        "medianMergeHours": 47.8
       },
       "score": {
         "velocity": 26,
@@ -2584,7 +2578,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:39Z"
+        "inspectedAt": "2026-12-26T12:48:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2656,7 +2650,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:32Z"
+        "inspectedAt": "2026-12-26T12:48:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2697,7 +2691,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9638,
+          "stars": 9640,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2717,7 +2711,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:36Z"
+        "inspectedAt": "2026-12-26T12:48:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -2758,7 +2752,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9638,
+          "stars": 9640,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2778,7 +2772,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:36Z"
+        "inspectedAt": "2026-12-26T12:48:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -2819,7 +2813,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49005,
+          "stars": 49008,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2848,12 +2842,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-26T05:34:38Z"
+        "inspectedAt": "2026-12-26T12:48:44Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 16,
         "recentSampleSize": 20,
-        "medianMergeHours": 46.9
+        "medianMergeHours": 47.8
       },
       "score": {
         "velocity": 26,
@@ -2861,6 +2855,75 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 84
+      }
+    },
+    {
+      "id": "apache/hop#10263",
+      "repo": "apache/hop",
+      "number": 10263,
+      "title": "[Task]: Improve Japanese translations and standardize core terminology",
+      "url": "https://github.com/apache/hop/issues/10263",
+      "state": "OPEN",
+      "createdAt": "2026-12-26T06:44:48Z",
+      "updatedAt": "2026-12-26T08:07:01Z",
+      "labels": [
+        "awaiting triage",
+        "P2",
+        "Hop Gui"
+      ],
+      "commentsCount": 2,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "Japanese is currently available as a beta language in Apache Hop, with approximately 41.8% of the strings translated in Weblate. Although the English terminology has changed since ...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `awaiting triage` (issue_triage)",
+          "Issue carries gating/triage label `awaiting triage`"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1574,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            },
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `awaiting triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-26T12:48:39Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 10.6
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 14,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 82
       }
     },
     {
@@ -2917,7 +2980,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:39Z"
+        "inspectedAt": "2026-12-26T12:48:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2986,7 +3049,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:38Z"
+        "inspectedAt": "2026-12-26T12:48:44Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3051,7 +3114,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:38Z"
+        "inspectedAt": "2026-12-26T12:48:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3116,7 +3179,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:38Z"
+        "inspectedAt": "2026-12-26T12:48:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3157,7 +3220,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9638,
+          "stars": 9640,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -3177,7 +3240,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:36Z"
+        "inspectedAt": "2026-12-26T12:48:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -3190,75 +3253,6 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 82
-      }
-    },
-    {
-      "id": "apache/hop#6467",
-      "repo": "apache/hop",
-      "number": 6467,
-      "title": "[Feature Request]: Collapsible Visual Groups in Pipelines (Fold/Unfold Without Changing Execution)",
-      "url": "https://github.com/apache/hop/issues/6467",
-      "state": "OPEN",
-      "createdAt": "2026-01-27T14:24:35Z",
-      "updatedAt": "2026-12-16T07:33:19Z",
-      "labels": [
-        "awaiting triage",
-        "P3",
-        "Hop Gui"
-      ],
-      "commentsCount": 14,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "Add a visual grouping capability in the Hop GUI to collapse a user-selected set of transforms and hops into a single Group Block. The group is purely diagrammatic: it does not chan...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `awaiting triage` (issue_triage)",
-          "Issue carries gating/triage label `awaiting triage`"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1574,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            },
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `awaiting triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-26T05:34:38Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 10.6
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 8,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 76
       }
     }
   ],
@@ -3320,8 +3314,8 @@
       "isDraft": false,
       "updatedAt": "2026-12-05T11:56:22Z",
       "headRefOid": "6500a5b18d24ddea78df492bc3f338ae3900e75f",
-      "mergeable": "MERGEABLE",
-      "mergeStateStatus": "CLEAN",
+      "mergeable": "UNKNOWN",
+      "mergeStateStatus": "UNKNOWN",
       "reviewDecision": null,
       "category": "waiting",
       "actionReasons": [
