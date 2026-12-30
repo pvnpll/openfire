@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T23:24:32Z",
+  "generatedAt": "2026-12-30T05:56:35Z",
   "author": "pvnpll",
   "watchlist": [
     "apache/hop",
@@ -13,138 +13,13 @@
     "nejib1/Free-LLM"
   ],
   "summary": {
-    "readyCount": 7,
-    "filteredCount": 41,
+    "readyCount": 5,
+    "filteredCount": 43,
     "openPrsCount": 4,
     "needsActionPrsCount": 2,
     "mergedExportCount": 7
   },
   "readyIssues": [
-    {
-      "id": "apache/hop#10277",
-      "repo": "apache/hop",
-      "number": 10277,
-      "title": "[Feature Request]: hop mcp serve: a run scope, to start and stop the pipelines and workflows of a project",
-      "url": "https://github.com/apache/hop/issues/10277",
-      "state": "OPEN",
-      "createdAt": "2026-12-27T03:58:17Z",
-      "updatedAt": "2026-12-27T03:58:45Z",
-      "labels": [
-        "P3",
-        "AI"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "Part of #9052 (MCP harvesting and server support). The plan there already names a `run` scope. This proposes what it allows, to agree on before I write code. An agent can propose a...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Advisory: Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-          "Zero active claims across 0 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1576,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-29T23:24:31Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 10.8
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 18,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 86
-      }
-    },
-    {
-      "id": "apache/hop#10245",
-      "repo": "apache/hop",
-      "number": 10245,
-      "title": "[Task]: Keep Variables and Security links within the Best practices page",
-      "url": "https://github.com/apache/hop/issues/10245",
-      "state": "OPEN",
-      "createdAt": "2026-12-24T19:57:34Z",
-      "updatedAt": "2026-12-24T19:58:03Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "On the [Best practices page](https://hop.apache.org/manual/latest/best-practices/index.html#Variables), clicking “Security” under Variables opens a standalone snippet. The “variabl...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Advisory: Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-          "Zero active claims across 0 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1576,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-29T23:24:32Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 10.8
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 18,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 86
-      }
-    },
     {
       "id": "apache/opennlp#1628",
       "repo": "apache/opennlp",
@@ -176,7 +51,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1613,
+          "stars": 1612,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -204,7 +79,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-29T23:24:28Z"
+        "inspectedAt": "2026-12-30T05:56:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -217,6 +92,70 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 76
+      }
+    },
+    {
+      "id": "usebruno/bruno#6905",
+      "repo": "usebruno/bruno",
+      "number": 6905,
+      "title": "Mark Environments as \"Dangerous\" with Visual Warnings",
+      "url": "https://github.com/usebruno/bruno/issues/6905",
+      "state": "OPEN",
+      "createdAt": "2026-01-23T07:06:00Z",
+      "updatedAt": "2026-12-29T05:17:48Z",
+      "labels": [
+        "enhancement",
+        "status-discovery"
+      ],
+      "commentsCount": 4,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] blocks me from using Bruno - [x] would improve my quality of life in Bruno - [ ] is something I've ...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Advisory: Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+          "Zero active claims across 4 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 49081,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "ai_disclosure_notice",
+              "blocking": false,
+              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+              "source": "PULL_REQUEST_TEMPLATE.md, closed_pr_#10476"
+            }
+          ],
+          "notes": [
+            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (PULL_REQUEST_TEMPLATE.md, closed_pr_#10476)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-30T05:56:34Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 20,
+        "medianMergeHours": 113.1
+      },
+      "score": {
+        "velocity": 21,
+        "actionability": 14,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 75
       }
     },
     {
@@ -250,7 +189,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1613,
+          "stars": 1612,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -278,7 +217,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-29T23:24:28Z"
+        "inspectedAt": "2026-12-30T05:56:31Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -323,7 +262,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1613,
+          "stars": 1612,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -351,7 +290,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-29T23:24:28Z"
+        "inspectedAt": "2026-12-30T05:56:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -364,70 +303,6 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 74
-      }
-    },
-    {
-      "id": "usebruno/bruno#6905",
-      "repo": "usebruno/bruno",
-      "number": 6905,
-      "title": "Mark Environments as \"Dangerous\" with Visual Warnings",
-      "url": "https://github.com/usebruno/bruno/issues/6905",
-      "state": "OPEN",
-      "createdAt": "2026-01-23T07:06:00Z",
-      "updatedAt": "2026-12-29T05:17:48Z",
-      "labels": [
-        "enhancement",
-        "status-discovery"
-      ],
-      "commentsCount": 4,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] blocks me from using Bruno - [x] would improve my quality of life in Bruno - [ ] is something I've ...",
-      "preCheck": {
-        "verdict": "ready",
-        "reasons": [
-          "External pull requests enabled (`pull_request_creation_policy: all`)",
-          "Advisory: Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-          "Zero active claims across 4 issue comment(s)",
-          "Zero competing PRs referencing this issue"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 49078,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "ai_disclosure_notice",
-              "blocking": false,
-              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-              "source": "PULL_REQUEST_TEMPLATE.md, closed_pr_#10476"
-            }
-          ],
-          "notes": [
-            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (PULL_REQUEST_TEMPLATE.md, closed_pr_#10476)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-29T23:24:30Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 20,
-        "medianMergeHours": 135.1
-      },
-      "score": {
-        "velocity": 16,
-        "actionability": 14,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 70
       }
     },
     {
@@ -457,7 +332,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49078,
+          "stars": 49081,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -487,45 +362,44 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:31Z"
+        "inspectedAt": "2026-12-30T05:56:35Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
+        "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 135.1
+        "medianMergeHours": 113.1
       },
       "score": {
-        "velocity": 16,
+        "velocity": 21,
         "actionability": 10,
         "repoHealth": 20,
         "stackFit": 20,
-        "total": 66
+        "total": 71
       }
     }
   ],
   "filteredOut": [
     {
-      "id": "apache/hop#10281",
+      "id": "apache/hop#10315",
       "repo": "apache/hop",
-      "number": 10281,
-      "title": "[Bug]: Get system info: the start date range is looked up for every row and fails without an execution information location",
-      "url": "https://github.com/apache/hop/issues/10281",
+      "number": 10315,
+      "title": "[Bug]: Table output empties its table when the pipeline is stopped or fails before the first row",
+      "url": "https://github.com/apache/hop/issues/10315",
       "state": "OPEN",
-      "createdAt": "2026-12-27T13:52:22Z",
-      "updatedAt": "2026-12-27T14:53:11Z",
+      "createdAt": "2026-12-30T03:09:00Z",
+      "updatedAt": "2026-12-30T03:19:11Z",
       "labels": [
-        "awaiting triage",
-        "P2",
+        "P3",
         "Transforms"
       ],
       "commentsCount": 0,
       "stack": "java",
       "inWatchlist": true,
-      "reproSummary": "2.21.0-SNAPSHOT (main) 21 Windows In the *Get system info* transform, \"Start date range (Pipeline)\" (`start date range`) and \"Start date range (Workflow)\" (`workflow start date ran...",
+      "reproSummary": "SNAPSHOT-20261229 OpenJDK 21 Linux When a pipeline is stopped, or another transform fails, before the first row reaches *Table output*, the table is emptied and nothing is written ...",
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing open PR #10283 by @nadment (timeline_cross_reference)"
+          "Competing open PR #10316 by @michaaels (timeline_cross_reference)"
         ],
         "policy": {
           "repo": "apache/hop",
@@ -542,12 +416,6 @@
               "blocking": false,
               "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
               "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            },
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `awaiting triage`",
-              "source": "issue_triage"
             }
           ],
           "notes": [
@@ -558,15 +426,15 @@
         "claimSignals": [],
         "competingPrs": [
           {
-            "number": 10283,
-            "title": "Get system info: the start date range is looked up once and is null without an execution information location, fixes #10281",
+            "number": 10316,
+            "title": "A pipeline that is stopped before its first row no longer empties the table, fixes #10315",
             "state": "OPEN",
-            "author": "nadment",
-            "url": "https://github.com/apache/hop/pull/10283",
+            "author": "michaaels",
+            "url": "https://github.com/apache/hop/pull/10316",
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:26Z"
+        "inspectedAt": "2026-12-30T05:56:30Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -582,28 +450,27 @@
       }
     },
     {
-      "id": "apache/hop#10280",
+      "id": "apache/hop#10313",
       "repo": "apache/hop",
-      "number": 10280,
-      "title": "[Bug]: findPreviousSuccessfulExecution returns running, unfinished and stopped executions: the execution state has no STOPPED mark",
-      "url": "https://github.com/apache/hop/issues/10280",
+      "number": 10313,
+      "title": "[Bug]: A stop of a pipeline that is getting ready is lost, and can empty its table",
+      "url": "https://github.com/apache/hop/issues/10313",
       "state": "OPEN",
-      "createdAt": "2026-12-27T13:52:06Z",
-      "updatedAt": "2026-12-27T14:53:09Z",
+      "createdAt": "2026-12-30T03:08:54Z",
+      "updatedAt": "2026-12-30T03:18:10Z",
       "labels": [
-        "awaiting triage",
-        "P2",
+        "P3",
+        "Hop Server",
         "Pipelines"
       ],
       "commentsCount": 0,
       "stack": "java",
       "inWatchlist": true,
-      "reproSummary": "2.21.0-SNAPSHOT (main) 21 Windows `IExecutionInfoLocation.findPreviousSuccessfulExecution(type, name)` returns executions that were not successful. All four implementations (file, ...",
+      "reproSummary": "SNAPSHOT-20261229 OpenJDK 21 Linux A stop of a pipeline that is still getting ready is forgotten when the pipeline starts. With *Truncate table*, that can empty a table without wri...",
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing open PR #10283 by @nadment (timeline_cross_reference)",
-          "Competing open PR #10282 by @nadment (timeline_cross_reference)"
+          "Competing open PR #10314 by @michaaels (timeline_cross_reference)"
         ],
         "policy": {
           "repo": "apache/hop",
@@ -620,12 +487,6 @@
               "blocking": false,
               "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
               "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            },
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `awaiting triage`",
-              "source": "issue_triage"
             }
           ],
           "notes": [
@@ -636,23 +497,510 @@
         "claimSignals": [],
         "competingPrs": [
           {
-            "number": 10283,
-            "title": "Get system info: the start date range is looked up once and is null without an execution information location, fixes #10281",
+            "number": 10314,
+            "title": "A stop of a pipeline that is getting ready is no longer lost, fixes #10313",
             "state": "OPEN",
-            "author": "nadment",
-            "url": "https://github.com/apache/hop/pull/10283",
-            "source": "timeline_cross_reference"
-          },
-          {
-            "number": 10282,
-            "title": "findPreviousSuccessfulExecution skips running, unfinished and stopped executions: the execution state records a stop, fixes #10280",
-            "state": "OPEN",
-            "author": "nadment",
-            "url": "https://github.com/apache/hop/pull/10282",
+            "author": "michaaels",
+            "url": "https://github.com/apache/hop/pull/10314",
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:31Z"
+        "inspectedAt": "2026-12-30T05:56:35Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 10.8
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 22,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 90
+      }
+    },
+    {
+      "id": "apache/hop#10311",
+      "repo": "apache/hop",
+      "number": 10311,
+      "title": "[Bug]: hop run waits forever when a Hop server does not answer one status request",
+      "url": "https://github.com/apache/hop/issues/10311",
+      "state": "OPEN",
+      "createdAt": "2026-12-30T03:08:48Z",
+      "updatedAt": "2026-12-30T03:17:31Z",
+      "labels": [
+        "P3",
+        "Hop Run",
+        "Hop Server"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "SNAPSHOT-20261229 OpenJDK 21 Linux `hop run` waits forever when a pipeline runs with a remote run configuration and the Hop server doesn't answer one request for its status. When t...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10312 by @michaaels (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1576,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10312,
+            "title": "A remote run ends when its Hop server stops answering, fixes #10311",
+            "state": "OPEN",
+            "author": "michaaels",
+            "url": "https://github.com/apache/hop/pull/10312",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-30T05:56:35Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 10.8
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 22,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 90
+      }
+    },
+    {
+      "id": "apache/hop#10309",
+      "repo": "apache/hop",
+      "number": 10309,
+      "title": "[Bug]: The TTL unit of Cassandra output is not saved",
+      "url": "https://github.com/apache/hop/issues/10309",
+      "state": "OPEN",
+      "createdAt": "2026-12-30T03:08:31Z",
+      "updatedAt": "2026-12-30T03:17:31Z",
+      "labels": [
+        "P3",
+        "Metadata",
+        "Transforms"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "SNAPSHOT-20261229 OpenJDK 21 Linux The TTL unit of *Cassandra output* isn't saved. Whatever you choose, it is *None* again when the pipeline is opened or run, so the rows never exp...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10310 by @michaaels (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1576,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10310,
+            "title": "Keep an enum constant with a body when a transform is saved, fixes #10309",
+            "state": "OPEN",
+            "author": "michaaels",
+            "url": "https://github.com/apache/hop/pull/10310",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-30T05:56:30Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 10.8
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 22,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 90
+      }
+    },
+    {
+      "id": "apache/hop#10307",
+      "repo": "apache/hop",
+      "number": 10307,
+      "title": "[Bug]: Replacing a transform loses its error handling, and good rows go where the failed ones went",
+      "url": "https://github.com/apache/hop/issues/10307",
+      "state": "OPEN",
+      "createdAt": "2026-12-30T03:08:26Z",
+      "updatedAt": "2026-12-30T03:13:04Z",
+      "labels": [
+        "P3",
+        "Pipelines",
+        "AI"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "SNAPSHOT-20261229 OpenJDK 21 Linux Replacing a transform by its XML loses its error handling. The hop to where the failed rows went stays, and gets rows that didn't fail. `Pipeline...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10308 by @michaaels (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1576,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10308,
+            "title": "Replacing a transform keeps its error handling, fixes #10307",
+            "state": "OPEN",
+            "author": "michaaels",
+            "url": "https://github.com/apache/hop/pull/10308",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-30T05:56:30Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 10.8
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 22,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 90
+      }
+    },
+    {
+      "id": "apache/hop#10305",
+      "repo": "apache/hop",
+      "number": 10305,
+      "title": "[Bug]: hop mcp serve never answers a call that needs a class a plugin misses",
+      "url": "https://github.com/apache/hop/issues/10305",
+      "state": "OPEN",
+      "createdAt": "2026-12-30T03:08:20Z",
+      "updatedAt": "2026-12-30T03:12:42Z",
+      "labels": [
+        "P3",
+        "AI"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "SNAPSHOT-20261229 OpenJDK 21 Linux When a plugin misses a class, `hop mcp serve` never answers a call that needs it. The client waits until it gives up. Other calls are still answe...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10306 by @michaaels (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1576,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10306,
+            "title": "hop mcp serve answers a call that needs a class it can not load, fixes #10305",
+            "state": "OPEN",
+            "author": "michaaels",
+            "url": "https://github.com/apache/hop/pull/10306",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-30T05:56:30Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 10.8
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 22,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 90
+      }
+    },
+    {
+      "id": "apache/hop#10303",
+      "repo": "apache/hop",
+      "number": 10303,
+      "title": "[Bug]: Hop server refuses a password with a letter outside of ASCII",
+      "url": "https://github.com/apache/hop/issues/10303",
+      "state": "OPEN",
+      "createdAt": "2026-12-30T03:08:14Z",
+      "updatedAt": "2026-12-30T03:12:06Z",
+      "labels": [
+        "P3",
+        "Hop Server"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "SNAPSHOT-20261229 OpenJDK 21 Linux A Hop server whose password has a letter outside of ASCII, such as `contraseña`, refuses it with HTTP 401. That goes for Hop's own client, for br...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10304 by @michaaels (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1576,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10304,
+            "title": "Hop server takes names and passwords outside of ASCII, fixes #10303",
+            "state": "OPEN",
+            "author": "michaaels",
+            "url": "https://github.com/apache/hop/pull/10304",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-30T05:56:30Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 10.8
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 22,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 90
+      }
+    },
+    {
+      "id": "apache/hop#10301",
+      "repo": "apache/hop",
+      "number": 10301,
+      "title": "[Bug]: The status of a Hop server is an error when a workflow has no result",
+      "url": "https://github.com/apache/hop/issues/10301",
+      "state": "OPEN",
+      "createdAt": "2026-12-30T03:08:09Z",
+      "updatedAt": "2026-12-30T03:12:03Z",
+      "labels": [
+        "P3",
+        "Hop Server",
+        "Workflows"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "SNAPSHOT-20261229 OpenJDK 21 Linux Stop a workflow on a Hop server before it was started, and its status is an error from then on: `java.lang.NullPointerException: Cannot invoke \"o...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10302 by @michaaels (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1576,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10302,
+            "title": "The status of a workflow without a result is no longer an error, fixes #10301",
+            "state": "OPEN",
+            "author": "michaaels",
+            "url": "https://github.com/apache/hop/pull/10302",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-30T05:56:31Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 10.8
+      },
+      "score": {
+        "velocity": 30,
+        "actionability": 22,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 90
+      }
+    },
+    {
+      "id": "apache/hop#10299",
+      "repo": "apache/hop",
+      "number": 10299,
+      "title": "[Bug]: Stopping a workflow that is starting is answered with OK, and it runs on",
+      "url": "https://github.com/apache/hop/issues/10299",
+      "state": "OPEN",
+      "createdAt": "2026-12-30T03:07:35Z",
+      "updatedAt": "2026-12-30T03:12:00Z",
+      "labels": [
+        "P3",
+        "Hop Server",
+        "Workflows"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "SNAPSHOT-20261229 OpenJDK 21 Linux Asked to stop a workflow that has just been started, a Hop server answers `OK` and the workflow runs on. So does Hop GUI when you press *Stop* ri...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10300 by @michaaels (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1576,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10300,
+            "title": "A stop of a workflow that is starting is no longer lost, fixes #10299",
+            "state": "OPEN",
+            "author": "michaaels",
+            "url": "https://github.com/apache/hop/pull/10300",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-30T05:56:31Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -721,7 +1069,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:29Z"
+        "inspectedAt": "2026-12-30T05:56:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -790,7 +1138,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:29Z"
+        "inspectedAt": "2026-12-30T05:56:33Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -859,7 +1207,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:29Z"
+        "inspectedAt": "2026-12-30T05:56:33Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -928,7 +1276,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:29Z"
+        "inspectedAt": "2026-12-30T05:56:33Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -997,7 +1345,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:29Z"
+        "inspectedAt": "2026-12-30T05:56:33Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1073,7 +1421,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:29Z"
+        "inspectedAt": "2026-12-30T05:56:33Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1089,28 +1437,175 @@
       }
     },
     {
-      "id": "apache/hop#10292",
-      "repo": "apache/hop",
-      "number": 10292,
-      "title": "[Task]: Create 'Apache Hop - Introduction' YouTube video explaining Metadata Injection using the DWH staging sample",
-      "url": "https://github.com/apache/hop/issues/10292",
+      "id": "usebruno/bruno#5860",
+      "repo": "usebruno/bruno",
+      "number": 5860,
+      "title": "Python script generated from multipart-form request with file attachment contains an open() call in a string instead of actuall function call",
+      "url": "https://github.com/usebruno/bruno/issues/5860",
       "state": "OPEN",
-      "createdAt": "2026-12-28T12:33:37Z",
-      "updatedAt": "2026-12-28T12:36:42Z",
+      "createdAt": "2025-10-21T16:56:50Z",
+      "updatedAt": "2026-12-28T17:08:02Z",
       "labels": [
-        "task",
+        "bug",
+        "status-discovery"
+      ],
+      "commentsCount": 0,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] making Bruno unusable for me - [ ] slowing me down but I'm able to continue working - [x] annoyin...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10442 by @Shivamku19 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 49081,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "ai_disclosure_notice",
+              "blocking": false,
+              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+              "source": "PULL_REQUEST_TEMPLATE.md, closed_pr_#10476"
+            }
+          ],
+          "notes": [
+            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (PULL_REQUEST_TEMPLATE.md, closed_pr_#10476)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10442,
+            "title": "fix(generate-code): unwrap quoted open() calls for python requests files",
+            "state": "OPEN",
+            "author": "Shivamku19",
+            "url": "https://github.com/usebruno/bruno/pull/10442",
+            "source": "timeline_cross_reference"
+          },
+          {
+            "number": 10324,
+            "title": "fix(generate-code): open multipart files in Python requests snippets",
+            "state": "CLOSED",
+            "author": "kminz-saloni",
+            "url": "https://github.com/usebruno/bruno/pull/10324",
+            "source": "pr_number_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-30T05:56:34Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 20,
+        "medianMergeHours": 113.1
+      },
+      "score": {
+        "velocity": 21,
+        "actionability": 26,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 87
+      }
+    },
+    {
+      "id": "usebruno/bruno#4891",
+      "repo": "usebruno/bruno",
+      "number": 4891,
+      "title": "Using newlines inside JSON attribute values breaks Python Requests Code Generation",
+      "url": "https://github.com/usebruno/bruno/issues/4891",
+      "state": "OPEN",
+      "createdAt": "2025-06-13T17:19:49Z",
+      "updatedAt": "2026-12-29T10:12:49Z",
+      "labels": [
+        "bug",
+        "status-tracking"
+      ],
+      "commentsCount": 2,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "BRU-4869 - [x] I have searched existing issues and found nothing related to my issue. - [ ] making Bruno unusable for me - [ ] slowing me down but I'm able to continue working - [x...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #10488 by @naztekinalp (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 49081,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "ai_disclosure_notice",
+              "blocking": false,
+              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+              "source": "PULL_REQUEST_TEMPLATE.md, closed_pr_#10476"
+            }
+          ],
+          "notes": [
+            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (PULL_REQUEST_TEMPLATE.md, closed_pr_#10476)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10488,
+            "title": "fix(generate-code): escape special characters in Python requests JSON payloads",
+            "state": "OPEN",
+            "author": "naztekinalp",
+            "url": "https://github.com/usebruno/bruno/pull/10488",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-30T05:56:34Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 20,
+        "medianMergeHours": 113.1
+      },
+      "score": {
+        "velocity": 21,
+        "actionability": 26,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 87
+      }
+    },
+    {
+      "id": "apache/hop#10321",
+      "repo": "apache/hop",
+      "number": 10321,
+      "title": "[Feature Request]: hop mcp serve: a manage scope, to create projects and environments and install plugins",
+      "url": "https://github.com/apache/hop/issues/10321",
+      "state": "OPEN",
+      "createdAt": "2026-12-30T03:10:12Z",
+      "updatedAt": "2026-12-30T03:23:49Z",
+      "labels": [
         "P3",
-        "Documentation",
-        "Samples"
+        "Marketplace",
+        "AI"
       ],
       "commentsCount": 0,
       "stack": "java",
       "inWatchlist": true,
-      "reproSummary": "During the **3H18** Apache Hop community meetup, a community member asked for an introductory video explaining **Metadata Injection (MDI)** using a realistic, non-trivial example. ...",
+      "reproSummary": "Part of #9052 (MCP harvesting and server support). This proposes a fourth thing a person can allow an agent: to set up the Hop installation itself. An agent can work in a project w...",
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing open PR #10293 by @mattcasters (timeline_cross_reference)"
+          "Competing open PR #10322 by @michaaels (timeline_cross_reference)"
         ],
         "policy": {
           "repo": "apache/hop",
@@ -1137,15 +1632,15 @@
         "claimSignals": [],
         "competingPrs": [
           {
-            "number": 10293,
-            "title": "Issue #10288 : Add elaborate DWH staging Metadata Injection sample (YAML + SQLite)",
+            "number": 10322,
+            "title": "hop mcp serve: a manage scope, to create projects and environments and install plugins, fixes #10321",
             "state": "OPEN",
-            "author": "mattcasters",
-            "url": "https://github.com/apache/hop/pull/10293",
+            "author": "michaaels",
+            "url": "https://github.com/apache/hop/pull/10322",
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:31Z"
+        "inspectedAt": "2026-12-30T05:56:30Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1161,87 +1656,14 @@
       }
     },
     {
-      "id": "apache/hop#10288",
+      "id": "apache/hop#10319",
       "repo": "apache/hop",
-      "number": 10288,
-      "title": "[Task]: Add elaborate DWH staging Metadata Injection sample (YAML + SQLite)",
-      "url": "https://github.com/apache/hop/issues/10288",
+      "number": 10319,
+      "title": "[Feature Request]: get_component_schema: only keys the file keeps, and what each is for",
+      "url": "https://github.com/apache/hop/issues/10319",
       "state": "OPEN",
-      "createdAt": "2026-12-28T10:47:30Z",
-      "updatedAt": "2026-12-28T12:34:22Z",
-      "labels": [
-        "task",
-        "P3",
-        "Documentation",
-        "Samples",
-        "Transforms"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "During the **3H18** Apache Hop community meetup, a community member asked for a video walkthrough and more realistic example of **Metadata Injection (MDI)**. The existing samples u...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10293 by @mattcasters (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1576,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10293,
-            "title": "Issue #10288 : Add elaborate DWH staging Metadata Injection sample (YAML + SQLite)",
-            "state": "OPEN",
-            "author": "mattcasters",
-            "url": "https://github.com/apache/hop/pull/10293",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-29T23:24:32Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 10.8
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 18,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 86
-      }
-    },
-    {
-      "id": "apache/hop#10275",
-      "repo": "apache/hop",
-      "number": 10275,
-      "title": "[Feature Request]: hop mcp serve: change a metadata object the project has, such as a database connection",
-      "url": "https://github.com/apache/hop/issues/10275",
-      "state": "OPEN",
-      "createdAt": "2026-12-27T03:58:10Z",
-      "updatedAt": "2026-12-27T03:58:41Z",
+      "createdAt": "2026-12-30T03:09:56Z",
+      "updatedAt": "2026-12-30T03:21:32Z",
       "labels": [
         "P3",
         "AI"
@@ -1249,11 +1671,11 @@
       "commentsCount": 0,
       "stack": "java",
       "inWatchlist": true,
-      "reproSummary": "Part of #9052 (MCP harvesting and server support). Through `hop mcp serve`, an agent can propose a new database connection, Hop server or execution information location, but it can...",
+      "reproSummary": "Follow-up of #10180, which added `get_component_schema`. I set every key it lists, for the 364 transforms and actions of a client with the optional plugins, and looked at what the ...",
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing open PR #10276 by @michaaels (timeline_cross_reference)"
+          "Competing open PR #10320 by @michaaels (timeline_cross_reference)"
         ],
         "policy": {
           "repo": "apache/hop",
@@ -1280,15 +1702,15 @@
         "claimSignals": [],
         "competingPrs": [
           {
-            "number": 10276,
-            "title": "hop mcp serve: get_metadata_object and propose_metadata_change change the metadata objects a project has, fixes #10275",
+            "number": 10320,
+            "title": "get_component_schema says what a property is for, its default and its values, fixes #10319",
             "state": "OPEN",
             "author": "michaaels",
-            "url": "https://github.com/apache/hop/pull/10276",
+            "url": "https://github.com/apache/hop/pull/10320",
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:26Z"
+        "inspectedAt": "2026-12-30T05:56:35Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1304,26 +1726,27 @@
       }
     },
     {
-      "id": "apache/hop#10273",
+      "id": "apache/hop#10317",
       "repo": "apache/hop",
-      "number": 10273,
-      "title": "[Feature Request]: hop mcp serve: read how the pipelines and workflows of a project ran, and their logs",
-      "url": "https://github.com/apache/hop/issues/10273",
+      "number": 10317,
+      "title": "[Feature Request]: hop mcp serve: get_documentation, to read the user manual page of a plugin",
+      "url": "https://github.com/apache/hop/issues/10317",
       "state": "OPEN",
-      "createdAt": "2026-12-27T03:58:01Z",
-      "updatedAt": "2026-12-27T03:58:29Z",
+      "createdAt": "2026-12-30T03:09:47Z",
+      "updatedAt": "2026-12-30T03:19:38Z",
       "labels": [
         "P3",
+        "Documentation",
         "AI"
       ],
       "commentsCount": 0,
       "stack": "java",
       "inWatchlist": true,
-      "reproSummary": "Part of #9052 (MCP harvesting and server support): the first piece of my connector to move into `hop mcp serve`. An agent working through `hop mcp serve` can read, check and change...",
+      "reproSummary": "Part of #9052 (MCP harvesting and server support). `get_component_schema` and `get_metadata_schema` tell an agent which settings there are, but hardly what they are for. The schema...",
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing open PR #10274 by @michaaels (timeline_cross_reference)"
+          "Competing open PR #10318 by @michaaels (timeline_cross_reference)"
         ],
         "policy": {
           "repo": "apache/hop",
@@ -1350,15 +1773,15 @@
         "claimSignals": [],
         "competingPrs": [
           {
-            "number": 10274,
-            "title": "hop mcp serve: list_executions, get_execution and get_execution_log tell how a project ran, fixes #10273",
+            "number": 10318,
+            "title": "hop mcp serve: get_documentation returns the user manual page of a plugin, fixes #10317",
             "state": "OPEN",
             "author": "michaaels",
-            "url": "https://github.com/apache/hop/pull/10274",
+            "url": "https://github.com/apache/hop/pull/10318",
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:32Z"
+        "inspectedAt": "2026-12-30T05:56:35Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1417,7 +1840,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:29Z"
+        "inspectedAt": "2026-12-30T05:56:33Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1454,7 +1877,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1613,
+          "stars": 1612,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1491,7 +1914,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:32Z"
+        "inspectedAt": "2026-12-30T05:56:31Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -1528,7 +1951,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1613,
+          "stars": 1612,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1565,7 +1988,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:27Z"
+        "inspectedAt": "2026-12-30T05:56:31Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -1634,7 +2057,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:29Z"
+        "inspectedAt": "2026-12-30T05:56:33Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1657,7 +2080,7 @@
       "url": "https://github.com/apache/jmeter/issues/5823",
       "state": "OPEN",
       "createdAt": "2023-04-27T15:21:52Z",
-      "updatedAt": "2026-12-29T19:31:19Z",
+      "updatedAt": "2026-12-30T02:42:09Z",
       "labels": [],
       "commentsCount": 0,
       "stack": "java",
@@ -1702,7 +2125,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:29Z"
+        "inspectedAt": "2026-12-30T05:56:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1715,6 +2138,221 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 84
+      }
+    },
+    {
+      "id": "usebruno/bruno#10457",
+      "repo": "usebruno/bruno",
+      "number": 10457,
+      "title": "CLI Quick Start step 9: `cd petstore-api && bru run` fails on 4.4.0, because import now creates a subfolder",
+      "url": "https://github.com/usebruno/bruno/issues/10457",
+      "state": "OPEN",
+      "createdAt": "2026-12-28T22:09:41Z",
+      "updatedAt": "2026-12-29T03:48:32Z",
+      "labels": [],
+      "commentsCount": 2,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [x] This feature was working in a previous version but is broken in the current release. CLI 4.4.0 Li...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #291 by @ITanmayMalik (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 49081,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "ai_disclosure_notice",
+              "blocking": false,
+              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+              "source": "PULL_REQUEST_TEMPLATE.md, closed_pr_#10476"
+            }
+          ],
+          "notes": [
+            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (PULL_REQUEST_TEMPLATE.md, closed_pr_#10476)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 291,
+            "title": "docs: fix CLI Quick Start imported collection path",
+            "state": "OPEN",
+            "author": "ITanmayMalik",
+            "url": "https://github.com/usebruno/bruno-docs/pull/291",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-30T05:56:34Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 20,
+        "medianMergeHours": 113.1
+      },
+      "score": {
+        "velocity": 21,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 83
+      }
+    },
+    {
+      "id": "usebruno/bruno#7362",
+      "repo": "usebruno/bruno",
+      "number": 7362,
+      "title": "Impossible to use built-in library 'cheerio' with CLI ( ../webidl: File is not defined)",
+      "url": "https://github.com/usebruno/bruno/issues/7362",
+      "state": "OPEN",
+      "createdAt": "2026-03-04T17:29:44Z",
+      "updatedAt": "2026-12-29T15:01:01Z",
+      "labels": [
+        "bug",
+        "status-discovery"
+      ],
+      "commentsCount": 11,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [x] making Bruno unusable for me - [ ] slowing me down but I'm able to continue working - [ ] annoyin...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #9525 by @Pazificateur69 (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 49081,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "ai_disclosure_notice",
+              "blocking": false,
+              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+              "source": "PULL_REQUEST_TEMPLATE.md, closed_pr_#10476"
+            }
+          ],
+          "notes": [
+            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (PULL_REQUEST_TEMPLATE.md, closed_pr_#10476)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 9525,
+            "title": "fix(bruno-js): expose File and DOMException to the node-vm sandbox",
+            "state": "OPEN",
+            "author": "Pazificateur69",
+            "url": "https://github.com/usebruno/bruno/pull/9525",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-30T05:56:34Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 20,
+        "medianMergeHours": 113.1
+      },
+      "score": {
+        "velocity": 21,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 83
+      }
+    },
+    {
+      "id": "apache/opennlp#1600",
+      "repo": "apache/opennlp",
+      "number": 1600,
+      "title": "[OPENNLP-383] Model compatibility check fails if model contains an unknown artifact",
+      "url": "https://github.com/apache/opennlp/issues/1600",
+      "state": "OPEN",
+      "createdAt": "2026-11-19T07:53:19Z",
+      "updatedAt": "2026-11-19T08:45:27Z",
+      "labels": [
+        "bug",
+        "component: models",
+        "imported-jira-issue"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "<p>The BaseModel class has a check to ensure that a model is matching the component which is loading it. This check is not performed when the model contains an artifact for which n...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing merged PR #618 by @dependabot (pr_number_reference)"
+        ],
+        "policy": {
+          "repo": "apache/opennlp",
+          "url": "https://github.com/apache/opennlp",
+          "stars": 1612,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "ai_disclosure_notice",
+              "blocking": false,
+              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+              "source": "AGENTS.md"
+            },
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "AGENTS.md"
+            }
+          ],
+          "notes": [
+            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 618,
+            "title": "OPENNLP-1574 - Bump org.jacoco:jacoco-maven-plugin from 0.8.11 to 0.8.12",
+            "state": "MERGED",
+            "author": "dependabot",
+            "url": "https://github.com/apache/opennlp/pull/618",
+            "source": "pr_number_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-30T05:56:32Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 16,
+        "recentSampleSize": 18,
+        "medianMergeHours": 37.8
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 18,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 82
       }
     },
     {
@@ -1745,7 +2383,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1613,
+          "stars": 1612,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1805,162 +2443,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:28Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 18,
-        "medianMergeHours": 37.8
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 20,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 84
-      }
-    },
-    {
-      "id": "apache/hop#10270",
-      "repo": "apache/hop",
-      "number": 10270,
-      "title": "[Task]: Mitigate confirmed buffer deadlocks in the Local pipeline engine",
-      "url": "https://github.com/apache/hop/issues/10270",
-      "state": "OPEN",
-      "createdAt": "2026-12-26T17:49:57Z",
-      "updatedAt": "2026-12-26T17:53:12Z",
-      "labels": [
-        "awaiting triage",
-        "P3",
-        "Pipelines"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "Current deadlock detection and spill enablement is based on topology, it is not sufficient for common patterns and lead to enabling spilling even when deadlocks are impossible (ex:...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10271 by @rmannibucau (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1576,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            },
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `awaiting triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10271,
-            "title": "Fixes #10270, Mitigate confirmed buffer deadlocks in the Local pipeline engine",
-            "state": "OPEN",
-            "author": "rmannibucau",
-            "url": "https://github.com/apache/hop/pull/10271",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-29T23:24:32Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 10.8
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 14,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 82
-      }
-    },
-    {
-      "id": "apache/opennlp#1600",
-      "repo": "apache/opennlp",
-      "number": 1600,
-      "title": "[OPENNLP-383] Model compatibility check fails if model contains an unknown artifact",
-      "url": "https://github.com/apache/opennlp/issues/1600",
-      "state": "OPEN",
-      "createdAt": "2026-11-19T07:53:19Z",
-      "updatedAt": "2026-11-19T08:45:27Z",
-      "labels": [
-        "bug",
-        "component: models",
-        "imported-jira-issue"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "<p>The BaseModel class has a check to ensure that a model is matching the component which is loading it. This check is not performed when the model contains an artifact for which n...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing merged PR #618 by @dependabot (pr_number_reference)"
-        ],
-        "policy": {
-          "repo": "apache/opennlp",
-          "url": "https://github.com/apache/opennlp",
-          "stars": 1613,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "ai_disclosure_notice",
-              "blocking": false,
-              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-              "source": "AGENTS.md"
-            },
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "AGENTS.md"
-            }
-          ],
-          "notes": [
-            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 618,
-            "title": "OPENNLP-1574 - Bump org.jacoco:jacoco-maven-plugin from 0.8.11 to 0.8.12",
-            "state": "MERGED",
-            "author": "dependabot",
-            "url": "https://github.com/apache/opennlp/pull/618",
-            "source": "pr_number_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-29T23:24:28Z"
+        "inspectedAt": "2026-12-30T05:56:31Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -1973,535 +2456,6 @@
         "repoHealth": 18,
         "stackFit": 20,
         "total": 82
-      }
-    },
-    {
-      "id": "usebruno/bruno#5860",
-      "repo": "usebruno/bruno",
-      "number": 5860,
-      "title": "Python script generated from multipart-form request with file attachment contains an open() call in a string instead of actuall function call",
-      "url": "https://github.com/usebruno/bruno/issues/5860",
-      "state": "OPEN",
-      "createdAt": "2025-10-21T16:56:50Z",
-      "updatedAt": "2026-12-28T17:08:02Z",
-      "labels": [
-        "bug",
-        "status-discovery"
-      ],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] making Bruno unusable for me - [ ] slowing me down but I'm able to continue working - [x] annoyin...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10442 by @Shivamku19 (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 49078,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "ai_disclosure_notice",
-              "blocking": false,
-              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-              "source": "PULL_REQUEST_TEMPLATE.md, closed_pr_#10476"
-            }
-          ],
-          "notes": [
-            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (PULL_REQUEST_TEMPLATE.md, closed_pr_#10476)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10442,
-            "title": "fix(generate-code): unwrap quoted open() calls for python requests files",
-            "state": "OPEN",
-            "author": "Shivamku19",
-            "url": "https://github.com/usebruno/bruno/pull/10442",
-            "source": "timeline_cross_reference"
-          },
-          {
-            "number": 10324,
-            "title": "fix(generate-code): open multipart files in Python requests snippets",
-            "state": "CLOSED",
-            "author": "kminz-saloni",
-            "url": "https://github.com/usebruno/bruno/pull/10324",
-            "source": "pr_number_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-29T23:24:31Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 20,
-        "medianMergeHours": 135.1
-      },
-      "score": {
-        "velocity": 16,
-        "actionability": 26,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 82
-      }
-    },
-    {
-      "id": "usebruno/bruno#4891",
-      "repo": "usebruno/bruno",
-      "number": 4891,
-      "title": "Using newlines inside JSON attribute values breaks Python Requests Code Generation",
-      "url": "https://github.com/usebruno/bruno/issues/4891",
-      "state": "OPEN",
-      "createdAt": "2025-06-13T17:19:49Z",
-      "updatedAt": "2026-12-29T10:12:49Z",
-      "labels": [
-        "bug",
-        "status-tracking"
-      ],
-      "commentsCount": 2,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "BRU-4869 - [x] I have searched existing issues and found nothing related to my issue. - [ ] making Bruno unusable for me - [ ] slowing me down but I'm able to continue working - [x...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10488 by @naztekinalp (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 49078,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "ai_disclosure_notice",
-              "blocking": false,
-              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-              "source": "PULL_REQUEST_TEMPLATE.md, closed_pr_#10476"
-            }
-          ],
-          "notes": [
-            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (PULL_REQUEST_TEMPLATE.md, closed_pr_#10476)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10488,
-            "title": "fix(generate-code): escape special characters in Python requests JSON payloads",
-            "state": "OPEN",
-            "author": "naztekinalp",
-            "url": "https://github.com/usebruno/bruno/pull/10488",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-29T23:24:30Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 20,
-        "medianMergeHours": 135.1
-      },
-      "score": {
-        "velocity": 16,
-        "actionability": 26,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 82
-      }
-    },
-    {
-      "id": "apache/opennlp#1669",
-      "repo": "apache/opennlp",
-      "number": 1669,
-      "title": "[OPENNLP-1967] Resolve trainers through providers and accept provider names in ExtensionLoader",
-      "url": "https://github.com/apache/opennlp/issues/1669",
-      "state": "OPEN",
-      "createdAt": "2026-11-19T08:00:02Z",
-      "updatedAt": "2026-12-27T19:09:07Z",
-      "labels": [
-        "improvement",
-        "component: ml",
-        "imported-jira-issue",
-        "spi"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "<p><tt>TrainerFactory</tt> keeps a <tt>BUILTIN&#95;TRAINERS</tt> map filled with <tt>Class.forName</tt> from <tt>AlgorithmType</tt>, and for other values tries <tt>ExtensionLoader<...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #1802 by @rzo1 (timeline_cross_reference)",
-          "Competing merged PR #412 by @dependabot (pr_number_reference)"
-        ],
-        "policy": {
-          "repo": "apache/opennlp",
-          "url": "https://github.com/apache/opennlp",
-          "stars": 1613,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "ai_disclosure_notice",
-              "blocking": false,
-              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-              "source": "AGENTS.md"
-            },
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "AGENTS.md"
-            }
-          ],
-          "notes": [
-            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 1802,
-            "title": "GH-1669: Resolve trainers through providers and accept provider names in ExtensionLoader",
-            "state": "OPEN",
-            "author": "rzo1",
-            "url": "https://github.com/apache/opennlp/pull/1802",
-            "source": "timeline_cross_reference"
-          },
-          {
-            "number": 412,
-            "title": "Bump junit from 4.13 to 4.13.1",
-            "state": "MERGED",
-            "author": "dependabot",
-            "url": "https://github.com/apache/opennlp/pull/412",
-            "source": "pr_number_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-29T23:24:27Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 18,
-        "medianMergeHours": 37.8
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 14,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 78
-      }
-    },
-    {
-      "id": "usebruno/bruno#10457",
-      "repo": "usebruno/bruno",
-      "number": 10457,
-      "title": "CLI Quick Start step 9: `cd petstore-api && bru run` fails on 4.4.0, because import now creates a subfolder",
-      "url": "https://github.com/usebruno/bruno/issues/10457",
-      "state": "OPEN",
-      "createdAt": "2026-12-28T22:09:41Z",
-      "updatedAt": "2026-12-29T03:48:32Z",
-      "labels": [],
-      "commentsCount": 2,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [x] This feature was working in a previous version but is broken in the current release. CLI 4.4.0 Li...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #291 by @ITanmayMalik (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 49078,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "ai_disclosure_notice",
-              "blocking": false,
-              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-              "source": "PULL_REQUEST_TEMPLATE.md, closed_pr_#10476"
-            }
-          ],
-          "notes": [
-            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (PULL_REQUEST_TEMPLATE.md, closed_pr_#10476)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 291,
-            "title": "docs: fix CLI Quick Start imported collection path",
-            "state": "OPEN",
-            "author": "ITanmayMalik",
-            "url": "https://github.com/usebruno/bruno-docs/pull/291",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-29T23:24:31Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 20,
-        "medianMergeHours": 135.1
-      },
-      "score": {
-        "velocity": 16,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 78
-      }
-    },
-    {
-      "id": "usebruno/bruno#7362",
-      "repo": "usebruno/bruno",
-      "number": 7362,
-      "title": "Impossible to use built-in library 'cheerio' with CLI ( ../webidl: File is not defined)",
-      "url": "https://github.com/usebruno/bruno/issues/7362",
-      "state": "OPEN",
-      "createdAt": "2026-03-04T17:29:44Z",
-      "updatedAt": "2026-12-29T15:01:01Z",
-      "labels": [
-        "bug",
-        "status-discovery"
-      ],
-      "commentsCount": 11,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [x] making Bruno unusable for me - [ ] slowing me down but I'm able to continue working - [ ] annoyin...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #9525 by @Pazificateur69 (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 49078,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "ai_disclosure_notice",
-              "blocking": false,
-              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-              "source": "PULL_REQUEST_TEMPLATE.md, closed_pr_#10476"
-            }
-          ],
-          "notes": [
-            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (PULL_REQUEST_TEMPLATE.md, closed_pr_#10476)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 9525,
-            "title": "fix(bruno-js): expose File and DOMException to the node-vm sandbox",
-            "state": "OPEN",
-            "author": "Pazificateur69",
-            "url": "https://github.com/usebruno/bruno/pull/9525",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-29T23:24:30Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 20,
-        "medianMergeHours": 135.1
-      },
-      "score": {
-        "velocity": 16,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 78
-      }
-    },
-    {
-      "id": "apache/opennlp#1625",
-      "repo": "apache/opennlp",
-      "number": 1625,
-      "title": "[OPENNLP-1162] Add a script detector to the language detector ",
-      "url": "https://github.com/apache/opennlp/issues/1625",
-      "state": "OPEN",
-      "createdAt": "2026-11-19T07:57:32Z",
-      "updatedAt": "2026-11-19T08:45:20Z",
-      "labels": [
-        "new feature",
-        "imported-jira-issue",
-        "component: language detector"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "<p>To be able to make better predictions it seems to be helpful to recognize the script a text is written in.</p> <p>The script detector can be added as a new feature to the langua...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing merged PR #761 by @dependabot (pr_number_reference)"
-        ],
-        "policy": {
-          "repo": "apache/opennlp",
-          "url": "https://github.com/apache/opennlp",
-          "stars": 1613,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "ai_disclosure_notice",
-              "blocking": false,
-              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-              "source": "AGENTS.md"
-            },
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "AGENTS.md"
-            }
-          ],
-          "notes": [
-            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 761,
-            "title": "OPENNLP-1722: Update jacoco-maven-plugin to 0.8.13",
-            "state": "MERGED",
-            "author": "dependabot",
-            "url": "https://github.com/apache/opennlp/pull/761",
-            "source": "pr_number_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-29T23:24:28Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 18,
-        "medianMergeHours": 37.8
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 10,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 74
-      }
-    },
-    {
-      "id": "apache/opennlp#1616",
-      "repo": "apache/opennlp",
-      "number": 1616,
-      "title": "[OPENNLP-817] Add support for creating probabilistic CFG from samples",
-      "url": "https://github.com/apache/opennlp/issues/1616",
-      "state": "OPEN",
-      "createdAt": "2026-11-19T07:57:07Z",
-      "updatedAt": "2026-11-19T08:45:25Z",
-      "labels": [
-        "improvement",
-        "component: parser",
-        "imported-jira-issue"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "<p>It'd be good to be able to create a PCFG from existing samples of expansions, like e.g. parse trees.</p> --- <details><summary><i>Originally reported by <a title=\"Tommaso Teofil...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing merged PR #761 by @dependabot (pr_number_reference)"
-        ],
-        "policy": {
-          "repo": "apache/opennlp",
-          "url": "https://github.com/apache/opennlp",
-          "stars": 1613,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "ai_disclosure_notice",
-              "blocking": false,
-              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-              "source": "AGENTS.md"
-            },
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "AGENTS.md"
-            }
-          ],
-          "notes": [
-            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 761,
-            "title": "OPENNLP-1722: Update jacoco-maven-plugin to 0.8.13",
-            "state": "MERGED",
-            "author": "dependabot",
-            "url": "https://github.com/apache/opennlp/pull/761",
-            "source": "pr_number_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-29T23:24:28Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 18,
-        "medianMergeHours": 37.8
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 10,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 74
       }
     },
     {
@@ -2530,7 +2484,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49078,
+          "stars": 49081,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2584,49 +2538,50 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:30Z"
+        "inspectedAt": "2026-12-30T05:56:34Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
+        "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 135.1
+        "medianMergeHours": 113.1
       },
       "score": {
-        "velocity": 16,
+        "velocity": 21,
         "actionability": 18,
         "repoHealth": 20,
         "stackFit": 20,
-        "total": 74
+        "total": 79
       }
     },
     {
-      "id": "apache/opennlp#1596",
+      "id": "apache/opennlp#1669",
       "repo": "apache/opennlp",
-      "number": 1596,
-      "title": "[OPENNLP-1270] Add new languages to the language detector",
-      "url": "https://github.com/apache/opennlp/issues/1596",
+      "number": 1669,
+      "title": "[OPENNLP-1967] Resolve trainers through providers and accept provider names in ExtensionLoader",
+      "url": "https://github.com/apache/opennlp/issues/1669",
       "state": "OPEN",
-      "createdAt": "2026-11-19T07:50:56Z",
-      "updatedAt": "2026-11-19T08:45:29Z",
+      "createdAt": "2026-11-19T08:00:02Z",
+      "updatedAt": "2026-12-27T19:09:07Z",
       "labels": [
-        "task",
-        "component: models",
+        "improvement",
+        "component: ml",
         "imported-jira-issue",
-        "component: language detector"
+        "spi"
       ],
-      "commentsCount": 9,
+      "commentsCount": 1,
       "stack": "java",
       "inWatchlist": true,
-      "reproSummary": "<p>Leipzig has several other languages that might be useful to add to the language detector. I've selected some with &gt; 10k sentences. Once I build the model and evaluate perform...",
+      "reproSummary": "<p><tt>TrainerFactory</tt> keeps a <tt>BUILTIN&#95;TRAINERS</tt> map filled with <tt>Class.forName</tt> from <tt>AlgorithmType</tt>, and for other values tries <tt>ExtensionLoader<...",
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing merged PR #618 by @dependabot (pr_number_reference)"
+          "Competing open PR #1802 by @rzo1 (timeline_cross_reference)",
+          "Competing merged PR #412 by @dependabot (pr_number_reference)"
         ],
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1613,
+          "stars": 1612,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2655,15 +2610,23 @@
         "claimSignals": [],
         "competingPrs": [
           {
-            "number": 618,
-            "title": "OPENNLP-1574 - Bump org.jacoco:jacoco-maven-plugin from 0.8.11 to 0.8.12",
+            "number": 1802,
+            "title": "GH-1669: Resolve trainers through providers and accept provider names in ExtensionLoader",
+            "state": "OPEN",
+            "author": "rzo1",
+            "url": "https://github.com/apache/opennlp/pull/1802",
+            "source": "timeline_cross_reference"
+          },
+          {
+            "number": 412,
+            "title": "Bump junit from 4.13 to 4.13.1",
             "state": "MERGED",
             "author": "dependabot",
-            "url": "https://github.com/apache/opennlp/pull/618",
+            "url": "https://github.com/apache/opennlp/pull/412",
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:28Z"
+        "inspectedAt": "2026-12-30T05:56:31Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -2672,10 +2635,10 @@
       },
       "score": {
         "velocity": 26,
-        "actionability": 6,
+        "actionability": 14,
         "repoHealth": 18,
         "stackFit": 20,
-        "total": 70
+        "total": 78
       }
     },
     {
@@ -2705,7 +2668,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49078,
+          "stars": 49081,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2757,19 +2720,19 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:30Z"
+        "inspectedAt": "2026-12-30T05:56:34Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
+        "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 135.1
+        "medianMergeHours": 113.1
       },
       "score": {
-        "velocity": 16,
+        "velocity": 21,
         "actionability": 14,
         "repoHealth": 20,
         "stackFit": 20,
-        "total": 70
+        "total": 75
       }
     },
     {
@@ -2797,7 +2760,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49078,
+          "stars": 49081,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2827,17 +2790,252 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:31Z"
+        "inspectedAt": "2026-12-30T05:56:35Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 17,
+        "recentSampleSize": 20,
+        "medianMergeHours": 113.1
+      },
+      "score": {
+        "velocity": 21,
+        "actionability": 14,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 75
+      }
+    },
+    {
+      "id": "apache/opennlp#1625",
+      "repo": "apache/opennlp",
+      "number": 1625,
+      "title": "[OPENNLP-1162] Add a script detector to the language detector ",
+      "url": "https://github.com/apache/opennlp/issues/1625",
+      "state": "OPEN",
+      "createdAt": "2026-11-19T07:57:32Z",
+      "updatedAt": "2026-11-19T08:45:20Z",
+      "labels": [
+        "new feature",
+        "imported-jira-issue",
+        "component: language detector"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "<p>To be able to make better predictions it seems to be helpful to recognize the script a text is written in.</p> <p>The script detector can be added as a new feature to the langua...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing merged PR #761 by @dependabot (pr_number_reference)"
+        ],
+        "policy": {
+          "repo": "apache/opennlp",
+          "url": "https://github.com/apache/opennlp",
+          "stars": 1612,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "ai_disclosure_notice",
+              "blocking": false,
+              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+              "source": "AGENTS.md"
+            },
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "AGENTS.md"
+            }
+          ],
+          "notes": [
+            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 761,
+            "title": "OPENNLP-1722: Update jacoco-maven-plugin to 0.8.13",
+            "state": "MERGED",
+            "author": "dependabot",
+            "url": "https://github.com/apache/opennlp/pull/761",
+            "source": "pr_number_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-30T05:56:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
-        "recentSampleSize": 20,
-        "medianMergeHours": 135.1
+        "recentSampleSize": 18,
+        "medianMergeHours": 37.8
       },
       "score": {
-        "velocity": 16,
-        "actionability": 14,
-        "repoHealth": 20,
+        "velocity": 26,
+        "actionability": 10,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 74
+      }
+    },
+    {
+      "id": "apache/opennlp#1616",
+      "repo": "apache/opennlp",
+      "number": 1616,
+      "title": "[OPENNLP-817] Add support for creating probabilistic CFG from samples",
+      "url": "https://github.com/apache/opennlp/issues/1616",
+      "state": "OPEN",
+      "createdAt": "2026-11-19T07:57:07Z",
+      "updatedAt": "2026-11-19T08:45:25Z",
+      "labels": [
+        "improvement",
+        "component: parser",
+        "imported-jira-issue"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "<p>It'd be good to be able to create a PCFG from existing samples of expansions, like e.g. parse trees.</p> --- <details><summary><i>Originally reported by <a title=\"Tommaso Teofil...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing merged PR #761 by @dependabot (pr_number_reference)"
+        ],
+        "policy": {
+          "repo": "apache/opennlp",
+          "url": "https://github.com/apache/opennlp",
+          "stars": 1612,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "ai_disclosure_notice",
+              "blocking": false,
+              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+              "source": "AGENTS.md"
+            },
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "AGENTS.md"
+            }
+          ],
+          "notes": [
+            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 761,
+            "title": "OPENNLP-1722: Update jacoco-maven-plugin to 0.8.13",
+            "state": "MERGED",
+            "author": "dependabot",
+            "url": "https://github.com/apache/opennlp/pull/761",
+            "source": "pr_number_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-30T05:56:32Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 16,
+        "recentSampleSize": 18,
+        "medianMergeHours": 37.8
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 10,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 74
+      }
+    },
+    {
+      "id": "apache/opennlp#1596",
+      "repo": "apache/opennlp",
+      "number": 1596,
+      "title": "[OPENNLP-1270] Add new languages to the language detector",
+      "url": "https://github.com/apache/opennlp/issues/1596",
+      "state": "OPEN",
+      "createdAt": "2026-11-19T07:50:56Z",
+      "updatedAt": "2026-11-19T08:45:29Z",
+      "labels": [
+        "task",
+        "component: models",
+        "imported-jira-issue",
+        "component: language detector"
+      ],
+      "commentsCount": 9,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "<p>Leipzig has several other languages that might be useful to add to the language detector. I've selected some with &gt; 10k sentences. Once I build the model and evaluate perform...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing merged PR #618 by @dependabot (pr_number_reference)"
+        ],
+        "policy": {
+          "repo": "apache/opennlp",
+          "url": "https://github.com/apache/opennlp",
+          "stars": 1612,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "ai_disclosure_notice",
+              "blocking": false,
+              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+              "source": "AGENTS.md"
+            },
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "AGENTS.md"
+            }
+          ],
+          "notes": [
+            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 618,
+            "title": "OPENNLP-1574 - Bump org.jacoco:jacoco-maven-plugin from 0.8.11 to 0.8.12",
+            "state": "MERGED",
+            "author": "dependabot",
+            "url": "https://github.com/apache/opennlp/pull/618",
+            "source": "pr_number_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-30T05:56:31Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 16,
+        "recentSampleSize": 18,
+        "medianMergeHours": 37.8
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 6,
+        "repoHealth": 18,
         "stackFit": 20,
         "total": 70
       }
@@ -2871,7 +3069,7 @@
         "policy": {
           "repo": "apache/opennlp",
           "url": "https://github.com/apache/opennlp",
-          "stars": 1613,
+          "stars": 1612,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2906,7 +3104,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-29T23:24:27Z"
+        "inspectedAt": "2026-12-30T05:56:31Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -2945,7 +3143,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49078,
+          "stars": 49081,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2973,19 +3171,19 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-29T23:24:30Z"
+        "inspectedAt": "2026-12-30T05:56:34Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
+        "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 135.1
+        "medianMergeHours": 113.1
       },
       "score": {
-        "velocity": 16,
+        "velocity": 21,
         "actionability": 20,
         "repoHealth": 20,
         "stackFit": 20,
-        "total": 76
+        "total": 81
       }
     },
     {
@@ -3013,7 +3211,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49078,
+          "stars": 49081,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -3056,19 +3254,19 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-29T23:24:31Z"
+        "inspectedAt": "2026-12-30T05:56:34Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
+        "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 135.1
+        "medianMergeHours": 113.1
       },
       "score": {
-        "velocity": 16,
+        "velocity": 21,
         "actionability": 18,
         "repoHealth": 20,
         "stackFit": 20,
-        "total": 74
+        "total": 79
       }
     },
     {
@@ -3117,7 +3315,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-29T23:24:29Z"
+        "inspectedAt": "2026-12-30T05:56:33Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -3178,7 +3376,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-29T23:24:29Z"
+        "inspectedAt": "2026-12-30T05:56:33Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -3191,146 +3389,6 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 88
-      }
-    },
-    {
-      "id": "apache/hop#10161",
-      "repo": "apache/hop",
-      "number": 10161,
-      "title": "[Task]: \"Closure generator\": fix documentation and add example",
-      "url": "https://github.com/apache/hop/issues/10161",
-      "state": "OPEN",
-      "createdAt": "2026-12-22T14:11:04Z",
-      "updatedAt": "2026-12-22T14:14:29Z",
-      "labels": [
-        "awaiting triage",
-        "P3",
-        "Documentation",
-        "Samples",
-        "Transforms"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "As discussed with @bamaer via EMail: The \"Closure generator\" transform documentation should get rid of Mondrian-related sections: to generate a Reflexive Transitive Closure Table f...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `awaiting triage` (issue_triage)",
-          "Issue carries gating/triage label `awaiting triage`"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1576,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            },
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `awaiting triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-29T23:24:32Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 10.8
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 18,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 86
-      }
-    },
-    {
-      "id": "apache/hop#8489",
-      "repo": "apache/hop",
-      "number": 8489,
-      "title": "[Task]:  Switch the 'User defined Java class' transform dialog to the TM4E content editor",
-      "url": "https://github.com/apache/hop/issues/8489",
-      "state": "OPEN",
-      "createdAt": "2026-09-20T18:31:34Z",
-      "updatedAt": "2026-12-28T22:38:35Z",
-      "labels": [
-        "awaiting triage",
-        "P3",
-        "Transforms"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "Replace the JavaStyledTextComp in dialog with IContentEditorWidget Add the JavaScript TextMate grammar (source.java) to ContentEditorTm4eSupport Priority: 3 Component: Transforms",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `awaiting triage` (issue_triage)",
-          "Issue carries gating/triage label `awaiting triage`"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1576,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            },
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `awaiting triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-29T23:24:31Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 10.8
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 18,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 86
       }
     },
     {
@@ -3381,7 +3439,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-29T23:24:29Z"
+        "inspectedAt": "2026-12-30T05:56:32Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -3394,75 +3452,6 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 84
-      }
-    },
-    {
-      "id": "apache/hop#10263",
-      "repo": "apache/hop",
-      "number": 10263,
-      "title": "[Task]: Improve Japanese translations and standardize core terminology",
-      "url": "https://github.com/apache/hop/issues/10263",
-      "state": "OPEN",
-      "createdAt": "2026-12-26T06:44:48Z",
-      "updatedAt": "2026-12-29T20:53:17Z",
-      "labels": [
-        "awaiting triage",
-        "P2",
-        "Hop Gui"
-      ],
-      "commentsCount": 5,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "Japanese is currently available as a beta language in Apache Hop, with approximately 41.8% of the strings translated in Weblate. Although the English terminology has changed since ...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `awaiting triage` (issue_triage)",
-          "Issue carries gating/triage label `awaiting triage`"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1576,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            },
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `awaiting triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2026-12-29T23:24:26Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 10.8
-      },
-      "score": {
-        "velocity": 30,
-        "actionability": 12,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 80
       }
     },
     {
@@ -3491,7 +3480,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49078,
+          "stars": 49081,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -3518,19 +3507,19 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-29T23:24:31Z"
+        "inspectedAt": "2026-12-30T05:56:35Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
+        "recentExternalMergedCount": 17,
         "recentSampleSize": 20,
-        "medianMergeHours": 135.1
+        "medianMergeHours": 113.1
       },
       "score": {
-        "velocity": 16,
+        "velocity": 21,
         "actionability": 20,
         "repoHealth": 20,
         "stackFit": 20,
-        "total": 76
+        "total": 81
       }
     }
   ],
@@ -3543,12 +3532,11 @@
       "isDraft": false,
       "updatedAt": "2026-12-07T10:29:21Z",
       "headRefOid": "415eba5dbbde69447d41f1da6eb85caaa07d2f31",
-      "mergeable": "CONFLICTING",
-      "mergeStateStatus": "DIRTY",
+      "mergeable": "UNKNOWN",
+      "mergeStateStatus": "UNKNOWN",
       "reviewDecision": null,
       "category": "needs_action",
       "actionReasons": [
-        "Merge conflicts detected against base branch",
         "1 unresolved review thread",
         "1 failing CI check(s): security/snyk (Bruno)"
       ],
@@ -3612,8 +3600,8 @@
       "isDraft": false,
       "updatedAt": "2026-11-27T08:02:15Z",
       "headRefOid": "0a08cf6e8a3bef9a6519f26fb8ee1aee17d8848f",
-      "mergeable": "MERGEABLE",
-      "mergeStateStatus": "BLOCKED",
+      "mergeable": "UNKNOWN",
+      "mergeStateStatus": "UNKNOWN",
       "reviewDecision": null,
       "category": "waiting",
       "actionReasons": [
