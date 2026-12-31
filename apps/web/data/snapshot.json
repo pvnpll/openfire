@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T05:57:47Z",
+  "generatedAt": "2026-12-31T14:18:30Z",
   "author": "pvnpll",
   "watchlist": [
     "apache/hop",
@@ -13,13 +13,65 @@
     "nejib1/Free-LLM"
   ],
   "summary": {
-    "readyCount": 5,
-    "filteredCount": 43,
+    "readyCount": 7,
+    "filteredCount": 41,
     "openPrsCount": 4,
     "needsActionPrsCount": 2,
     "mergedExportCount": 7
   },
   "readyIssues": [
+    {
+      "id": "apache/jmeter#7001",
+      "repo": "apache/jmeter",
+      "number": 7001,
+      "title": "HTTPHC4Impl shared InheritableThreadLocal HTTP client cache causes \"Socket closed\" / \"Connection pool shut down\" when a controller runs JMeterThread children on shared executor threads",
+      "url": "https://github.com/apache/jmeter/issues/7001",
+      "state": "OPEN",
+      "createdAt": "2026-12-31T07:11:46Z",
+      "updatedAt": "2026-12-31T07:11:46Z",
+      "labels": [],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "- JMeter 5.6.3 (behavior also present since 5.3; related to #5365 / Bugzilla 64618) - jmeter-parallel (Parallel Controller) 0.13.2 - Java 21 When a test plan runs HTTPS samplers in...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Zero active claims across 0 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9647,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-31T14:18:25Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 18,
+        "recentSampleSize": 20,
+        "medianMergeHours": 30.4
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 88
+      }
+    },
     {
       "id": "apache/hop#10335",
       "repo": "apache/hop",
@@ -70,12 +122,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-31T05:57:46Z"
+        "inspectedAt": "2026-12-31T14:18:29Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 37.1
+        "medianMergeHours": 29.4
       },
       "score": {
         "velocity": 26,
@@ -113,7 +165,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49099,
+          "stars": 49109,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -134,12 +186,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-31T05:57:46Z"
+        "inspectedAt": "2026-12-31T14:18:28Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 13,
         "recentSampleSize": 20,
-        "medianMergeHours": 20.7
+        "medianMergeHours": 22.4
       },
       "score": {
         "velocity": 26,
@@ -208,11 +260,11 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-31T05:57:43Z"
+        "inspectedAt": "2026-12-31T14:18:25Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 18,
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 16,
         "medianMergeHours": 37.8
       },
       "score": {
@@ -282,11 +334,84 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-31T05:57:43Z"
+        "inspectedAt": "2026-12-31T14:18:24Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 18,
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 16,
+        "medianMergeHours": 37.8
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 10,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 74
+      }
+    },
+    {
+      "id": "apache/opennlp#1629",
+      "repo": "apache/opennlp",
+      "number": 1629,
+      "title": "[OPENNLP-1316] Expand common contractions in the english language",
+      "url": "https://github.com/apache/opennlp/issues/1629",
+      "state": "OPEN",
+      "createdAt": "2026-11-19T07:57:58Z",
+      "updatedAt": "2026-11-19T08:45:15Z",
+      "labels": [
+        "new feature",
+        "component: tokenizer",
+        "imported-jira-issue"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "<p>Hi, I want to know if OPENNLP needs to expand contractions.</p> <p>i.g. <ins><em><b>n't</b></em></ins> -&gt; <em><b>not</b></em>, <ins><em><b>'ve</b></em></ins> -&gt; <em><b>hav...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Advisory: Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+          "Advisory: Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+          "Zero active claims across 1 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "apache/opennlp",
+          "url": "https://github.com/apache/opennlp",
+          "stars": 1612,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "ai_disclosure_notice",
+              "blocking": false,
+              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+              "source": "AGENTS.md"
+            },
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "AGENTS.md"
+            }
+          ],
+          "notes": [
+            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-31T14:18:25Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 16,
         "medianMergeHours": 37.8
       },
       "score": {
@@ -355,11 +480,11 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-31T05:57:43Z"
+        "inspectedAt": "2026-12-31T14:18:24Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 18,
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 16,
         "medianMergeHours": 37.8
       },
       "score": {
@@ -398,7 +523,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49099,
+          "stars": 49109,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -444,12 +569,12 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:46Z"
+        "inspectedAt": "2026-12-31T14:18:29Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 13,
         "recentSampleSize": 20,
-        "medianMergeHours": 20.7
+        "medianMergeHours": 22.4
       },
       "score": {
         "velocity": 26,
@@ -467,7 +592,7 @@
       "url": "https://github.com/usebruno/bruno/issues/4891",
       "state": "OPEN",
       "createdAt": "2025-06-13T17:19:49Z",
-      "updatedAt": "2026-12-29T10:12:49Z",
+      "updatedAt": "2026-12-31T11:31:59Z",
       "labels": [
         "bug",
         "status-tracking"
@@ -479,13 +604,12 @@
       "preCheck": {
         "verdict": "has_pr",
         "reasons": [
-          "Competing open PR #10488 by @naztekinalp (timeline_cross_reference)",
           "Competing open PR #9636 by @Mark007-R (timeline_cross_reference)"
         ],
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49099,
+          "stars": 49109,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -507,28 +631,28 @@
         "claimSignals": [],
         "competingPrs": [
           {
-            "number": 10488,
-            "title": "fix(generate-code): escape special characters in Python requests JSON payloads",
-            "state": "OPEN",
-            "author": "naztekinalp",
-            "url": "https://github.com/usebruno/bruno/pull/10488",
-            "source": "timeline_cross_reference"
-          },
-          {
             "number": 9636,
             "title": "fix(generate-code): escape strings in Python requests snippets",
             "state": "OPEN",
             "author": "Mark007-R",
             "url": "https://github.com/usebruno/bruno/pull/9636",
             "source": "timeline_cross_reference"
+          },
+          {
+            "number": 10488,
+            "title": "fix(generate-code): escape special characters in Python requests JSON payloads",
+            "state": "CLOSED",
+            "author": "naztekinalp",
+            "url": "https://github.com/usebruno/bruno/pull/10488",
+            "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:46Z"
+        "inspectedAt": "2026-12-31T14:18:28Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 13,
         "recentSampleSize": 20,
-        "medianMergeHours": 20.7
+        "medianMergeHours": 22.4
       },
       "score": {
         "velocity": 26,
@@ -563,7 +687,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9645,
+          "stars": 9647,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -592,7 +716,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:44Z"
+        "inspectedAt": "2026-12-31T14:18:26Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -632,7 +756,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9645,
+          "stars": 9647,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -661,7 +785,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:44Z"
+        "inspectedAt": "2026-12-31T14:18:26Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -701,7 +825,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9645,
+          "stars": 9647,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -730,7 +854,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:44Z"
+        "inspectedAt": "2026-12-31T14:18:26Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -770,7 +894,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9645,
+          "stars": 9647,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -799,7 +923,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:44Z"
+        "inspectedAt": "2026-12-31T14:18:26Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -839,7 +963,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9645,
+          "stars": 9647,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -868,7 +992,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:44Z"
+        "inspectedAt": "2026-12-31T14:18:26Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -908,7 +1032,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9645,
+          "stars": 9647,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -937,7 +1061,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:44Z"
+        "inspectedAt": "2026-12-31T14:18:26Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -977,7 +1101,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9645,
+          "stars": 9647,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1013,88 +1137,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:44Z"
+        "inspectedAt": "2026-12-31T14:18:26Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
         "recentSampleSize": 20,
         "medianMergeHours": 30.4
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 88
-      }
-    },
-    {
-      "id": "usebruno/bruno#10508",
-      "repo": "usebruno/bruno",
-      "number": 10508,
-      "title": "Generated docs playground sends form-urlencoded and XML bodies as text/plain",
-      "url": "https://github.com/usebruno/bruno/issues/10508",
-      "state": "OPEN",
-      "createdAt": "2026-12-30T13:22:31Z",
-      "updatedAt": "2026-12-30T13:22:31Z",
-      "labels": [
-        "bug",
-        "status-new"
-      ],
-      "commentsCount": 0,
-      "stack": "typescript",
-      "inWatchlist": true,
-      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [x] Slowing me down but I'm able to continue working. - [ ] Annoy...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #136 by @vaibhavmashal (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "usebruno/bruno",
-          "url": "https://github.com/usebruno/bruno",
-          "stars": 49099,
-          "primaryLanguage": "JavaScript",
-          "license": "MIT",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "ai_disclosure_notice",
-              "blocking": false,
-              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-              "source": "PULL_REQUEST_TEMPLATE.md"
-            },
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `status-new`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (PULL_REQUEST_TEMPLATE.md)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 136,
-            "title": "fix(playground): set content types for form and XML requests",
-            "state": "OPEN",
-            "author": "vaibhavmashal",
-            "url": "https://github.com/usebruno/bruno-api-docs/pull/136",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-31T05:57:45Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 17,
-        "recentSampleSize": 20,
-        "medianMergeHours": 20.7
       },
       "score": {
         "velocity": 26,
@@ -1129,7 +1177,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49099,
+          "stars": 49109,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1159,12 +1207,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:46Z"
+        "inspectedAt": "2026-12-31T14:18:28Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 13,
         "recentSampleSize": 20,
-        "medianMergeHours": 20.7
+        "medianMergeHours": 22.4
       },
       "score": {
         "velocity": 26,
@@ -1230,12 +1278,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:42Z"
+        "inspectedAt": "2026-12-31T14:18:23Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 37.1
+        "medianMergeHours": 29.4
       },
       "score": {
         "velocity": 26,
@@ -1300,215 +1348,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:47Z"
+        "inspectedAt": "2026-12-31T14:18:29Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 37.1
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 22,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 86
-      }
-    },
-    {
-      "id": "apache/hop#10330",
-      "repo": "apache/hop",
-      "number": 10330,
-      "title": "[Bug]: Calculator rounds the product of two BigNumbers: 999 * 999 = 998000",
-      "url": "https://github.com/apache/hop/issues/10330",
-      "state": "OPEN",
-      "createdAt": "2026-12-30T19:11:37Z",
-      "updatedAt": "2026-12-30T19:43:30Z",
-      "labels": [
-        "P2",
-        "Transforms"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "SNAPSHOT-20261230 (main at fc1d14486) 21 Linux In the Calculator, A * B with two BigNumber fields gives a wrong result as soon as the product has more digits than the longest of th...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10331 by @iskhakovzak (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1577,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10331,
-            "title": "Calculator keeps all digits of the product of two BigNumbers, fixes #10330",
-            "state": "OPEN",
-            "author": "iskhakovzak",
-            "url": "https://github.com/apache/hop/pull/10331",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-31T05:57:47Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 37.1
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 22,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 86
-      }
-    },
-    {
-      "id": "apache/jmeter#6896",
-      "repo": "apache/jmeter",
-      "number": 6896,
-      "title": "Regression on master: CSV Data Set keeps the UTF-8 BOM when File encoding is set",
-      "url": "https://github.com/apache/jmeter/issues/6896",
-      "state": "OPEN",
-      "createdAt": "2026-12-01T10:43:43Z",
-      "updatedAt": "2026-12-19T16:17:38Z",
-      "labels": [],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "A UTF-8 byte order mark (BOM) at the start of a CSV file is skipped, as in JMeter 5.6.3. Excel adds one when you save as \"CSV UTF-8\". With **File encoding** set to `UTF-8`, the BOM...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #6898 by @pvnpll (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9645,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 6898,
-            "title": "Fix FileServer skipping BOM when file encoding is set",
-            "state": "OPEN",
-            "author": "pvnpll",
-            "url": "https://github.com/apache/jmeter/pull/6898",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-31T05:57:44Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 18,
-        "recentSampleSize": 20,
-        "medianMergeHours": 30.4
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 20,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 86
-      }
-    },
-    {
-      "id": "apache/opennlp#1811",
-      "repo": "apache/opennlp",
-      "number": 1811,
-      "title": "PrefixFeatureGenerator and SuffixFeatureGenerator split supplementary characters into surrogate halves",
-      "url": "https://github.com/apache/opennlp/issues/1811",
-      "state": "OPEN",
-      "createdAt": "2026-12-29T03:55:55Z",
-      "updatedAt": "2026-12-29T03:55:55Z",
-      "labels": [],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "Hi! Following the kind invite on #1786 to look for more correctness bugs, I noticed that the prefix and suffix feature generators split characters outside the Basic Multilingual Pl...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #1812 by @kccrcodes (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/opennlp",
-          "url": "https://github.com/apache/opennlp",
-          "stars": 1612,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "ai_disclosure_notice",
-              "blocking": false,
-              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-              "source": "AGENTS.md"
-            },
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "AGENTS.md"
-            }
-          ],
-          "notes": [
-            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 1812,
-            "title": "GH-1811: Count prefix and suffix features by code point",
-            "state": "OPEN",
-            "author": "kccrcodes",
-            "url": "https://github.com/apache/opennlp/pull/1812",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-31T05:57:42Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 18,
-        "medianMergeHours": 37.8
+        "medianMergeHours": 29.4
       },
       "score": {
         "velocity": 26,
@@ -1577,11 +1422,11 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:43Z"
+        "inspectedAt": "2026-12-31T14:18:24Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 18,
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 16,
         "medianMergeHours": 37.8
       },
       "score": {
@@ -1662,11 +1507,11 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:42Z"
+        "inspectedAt": "2026-12-31T14:18:24Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 18,
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 16,
         "medianMergeHours": 37.8
       },
       "score": {
@@ -1700,7 +1545,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9645,
+          "stars": 9647,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -1730,7 +1575,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:44Z"
+        "inspectedAt": "2026-12-31T14:18:26Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1771,7 +1616,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49099,
+          "stars": 49109,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1825,12 +1670,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:46Z"
+        "inspectedAt": "2026-12-31T14:18:28Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 13,
         "recentSampleSize": 20,
-        "medianMergeHours": 20.7
+        "medianMergeHours": 22.4
       },
       "score": {
         "velocity": 26,
@@ -1848,12 +1693,12 @@
       "url": "https://github.com/usebruno/bruno/issues/10259",
       "state": "OPEN",
       "createdAt": "2026-12-15T12:58:21Z",
-      "updatedAt": "2026-12-28T11:27:04Z",
+      "updatedAt": "2026-12-31T10:32:45Z",
       "labels": [
         "enhancement",
-        "status-new"
+        "status-discovery"
       ],
-      "commentsCount": 1,
+      "commentsCount": 2,
       "stack": "typescript",
       "inWatchlist": true,
       "reproSummary": "- [x] I've searched existing issues and found nothing related to my issue. - [ ] Blocks me from using Bruno - [x] Would improve my quality of life in Bruno - [ ] Is something I've ...",
@@ -1865,7 +1710,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49099,
+          "stars": 49109,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1877,12 +1722,6 @@
               "blocking": false,
               "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
               "source": "PULL_REQUEST_TEMPLATE.md"
-            },
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `status-new`",
-              "source": "issue_triage"
             }
           ],
           "notes": [
@@ -1916,12 +1755,12 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:46Z"
+        "inspectedAt": "2026-12-31T14:18:28Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 13,
         "recentSampleSize": 20,
-        "medianMergeHours": 20.7
+        "medianMergeHours": 22.4
       },
       "score": {
         "velocity": 26,
@@ -1986,12 +1825,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:47Z"
+        "inspectedAt": "2026-12-31T14:18:29Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 37.1
+        "medianMergeHours": 29.4
       },
       "score": {
         "velocity": 26,
@@ -2056,12 +1895,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:42Z"
+        "inspectedAt": "2026-12-31T14:18:23Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 37.1
+        "medianMergeHours": 29.4
       },
       "score": {
         "velocity": 26,
@@ -2126,12 +1965,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:46Z"
+        "inspectedAt": "2026-12-31T14:18:23Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 37.1
+        "medianMergeHours": 29.4
       },
       "score": {
         "velocity": 26,
@@ -2196,12 +2035,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:46Z"
+        "inspectedAt": "2026-12-31T14:18:29Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 37.1
+        "medianMergeHours": 29.4
       },
       "score": {
         "velocity": 26,
@@ -2267,82 +2106,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:42Z"
+        "inspectedAt": "2026-12-31T14:18:29Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 37.1
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 18,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 82
-      }
-    },
-    {
-      "id": "apache/hop#10319",
-      "repo": "apache/hop",
-      "number": 10319,
-      "title": "[Feature Request]: get_component_schema: only keys the file keeps, and what each is for",
-      "url": "https://github.com/apache/hop/issues/10319",
-      "state": "OPEN",
-      "createdAt": "2026-12-30T03:09:56Z",
-      "updatedAt": "2026-12-30T03:21:32Z",
-      "labels": [
-        "P3",
-        "AI"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "Follow-up of #10180, which added `get_component_schema`. I set every key it lists, for the 364 transforms and actions of a client with the optional plugins, and looked at what the ...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10320 by @michaaels (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1577,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10320,
-            "title": "get_component_schema says what a property is for, its default and its values, fixes #10319",
-            "state": "OPEN",
-            "author": "michaaels",
-            "url": "https://github.com/apache/hop/pull/10320",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-31T05:57:42Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 37.1
+        "medianMergeHours": 29.4
       },
       "score": {
         "velocity": 26,
@@ -2408,12 +2177,84 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:42Z"
+        "inspectedAt": "2026-12-31T14:18:30Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 37.1
+        "medianMergeHours": 29.4
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 18,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 82
+      }
+    },
+    {
+      "id": "apache/hop#10292",
+      "repo": "apache/hop",
+      "number": 10292,
+      "title": "[Task]: Create 'Apache Hop - Introduction' YouTube video explaining Metadata Injection using the DWH staging sample",
+      "url": "https://github.com/apache/hop/issues/10292",
+      "state": "OPEN",
+      "createdAt": "2026-12-28T12:33:37Z",
+      "updatedAt": "2026-12-28T12:36:42Z",
+      "labels": [
+        "task",
+        "P3",
+        "Documentation",
+        "Samples"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "During the **3H18** Apache Hop community meetup, a community member asked for an introductory video explaining **Metadata Injection (MDI)** using a realistic, non-trivial example. ...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing merged PR #10293 by @mattcasters (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1577,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 10293,
+            "title": "Issue #10288 : Add elaborate DWH staging Metadata Injection sample (YAML + SQLite)",
+            "state": "MERGED",
+            "author": "mattcasters",
+            "url": "https://github.com/apache/hop/pull/10293",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-31T14:18:23Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 29.4
       },
       "score": {
         "velocity": 26,
@@ -2448,7 +2289,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9645,
+          "stars": 9647,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -2477,7 +2318,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:44Z"
+        "inspectedAt": "2026-12-31T14:18:26Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -2580,11 +2421,11 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:43Z"
+        "inspectedAt": "2026-12-31T14:18:24Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 18,
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 16,
         "medianMergeHours": 37.8
       },
       "score": {
@@ -2603,10 +2444,10 @@
       "url": "https://github.com/usebruno/bruno/issues/10504",
       "state": "OPEN",
       "createdAt": "2026-12-30T12:31:03Z",
-      "updatedAt": "2026-12-30T12:31:03Z",
+      "updatedAt": "2026-12-31T10:04:42Z",
       "labels": [
         "enhancement",
-        "status-new"
+        "status-discovery"
       ],
       "commentsCount": 0,
       "stack": "typescript",
@@ -2620,7 +2461,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49099,
+          "stars": 49109,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2632,12 +2473,6 @@
               "blocking": false,
               "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
               "source": "PULL_REQUEST_TEMPLATE.md"
-            },
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `status-new`",
-              "source": "issue_triage"
             }
           ],
           "notes": [
@@ -2656,12 +2491,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:45Z"
+        "inspectedAt": "2026-12-31T14:18:28Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 13,
         "recentSampleSize": 20,
-        "medianMergeHours": 20.7
+        "medianMergeHours": 22.4
       },
       "score": {
         "velocity": 26,
@@ -2698,7 +2533,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49099,
+          "stars": 49109,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2750,12 +2585,12 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:46Z"
+        "inspectedAt": "2026-12-31T14:18:28Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 13,
         "recentSampleSize": 20,
-        "medianMergeHours": 20.7
+        "medianMergeHours": 22.4
       },
       "score": {
         "velocity": 26,
@@ -2790,7 +2625,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49099,
+          "stars": 49109,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2820,12 +2655,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:46Z"
+        "inspectedAt": "2026-12-31T14:18:29Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 13,
         "recentSampleSize": 20,
-        "medianMergeHours": 20.7
+        "medianMergeHours": 22.4
       },
       "score": {
         "velocity": 26,
@@ -2908,11 +2743,11 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:43Z"
+        "inspectedAt": "2026-12-31T14:18:24Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 18,
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 16,
         "medianMergeHours": 37.8
       },
       "score": {
@@ -2986,11 +2821,11 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:43Z"
+        "inspectedAt": "2026-12-31T14:18:24Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 18,
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 16,
         "medianMergeHours": 37.8
       },
       "score": {
@@ -3064,11 +2899,11 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:43Z"
+        "inspectedAt": "2026-12-31T14:18:24Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 18,
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 16,
         "medianMergeHours": 37.8
       },
       "score": {
@@ -3143,11 +2978,11 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-31T05:57:43Z"
+        "inspectedAt": "2026-12-31T14:18:24Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 18,
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 16,
         "medianMergeHours": 37.8
       },
       "score": {
@@ -3222,11 +3057,11 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-31T05:57:42Z"
+        "inspectedAt": "2026-12-31T14:18:24Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 18,
+        "recentExternalMergedCount": 14,
+        "recentSampleSize": 16,
         "medianMergeHours": 37.8
       },
       "score": {
@@ -3261,7 +3096,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49099,
+          "stars": 49109,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -3289,12 +3124,12 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-31T05:57:46Z"
+        "inspectedAt": "2026-12-31T14:18:28Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 13,
         "recentSampleSize": 20,
-        "medianMergeHours": 20.7
+        "medianMergeHours": 22.4
       },
       "score": {
         "velocity": 26,
@@ -3312,9 +3147,9 @@
       "url": "https://github.com/usebruno/bruno/issues/10496",
       "state": "OPEN",
       "createdAt": "2026-12-30T09:11:51Z",
-      "updatedAt": "2026-12-30T11:10:10Z",
+      "updatedAt": "2026-12-31T09:26:50Z",
       "labels": [
-        "bug",
+        "enhancement",
         "status-new"
       ],
       "commentsCount": 0,
@@ -3330,7 +3165,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49099,
+          "stars": 49109,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -3357,19 +3192,19 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-31T05:57:45Z"
+        "inspectedAt": "2026-12-31T14:18:28Z"
       },
       "velocity": {
-        "recentExternalMergedCount": 17,
+        "recentExternalMergedCount": 13,
         "recentSampleSize": 20,
-        "medianMergeHours": 20.7
+        "medianMergeHours": 22.4
       },
       "score": {
         "velocity": 26,
-        "actionability": 26,
+        "actionability": 22,
         "repoHealth": 20,
         "stackFit": 20,
-        "total": 92
+        "total": 88
       }
     },
     {
@@ -3398,7 +3233,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9645,
+          "stars": 9647,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -3418,7 +3253,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-31T05:57:44Z"
+        "inspectedAt": "2026-12-31T14:18:26Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -3427,10 +3262,78 @@
       },
       "score": {
         "velocity": 26,
-        "actionability": 22,
+        "actionability": 20,
         "repoHealth": 20,
         "stackFit": 20,
-        "total": 88
+        "total": 86
+      }
+    },
+    {
+      "id": "usebruno/bruno#10439",
+      "repo": "usebruno/bruno",
+      "number": 10439,
+      "title": "CLI OOMs on body:file uploads <= 20 MB, but not > 20 MB",
+      "url": "https://github.com/usebruno/bruno/issues/10439",
+      "state": "OPEN",
+      "createdAt": "2026-12-27T10:35:10Z",
+      "updatedAt": "2026-12-28T08:43:56Z",
+      "labels": [
+        "status-new",
+        "suspected-ai-spam"
+      ],
+      "commentsCount": 5,
+      "stack": "typescript",
+      "inWatchlist": true,
+      "reproSummary": "- [x] I have searched existing issues and found nothing related to my issue. - [ ] Making Bruno unusable for me. - [x] Slowing me down but I'm able to continue working. - [ ] Annoy...",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `status-new` (issue_triage)",
+          "Issue carries gating/triage label `status-new`"
+        ],
+        "policy": {
+          "repo": "usebruno/bruno",
+          "url": "https://github.com/usebruno/bruno",
+          "stars": 49109,
+          "primaryLanguage": "JavaScript",
+          "license": "MIT",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "ai_disclosure_notice",
+              "blocking": false,
+              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+              "source": "PULL_REQUEST_TEMPLATE.md"
+            },
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `status-new`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (PULL_REQUEST_TEMPLATE.md)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-31T14:18:29Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 13,
+        "recentSampleSize": 20,
+        "medianMergeHours": 22.4
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 20,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 86
       }
     },
     {
@@ -3461,7 +3364,7 @@
         "policy": {
           "repo": "apache/jmeter",
           "url": "https://github.com/apache/jmeter",
-          "stars": 9645,
+          "stars": 9647,
           "primaryLanguage": "Java",
           "license": "Apache-2.0",
           "archived": false,
@@ -3481,7 +3384,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-31T05:57:44Z"
+        "inspectedAt": "2026-12-31T14:18:25Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -3494,6 +3397,75 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 84
+      }
+    },
+    {
+      "id": "apache/hop#8489",
+      "repo": "apache/hop",
+      "number": 8489,
+      "title": "[Task]:  Switch the 'User defined Java class' transform dialog to the TM4E content editor",
+      "url": "https://github.com/apache/hop/issues/8489",
+      "state": "OPEN",
+      "createdAt": "2026-09-20T18:31:34Z",
+      "updatedAt": "2026-12-28T22:38:35Z",
+      "labels": [
+        "awaiting triage",
+        "P3",
+        "Transforms"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "Replace the JavaStyledTextComp in dialog with IContentEditorWidget Add the JavaScript TextMate grammar (source.java) to ContentEditorTm4eSupport Priority: 3 Component: Transforms",
+      "preCheck": {
+        "verdict": "gated",
+        "reasons": [
+          "Issue carries gating/triage label `awaiting triage` (issue_triage)",
+          "Issue carries gating/triage label `awaiting triage`"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1577,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            },
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `awaiting triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2026-12-31T14:18:23Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 29.4
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 18,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 82
       }
     },
     {
@@ -3550,12 +3522,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-31T05:57:47Z"
+        "inspectedAt": "2026-12-31T14:18:29Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 37.1
+        "medianMergeHours": 29.4
       },
       "score": {
         "velocity": 26,
@@ -3644,8 +3616,8 @@
       "isDraft": false,
       "updatedAt": "2026-11-27T08:02:15Z",
       "headRefOid": "0a08cf6e8a3bef9a6519f26fb8ee1aee17d8848f",
-      "mergeable": "MERGEABLE",
-      "mergeStateStatus": "BLOCKED",
+      "mergeable": "UNKNOWN",
+      "mergeStateStatus": "UNKNOWN",
       "reviewDecision": null,
       "category": "waiting",
       "actionReasons": [
