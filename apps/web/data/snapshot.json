@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T23:37:20Z",
+  "generatedAt": "2026-12-31T05:57:47Z",
   "author": "pvnpll",
   "watchlist": [
     "apache/hop",
@@ -70,7 +70,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-30T23:37:19Z"
+        "inspectedAt": "2026-12-31T05:57:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -113,7 +113,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49096,
+          "stars": 49099,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -134,7 +134,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-30T23:37:18Z"
+        "inspectedAt": "2026-12-31T05:57:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -208,7 +208,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-30T23:37:15Z"
+        "inspectedAt": "2026-12-31T05:57:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -282,7 +282,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-30T23:37:15Z"
+        "inspectedAt": "2026-12-31T05:57:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -355,7 +355,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-30T23:37:15Z"
+        "inspectedAt": "2026-12-31T05:57:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -398,7 +398,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49096,
+          "stars": 49099,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -444,7 +444,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:18Z"
+        "inspectedAt": "2026-12-31T05:57:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -485,7 +485,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49096,
+          "stars": 49099,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -523,7 +523,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:18Z"
+        "inspectedAt": "2026-12-31T05:57:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -592,7 +592,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:16Z"
+        "inspectedAt": "2026-12-31T05:57:44Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -661,7 +661,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:16Z"
+        "inspectedAt": "2026-12-31T05:57:44Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -730,7 +730,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:16Z"
+        "inspectedAt": "2026-12-31T05:57:44Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -799,7 +799,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:17Z"
+        "inspectedAt": "2026-12-31T05:57:44Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -868,7 +868,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:17Z"
+        "inspectedAt": "2026-12-31T05:57:44Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -937,7 +937,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:16Z"
+        "inspectedAt": "2026-12-31T05:57:44Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1013,7 +1013,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:17Z"
+        "inspectedAt": "2026-12-31T05:57:44Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1053,7 +1053,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49096,
+          "stars": 49099,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1089,7 +1089,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:18Z"
+        "inspectedAt": "2026-12-31T05:57:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1129,7 +1129,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49096,
+          "stars": 49099,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1159,7 +1159,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:18Z"
+        "inspectedAt": "2026-12-31T05:57:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1230,7 +1230,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:14Z"
+        "inspectedAt": "2026-12-31T05:57:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1300,7 +1300,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:20Z"
+        "inspectedAt": "2026-12-31T05:57:47Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1370,7 +1370,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:14Z"
+        "inspectedAt": "2026-12-31T05:57:47Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1429,7 +1429,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:17Z"
+        "inspectedAt": "2026-12-31T05:57:44Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1503,7 +1503,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:19Z"
+        "inspectedAt": "2026-12-31T05:57:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -1577,7 +1577,92 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:15Z"
+        "inspectedAt": "2026-12-31T05:57:43Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 16,
+        "recentSampleSize": 18,
+        "medianMergeHours": 37.8
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 22,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 86
+      }
+    },
+    {
+      "id": "apache/opennlp#1600",
+      "repo": "apache/opennlp",
+      "number": 1600,
+      "title": "[OPENNLP-383] Model compatibility check fails if model contains an unknown artifact",
+      "url": "https://github.com/apache/opennlp/issues/1600",
+      "state": "OPEN",
+      "createdAt": "2026-11-19T07:53:19Z",
+      "updatedAt": "2026-12-31T03:22:21Z",
+      "labels": [
+        "bug",
+        "component: models",
+        "imported-jira-issue"
+      ],
+      "commentsCount": 2,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "<p>The BaseModel class has a check to ensure that a model is matching the component which is loading it. This check is not performed when the model contains an artifact for which n...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing merged PR #618 by @dependabot (pr_number_reference)"
+        ],
+        "policy": {
+          "repo": "apache/opennlp",
+          "url": "https://github.com/apache/opennlp",
+          "stars": 1612,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "ai_disclosure_notice",
+              "blocking": false,
+              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
+              "source": "AGENTS.md"
+            },
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "AGENTS.md"
+            }
+          ],
+          "notes": [
+            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [
+          {
+            "author": "1919-14",
+            "createdAt": "2026-12-31T03:22:21Z",
+            "excerpt": "Hi, I'd like to take this one. From the issue, the compatibility check in `BaseModel` skips the component comparison when an artifact has no serializer, because...",
+            "url": "https://github.com/apache/opennlp/issues/1600#issuecomment-8242905485"
+          }
+        ],
+        "competingPrs": [
+          {
+            "number": 618,
+            "title": "OPENNLP-1574 - Bump org.jacoco:jacoco-maven-plugin from 0.8.11 to 0.8.12",
+            "state": "MERGED",
+            "author": "dependabot",
+            "url": "https://github.com/apache/opennlp/pull/618",
+            "source": "pr_number_reference"
+          }
+        ],
+        "inspectedAt": "2026-12-31T05:57:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -1600,7 +1685,7 @@
       "url": "https://github.com/apache/jmeter/issues/5823",
       "state": "OPEN",
       "createdAt": "2023-04-27T15:21:52Z",
-      "updatedAt": "2026-12-30T02:42:09Z",
+      "updatedAt": "2026-12-31T05:05:51Z",
       "labels": [],
       "commentsCount": 0,
       "stack": "java",
@@ -1645,7 +1730,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:16Z"
+        "inspectedAt": "2026-12-31T05:57:44Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1686,7 +1771,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49096,
+          "stars": 49099,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1740,7 +1825,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:18Z"
+        "inspectedAt": "2026-12-31T05:57:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1780,7 +1865,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49096,
+          "stars": 49099,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1831,7 +1916,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:18Z"
+        "inspectedAt": "2026-12-31T05:57:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -1901,7 +1986,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:20Z"
+        "inspectedAt": "2026-12-31T05:57:47Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -1971,7 +2056,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:19Z"
+        "inspectedAt": "2026-12-31T05:57:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2041,7 +2126,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:19Z"
+        "inspectedAt": "2026-12-31T05:57:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2111,7 +2196,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:19Z"
+        "inspectedAt": "2026-12-31T05:57:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2182,7 +2267,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:14Z"
+        "inspectedAt": "2026-12-31T05:57:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2252,7 +2337,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:19Z"
+        "inspectedAt": "2026-12-31T05:57:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2323,7 +2408,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:19Z"
+        "inspectedAt": "2026-12-31T05:57:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -2392,7 +2477,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:17Z"
+        "inspectedAt": "2026-12-31T05:57:44Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -2403,84 +2488,6 @@
         "velocity": 26,
         "actionability": 16,
         "repoHealth": 20,
-        "stackFit": 20,
-        "total": 82
-      }
-    },
-    {
-      "id": "apache/opennlp#1600",
-      "repo": "apache/opennlp",
-      "number": 1600,
-      "title": "[OPENNLP-383] Model compatibility check fails if model contains an unknown artifact",
-      "url": "https://github.com/apache/opennlp/issues/1600",
-      "state": "OPEN",
-      "createdAt": "2026-11-19T07:53:19Z",
-      "updatedAt": "2026-11-19T08:45:27Z",
-      "labels": [
-        "bug",
-        "component: models",
-        "imported-jira-issue"
-      ],
-      "commentsCount": 1,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "<p>The BaseModel class has a check to ensure that a model is matching the component which is loading it. This check is not performed when the model contains an artifact for which n...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing merged PR #618 by @dependabot (pr_number_reference)"
-        ],
-        "policy": {
-          "repo": "apache/opennlp",
-          "url": "https://github.com/apache/opennlp",
-          "stars": 1612,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "ai_disclosure_notice",
-              "blocking": false,
-              "detail": "Requires AI-usage disclosure, human review, or concise PR-drafting rules",
-              "source": "AGENTS.md"
-            },
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "AGENTS.md"
-            }
-          ],
-          "notes": [
-            "Requires AI-usage disclosure, human review, or concise PR-drafting rules (AGENTS.md)",
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (AGENTS.md)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 618,
-            "title": "OPENNLP-1574 - Bump org.jacoco:jacoco-maven-plugin from 0.8.11 to 0.8.12",
-            "state": "MERGED",
-            "author": "dependabot",
-            "url": "https://github.com/apache/opennlp/pull/618",
-            "source": "pr_number_reference"
-          }
-        ],
-        "inspectedAt": "2026-12-30T23:37:15Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 16,
-        "recentSampleSize": 18,
-        "medianMergeHours": 37.8
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 18,
-        "repoHealth": 18,
         "stackFit": 20,
         "total": 82
       }
@@ -2573,7 +2580,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:15Z"
+        "inspectedAt": "2026-12-31T05:57:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -2613,7 +2620,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49096,
+          "stars": 49099,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2649,7 +2656,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:18Z"
+        "inspectedAt": "2026-12-31T05:57:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2691,7 +2698,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49096,
+          "stars": 49099,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2743,7 +2750,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:18Z"
+        "inspectedAt": "2026-12-31T05:57:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2783,7 +2790,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49096,
+          "stars": 49099,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2813,7 +2820,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:19Z"
+        "inspectedAt": "2026-12-31T05:57:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -2901,7 +2908,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:15Z"
+        "inspectedAt": "2026-12-31T05:57:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -2979,7 +2986,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:15Z"
+        "inspectedAt": "2026-12-31T05:57:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -3057,7 +3064,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:15Z"
+        "inspectedAt": "2026-12-31T05:57:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -3136,7 +3143,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2026-12-30T23:37:15Z"
+        "inspectedAt": "2026-12-31T05:57:43Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -3215,7 +3222,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-30T23:37:20Z"
+        "inspectedAt": "2026-12-31T05:57:42Z"
       },
       "velocity": {
         "recentExternalMergedCount": 16,
@@ -3254,7 +3261,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49096,
+          "stars": 49099,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -3282,7 +3289,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2026-12-30T23:37:18Z"
+        "inspectedAt": "2026-12-31T05:57:46Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -3323,7 +3330,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49096,
+          "stars": 49099,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -3350,7 +3357,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-30T23:37:18Z"
+        "inspectedAt": "2026-12-31T05:57:45Z"
       },
       "velocity": {
         "recentExternalMergedCount": 17,
@@ -3411,7 +3418,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-30T23:37:17Z"
+        "inspectedAt": "2026-12-31T05:57:44Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -3474,7 +3481,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-30T23:37:16Z"
+        "inspectedAt": "2026-12-31T05:57:44Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -3543,7 +3550,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2026-12-30T23:37:19Z"
+        "inspectedAt": "2026-12-31T05:57:47Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
@@ -3568,11 +3575,12 @@
       "isDraft": false,
       "updatedAt": "2026-12-07T10:29:21Z",
       "headRefOid": "415eba5dbbde69447d41f1da6eb85caaa07d2f31",
-      "mergeable": "UNKNOWN",
-      "mergeStateStatus": "UNKNOWN",
+      "mergeable": "CONFLICTING",
+      "mergeStateStatus": "DIRTY",
       "reviewDecision": null,
       "category": "needs_action",
       "actionReasons": [
+        "Merge conflicts detected against base branch",
         "1 unresolved review thread",
         "1 failing CI check(s): security/snyk (Bruno)"
       ],
@@ -3636,8 +3644,8 @@
       "isDraft": false,
       "updatedAt": "2026-11-27T08:02:15Z",
       "headRefOid": "0a08cf6e8a3bef9a6519f26fb8ee1aee17d8848f",
-      "mergeable": "UNKNOWN",
-      "mergeStateStatus": "UNKNOWN",
+      "mergeable": "MERGEABLE",
+      "mergeStateStatus": "BLOCKED",
       "reviewDecision": null,
       "category": "waiting",
       "actionReasons": [
@@ -3910,7 +3918,7 @@
       "slug": "nejib1-free-llm-router-show-ssh-50",
       "repo": "nejib1/Free-LLM",
       "repoName": "Free LLM",
-      "repoTagline": "92 free LLM API providers & 570+ free models — free AI API keys with rat...",
+      "repoTagline": "94 free LLM API providers & 580+ free models — free AI API keys with rat...",
       "repoUrl": "https://github.com/nejib1/Free-LLM",
       "prNumber": 50,
       "prTitle": "router: show SSH tunnel hint in doctor, status, and dashboard (#46)",
