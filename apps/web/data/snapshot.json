@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T05:48:31Z",
+  "generatedAt": "2027-01-02T13:27:39Z",
   "author": "pvnpll",
   "watchlist": [
     "apache/hop",
@@ -13,13 +13,77 @@
     "nejib1/Free-LLM"
   ],
   "summary": {
-    "readyCount": 10,
-    "filteredCount": 38,
+    "readyCount": 11,
+    "filteredCount": 37,
     "openPrsCount": 4,
     "needsActionPrsCount": 2,
     "mergedExportCount": 7
   },
   "readyIssues": [
+    {
+      "id": "apache/hop#10372",
+      "repo": "apache/hop",
+      "number": 10372,
+      "title": "[Bug]: Pipeline Probe: with hop-run the probing pipeline can be cut off when the probed pipeline ends, so its output is lost",
+      "url": "https://github.com/apache/hop/issues/10372",
+      "state": "OPEN",
+      "createdAt": "2027-01-02T08:30:52Z",
+      "updatedAt": "2027-01-02T08:31:37Z",
+      "labels": [
+        "bug",
+        "P3"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "A Pipeline Probe starts its probing pipeline in the background. `PipelineDataProbeXp`, on `PipelineStartThreads`, calls `startThreads()` on it and doesn't wait for it to finish (\"W...",
+      "preCheck": {
+        "verdict": "ready",
+        "reasons": [
+          "External pull requests enabled (`pull_request_creation_policy: all`)",
+          "Advisory: Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+          "Zero active claims across 0 issue comment(s)",
+          "Zero competing PRs referencing this issue"
+        ],
+        "policy": {
+          "repo": "apache/hop",
+          "url": "https://github.com/apache/hop",
+          "stars": 1578,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "cla_notice",
+              "blocking": false,
+              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
+              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
+            }
+          ],
+          "notes": [
+            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [],
+        "inspectedAt": "2027-01-02T13:27:33Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 20,
+        "recentSampleSize": 20,
+        "medianMergeHours": 26.9
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 26,
+        "repoHealth": 18,
+        "stackFit": 20,
+        "total": 90
+      }
+    },
     {
       "id": "apache/hop#10367",
       "repo": "apache/hop",
@@ -71,12 +135,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:25Z"
+        "inspectedAt": "2027-01-02T13:27:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 25.0
+        "medianMergeHours": 26.9
       },
       "score": {
         "velocity": 26,
@@ -123,7 +187,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:28Z"
+        "inspectedAt": "2027-01-02T13:27:36Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -188,12 +252,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:25Z"
+        "inspectedAt": "2027-01-02T13:27:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 25.0
+        "medianMergeHours": 26.9
       },
       "score": {
         "velocity": 26,
@@ -243,7 +307,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:27Z"
+        "inspectedAt": "2027-01-02T13:27:36Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -286,7 +350,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49146,
+          "stars": 49151,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -316,7 +380,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:29Z"
+        "inspectedAt": "2027-01-02T13:27:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -390,7 +454,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:27Z"
+        "inspectedAt": "2027-01-02T13:27:35Z"
       },
       "velocity": {
         "recentExternalMergedCount": 9,
@@ -464,7 +528,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:26Z"
+        "inspectedAt": "2027-01-02T13:27:34Z"
       },
       "velocity": {
         "recentExternalMergedCount": 9,
@@ -537,7 +601,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:27Z"
+        "inspectedAt": "2027-01-02T13:27:35Z"
       },
       "velocity": {
         "recentExternalMergedCount": 9,
@@ -610,7 +674,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:26Z"
+        "inspectedAt": "2027-01-02T13:27:35Z"
       },
       "velocity": {
         "recentExternalMergedCount": 9,
@@ -653,7 +717,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49146,
+          "stars": 49151,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -674,7 +738,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:30Z"
+        "inspectedAt": "2027-01-02T13:27:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -739,7 +803,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:27Z"
+        "inspectedAt": "2027-01-02T13:27:36Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -815,7 +879,76 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:27Z"
+        "inspectedAt": "2027-01-02T13:27:36Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 18,
+        "recentSampleSize": 20,
+        "medianMergeHours": 30.4
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 88
+      }
+    },
+    {
+      "id": "apache/jmeter#7004",
+      "repo": "apache/jmeter",
+      "number": 7004,
+      "title": "Precise Throughput Timer: with two or more Thread Groups the throughput limit is lost",
+      "url": "https://github.com/apache/jmeter/issues/7004",
+      "state": "OPEN",
+      "createdAt": "2027-01-01T05:28:19Z",
+      "updatedAt": "2027-01-01T05:50:25Z",
+      "labels": [
+        "defect",
+        "to-triage"
+      ],
+      "commentsCount": 0,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "Each Thread Group is held to the configured throughput, as in 5.6.3. As soon as Precise Throughput Timers run in two Thread Groups at the same time, they hardly pause any more. Wit...",
+      "preCheck": {
+        "verdict": "has_pr",
+        "reasons": [
+          "Competing open PR #7011 by @Adityamtl (timeline_cross_reference)"
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9650,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `to-triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [],
+        "competingPrs": [
+          {
+            "number": 7011,
+            "title": "fix: keep per-Thread-Group schedules in Precise Throughput Timer",
+            "state": "OPEN",
+            "author": "Adityamtl",
+            "url": "https://github.com/apache/jmeter/pull/7011",
+            "source": "timeline_cross_reference"
+          }
+        ],
+        "inspectedAt": "2027-01-02T13:27:36Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -884,7 +1017,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:28Z"
+        "inspectedAt": "2027-01-02T13:27:37Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -946,7 +1079,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:28Z"
+        "inspectedAt": "2027-01-02T13:27:36Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1020,7 +1153,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:26Z"
+        "inspectedAt": "2027-01-02T13:27:34Z"
       },
       "velocity": {
         "recentExternalMergedCount": 9,
@@ -1105,7 +1238,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:26Z"
+        "inspectedAt": "2027-01-02T13:27:34Z"
       },
       "velocity": {
         "recentExternalMergedCount": 9,
@@ -1175,12 +1308,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:30Z"
+        "inspectedAt": "2027-01-02T13:27:33Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 25.0
+        "medianMergeHours": 26.9
       },
       "score": {
         "velocity": 26,
@@ -1246,12 +1379,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:31Z"
+        "inspectedAt": "2027-01-02T13:27:33Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 25.0
+        "medianMergeHours": 26.9
       },
       "score": {
         "velocity": 26,
@@ -1316,12 +1449,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:25Z"
+        "inspectedAt": "2027-01-02T13:27:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 25.0
+        "medianMergeHours": 26.9
       },
       "score": {
         "velocity": 26,
@@ -1384,7 +1517,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:28Z"
+        "inspectedAt": "2027-01-02T13:27:37Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1487,7 +1620,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:26Z"
+        "inspectedAt": "2027-01-02T13:27:34Z"
       },
       "velocity": {
         "recentExternalMergedCount": 9,
@@ -1557,12 +1690,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:25Z"
+        "inspectedAt": "2027-01-02T13:27:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 25.0
+        "medianMergeHours": 26.9
       },
       "score": {
         "velocity": 26,
@@ -1627,82 +1760,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:30Z"
+        "inspectedAt": "2027-01-02T13:27:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 25.0
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 18,
-        "repoHealth": 18,
-        "stackFit": 20,
-        "total": 82
-      }
-    },
-    {
-      "id": "apache/hop#10346",
-      "repo": "apache/hop",
-      "number": 10346,
-      "title": "[Feature Request]: List the executions of a Remote location with one request",
-      "url": "https://github.com/apache/hop/issues/10346",
-      "state": "OPEN",
-      "createdAt": "2026-12-31T14:41:06Z",
-      "updatedAt": "2026-12-31T14:43:58Z",
-      "labels": [
-        "P3",
-        "Hop Server"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "A *Remote location* asks its Hop server for the ids of the newest executions, and then twice for each of them: once for the execution, with the whole pipeline or workflow in it, an...",
-      "preCheck": {
-        "verdict": "has_pr",
-        "reasons": [
-          "Competing open PR #10347 by @michaaels (timeline_cross_reference)"
-        ],
-        "policy": {
-          "repo": "apache/hop",
-          "url": "https://github.com/apache/hop",
-          "stars": 1578,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "cla_notice",
-              "blocking": false,
-              "detail": "Requires Contributor License Agreement (CLA) or DCO sign-off on PR",
-              "source": "CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml"
-            }
-          ],
-          "notes": [
-            "Requires Contributor License Agreement (CLA) or DCO sign-off on PR (CONTRIBUTING.md, PULL_REQUEST_TEMPLATE.md, .github/ISSUE_TEMPLATE/bug.yml, .github/ISSUE_TEMPLATE/feature.yml, .github/ISSUE_TEMPLATE/task.yml)",
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [
-          {
-            "number": 10347,
-            "title": "A Remote location lists its executions with one request, fixes #10346",
-            "state": "OPEN",
-            "author": "michaaels",
-            "url": "https://github.com/apache/hop/pull/10347",
-            "source": "timeline_cross_reference"
-          }
-        ],
-        "inspectedAt": "2027-01-02T05:48:30Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 20,
-        "recentSampleSize": 20,
-        "medianMergeHours": 25.0
+        "medianMergeHours": 26.9
       },
       "score": {
         "velocity": 26,
@@ -1767,12 +1830,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:25Z"
+        "inspectedAt": "2027-01-02T13:27:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 25.0
+        "medianMergeHours": 26.9
       },
       "score": {
         "velocity": 26,
@@ -1838,12 +1901,12 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:25Z"
+        "inspectedAt": "2027-01-02T13:27:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 25.0
+        "medianMergeHours": 26.9
       },
       "score": {
         "velocity": 26,
@@ -1908,7 +1971,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:28Z"
+        "inspectedAt": "2027-01-02T13:27:36Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -1948,7 +2011,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49146,
+          "stars": 49151,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -1994,7 +2057,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:29Z"
+        "inspectedAt": "2027-01-02T13:27:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -2034,7 +2097,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49146,
+          "stars": 49151,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2072,7 +2135,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:30Z"
+        "inspectedAt": "2027-01-02T13:27:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -2160,7 +2223,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:26Z"
+        "inspectedAt": "2027-01-02T13:27:34Z"
       },
       "velocity": {
         "recentExternalMergedCount": 9,
@@ -2200,7 +2263,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49146,
+          "stars": 49151,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2230,7 +2293,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:30Z"
+        "inspectedAt": "2027-01-02T13:27:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -2308,7 +2371,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:27Z"
+        "inspectedAt": "2027-01-02T13:27:35Z"
       },
       "velocity": {
         "recentExternalMergedCount": 9,
@@ -2386,7 +2449,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:26Z"
+        "inspectedAt": "2027-01-02T13:27:35Z"
       },
       "velocity": {
         "recentExternalMergedCount": 9,
@@ -2427,7 +2490,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49146,
+          "stars": 49151,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2481,7 +2544,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:30Z"
+        "inspectedAt": "2027-01-02T13:27:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -2521,7 +2584,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49146,
+          "stars": 49151,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2566,7 +2629,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:30Z"
+        "inspectedAt": "2027-01-02T13:27:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -2645,7 +2708,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:26Z"
+        "inspectedAt": "2027-01-02T13:27:35Z"
       },
       "velocity": {
         "recentExternalMergedCount": 9,
@@ -2685,7 +2748,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49146,
+          "stars": 49151,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2715,7 +2778,7 @@
             "source": "timeline_cross_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:30Z"
+        "inspectedAt": "2027-01-02T13:27:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -2757,7 +2820,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49146,
+          "stars": 49151,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2809,7 +2872,7 @@
             "source": "pr_number_reference"
           }
         ],
-        "inspectedAt": "2027-01-02T05:48:30Z"
+        "inspectedAt": "2027-01-02T13:27:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -2822,6 +2885,140 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 70
+      }
+    },
+    {
+      "id": "apache/jmeter#7006",
+      "repo": "apache/jmeter",
+      "number": 7006,
+      "title": "jmeter -n exits with status 0 when the test plan cannot be compiled",
+      "url": "https://github.com/apache/jmeter/issues/7006",
+      "state": "OPEN",
+      "createdAt": "2027-01-01T05:37:57Z",
+      "updatedAt": "2027-01-02T07:27:38Z",
+      "labels": [
+        "defect",
+        "to-triage"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "A run that could not start ends with a non-zero status, as it does for a test plan file that cannot be opened ([apache/jmeter#5057](https://github.com/apache/jmeter/issues/5057)), ...",
+      "preCheck": {
+        "verdict": "claimed",
+        "reasons": [
+          "Active claim comment by @sidshas03: \"@DavBox I would like to work on this. My plan is to have `StandardJMeterEngine.run` record the compile failure so that a non-GUI run exits with a non-zero statu...\""
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9650,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `to-triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [
+          {
+            "author": "sidshas03",
+            "createdAt": "2027-01-02T07:27:38Z",
+            "excerpt": "@DavBox I would like to work on this. My plan is to have `StandardJMeterEngine.run` record the compile failure so that a non-GUI run exits with a non-zero statu...",
+            "url": "https://github.com/apache/jmeter/issues/7006#issuecomment-8301766104"
+          }
+        ],
+        "competingPrs": [],
+        "inspectedAt": "2027-01-02T13:27:36Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 18,
+        "recentSampleSize": 20,
+        "medianMergeHours": 30.4
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 88
+      }
+    },
+    {
+      "id": "apache/jmeter#7005",
+      "repo": "apache/jmeter",
+      "number": 7005,
+      "title": "A failed assert in a script ends the thread, and the run still looks successful",
+      "url": "https://github.com/apache/jmeter/issues/7005",
+      "state": "OPEN",
+      "createdAt": "2027-01-01T05:35:05Z",
+      "updatedAt": "2027-01-02T10:49:42Z",
+      "labels": [
+        "defect",
+        "to-triage"
+      ],
+      "commentsCount": 1,
+      "stack": "java",
+      "inWatchlist": true,
+      "reproSummary": "The failure is reported against the element, and either the sample fails or the thread goes on as it does after other script errors. The thread ends. The sample in progress is not ...",
+      "preCheck": {
+        "verdict": "claimed",
+        "reasons": [
+          "Active claim comment by @abhinav-phi: \"hi i'd like to work on this issue if it's still open can you please assign it to me thanks /assign\""
+        ],
+        "policy": {
+          "repo": "apache/jmeter",
+          "url": "https://github.com/apache/jmeter",
+          "stars": 9650,
+          "primaryLanguage": "Java",
+          "license": "Apache-2.0",
+          "archived": false,
+          "disabled": false,
+          "pullRequestCreationPolicy": "all",
+          "gates": [
+            {
+              "gateType": "needs_maintainer_decision",
+              "blocking": true,
+              "detail": "Issue carries gating/triage label `to-triage`",
+              "source": "issue_triage"
+            }
+          ],
+          "notes": [
+            "External pull requests enabled (`pull_request_creation_policy: all`)"
+          ]
+        },
+        "claimSignals": [
+          {
+            "author": "abhinav-phi",
+            "createdAt": "2027-01-02T10:49:42Z",
+            "excerpt": "hi i'd like to work on this issue if it's still open can you please assign it to me thanks /assign",
+            "url": "https://github.com/apache/jmeter/issues/7005#issuecomment-8305113917"
+          }
+        ],
+        "competingPrs": [],
+        "inspectedAt": "2027-01-02T13:27:36Z"
+      },
+      "velocity": {
+        "recentExternalMergedCount": 18,
+        "recentSampleSize": 20,
+        "medianMergeHours": 30.4
+      },
+      "score": {
+        "velocity": 26,
+        "actionability": 22,
+        "repoHealth": 20,
+        "stackFit": 20,
+        "total": 88
       }
     },
     {
@@ -2888,7 +3085,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:26Z"
+        "inspectedAt": "2027-01-02T13:27:34Z"
       },
       "velocity": {
         "recentExternalMergedCount": 9,
@@ -2927,7 +3124,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49146,
+          "stars": 49151,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -2955,7 +3152,7 @@
           }
         ],
         "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:30Z"
+        "inspectedAt": "2027-01-02T13:27:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -2968,189 +3165,6 @@
         "repoHealth": 20,
         "stackFit": 20,
         "total": 76
-      }
-    },
-    {
-      "id": "apache/jmeter#7006",
-      "repo": "apache/jmeter",
-      "number": 7006,
-      "title": "jmeter -n exits with status 0 when the test plan cannot be compiled",
-      "url": "https://github.com/apache/jmeter/issues/7006",
-      "state": "OPEN",
-      "createdAt": "2027-01-01T05:37:57Z",
-      "updatedAt": "2027-01-01T05:46:36Z",
-      "labels": [
-        "defect",
-        "to-triage"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "A run that could not start ends with a non-zero status, as it does for a test plan file that cannot be opened ([apache/jmeter#5057](https://github.com/apache/jmeter/issues/5057)), ...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `to-triage` (issue_triage)",
-          "Issue carries gating/triage label `to-triage`"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9650,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `to-triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:28Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 18,
-        "recentSampleSize": 20,
-        "medianMergeHours": 30.4
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 88
-      }
-    },
-    {
-      "id": "apache/jmeter#7005",
-      "repo": "apache/jmeter",
-      "number": 7005,
-      "title": "A failed assert in a script ends the thread, and the run still looks successful",
-      "url": "https://github.com/apache/jmeter/issues/7005",
-      "state": "OPEN",
-      "createdAt": "2027-01-01T05:35:05Z",
-      "updatedAt": "2027-01-01T05:46:08Z",
-      "labels": [
-        "defect",
-        "to-triage"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "The failure is reported against the element, and either the sample fails or the thread goes on as it does after other script errors. The thread ends. The sample in progress is not ...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `to-triage` (issue_triage)",
-          "Issue carries gating/triage label `to-triage`"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9650,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `to-triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:28Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 18,
-        "recentSampleSize": 20,
-        "medianMergeHours": 30.4
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 88
-      }
-    },
-    {
-      "id": "apache/jmeter#7004",
-      "repo": "apache/jmeter",
-      "number": 7004,
-      "title": "Precise Throughput Timer: with two or more Thread Groups the throughput limit is lost",
-      "url": "https://github.com/apache/jmeter/issues/7004",
-      "state": "OPEN",
-      "createdAt": "2027-01-01T05:28:19Z",
-      "updatedAt": "2027-01-01T05:50:25Z",
-      "labels": [
-        "defect",
-        "to-triage"
-      ],
-      "commentsCount": 0,
-      "stack": "java",
-      "inWatchlist": true,
-      "reproSummary": "Each Thread Group is held to the configured throughput, as in 5.6.3. As soon as Precise Throughput Timers run in two Thread Groups at the same time, they hardly pause any more. Wit...",
-      "preCheck": {
-        "verdict": "gated",
-        "reasons": [
-          "Issue carries gating/triage label `to-triage` (issue_triage)",
-          "Issue carries gating/triage label `to-triage`"
-        ],
-        "policy": {
-          "repo": "apache/jmeter",
-          "url": "https://github.com/apache/jmeter",
-          "stars": 9650,
-          "primaryLanguage": "Java",
-          "license": "Apache-2.0",
-          "archived": false,
-          "disabled": false,
-          "pullRequestCreationPolicy": "all",
-          "gates": [
-            {
-              "gateType": "needs_maintainer_decision",
-              "blocking": true,
-              "detail": "Issue carries gating/triage label `to-triage`",
-              "source": "issue_triage"
-            }
-          ],
-          "notes": [
-            "External pull requests enabled (`pull_request_creation_policy: all`)"
-          ]
-        },
-        "claimSignals": [],
-        "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:28Z"
-      },
-      "velocity": {
-        "recentExternalMergedCount": 18,
-        "recentSampleSize": 20,
-        "medianMergeHours": 30.4
-      },
-      "score": {
-        "velocity": 26,
-        "actionability": 22,
-        "repoHealth": 20,
-        "stackFit": 20,
-        "total": 88
       }
     },
     {
@@ -3201,7 +3215,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:28Z"
+        "inspectedAt": "2027-01-02T13:27:37Z"
       },
       "velocity": {
         "recentExternalMergedCount": 18,
@@ -3270,12 +3284,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:25Z"
+        "inspectedAt": "2027-01-02T13:27:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 25.0
+        "medianMergeHours": 26.9
       },
       "score": {
         "velocity": 26,
@@ -3311,7 +3325,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49146,
+          "stars": 49151,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -3338,7 +3352,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:30Z"
+        "inspectedAt": "2027-01-02T13:27:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
@@ -3407,12 +3421,12 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:25Z"
+        "inspectedAt": "2027-01-02T13:27:39Z"
       },
       "velocity": {
         "recentExternalMergedCount": 20,
         "recentSampleSize": 20,
-        "medianMergeHours": 25.0
+        "medianMergeHours": 26.9
       },
       "score": {
         "velocity": 26,
@@ -3448,7 +3462,7 @@
         "policy": {
           "repo": "usebruno/bruno",
           "url": "https://github.com/usebruno/bruno",
-          "stars": 49146,
+          "stars": 49151,
           "primaryLanguage": "JavaScript",
           "license": "MIT",
           "archived": false,
@@ -3475,7 +3489,7 @@
         },
         "claimSignals": [],
         "competingPrs": [],
-        "inspectedAt": "2027-01-02T05:48:29Z"
+        "inspectedAt": "2027-01-02T13:27:38Z"
       },
       "velocity": {
         "recentExternalMergedCount": 13,
